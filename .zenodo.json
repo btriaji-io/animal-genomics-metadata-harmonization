@@ -1,0 +1,28 @@
+{
+  "title": "Cost-Aware LLM Cascade for Integrating Livestock Genomic Sample Metadata into a Knowledge Graph",
+  "upload_type": "software",
+  "description": "Code, configuration, and derived data for a stage-wise ablation of an Exact, Fuzzy, LLM cascade that maps free-text livestock sample metadata (FAANG/BioSamples, ENA, AnimalQTLdb) to ontology terms (UBERON, VBO) and links them in a knowledge graph.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [
+    {"name": "Triaji, Bagas", "affiliation": "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"},
+    {"name": "Cahyadi, Yagus", "affiliation": "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"},
+    {"name": "Redjeki, Sri", "affiliation": "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"},
+    {"name": "Prayitno, Edy", "affiliation": "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"}
+  ],
+  "keywords": [
+    "metadata harmonization",
+    "data integration",
+    "knowledge graph",
+    "large language models",
+    "ontology mapping",
+    "livestock genomics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/btriaji-io/animal-genomics-metadata-harmonization",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
