@@ -1,0 +1,63 @@
+dibekukan_dari: dryrun_baselines_dev.py (silver_dev.csv saja)
+B4_text2term:
+  versi_text2term: 4.1.2
+  mapper: levenshtein
+  min_score: 0.8
+  max_mappings_prediksi: 1
+  ngram_tfidf: char_wb n=3 (tetap di text2term 4.1.2, tidak dapat dikonfigurasi)
+  ntop_internal_tfidf: 50
+  sinonim: label + EXACT (bawaan text2term)
+  target: kandidat cascade identik (VBO per spesies; UBERON anatomical entity) dari
+    OBO terkunci diubah ke OWL turunan
+  grid:
+    mapper:
+    - tfidf
+    - levenshtein
+    - jarowinkler
+    - jaro
+    - indel
+    - fuzzy
+    min_score:
+    - 0.0
+    - 0.05
+    - 0.1
+    - 0.15
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    - 0.75
+    - 0.8
+    - 0.85
+    - 0.9
+    - 0.95
+    - 1.0
+  konfigurasi_dicoba: 126
+B5_zooma:
+  endpoint: https://www.ebi.ac.uk/spot/zooma/v2/api/services/annotate
+  propertyType: = atribut (breed|tissue)
+  filter_ontologi: true
+  batasi_ke_kandidat: true
+  min_confidence: GOOD
+  aturan_prediksi: anotasi ID VBO (breed)/UBERON (tissue) pertama menurut urutan respons
+    dengan keyakinan >= min_confidence
+  konfigurasi_dicoba: 16
+  rate_limit_detik: 0.4
+  cache: raw/zooma_cache (kunci = sha256 URL)
+seed: 42
+ontologi:
+  vbo:
+    file: vbo-2026-11-17.obo
+    sha256: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+  uberon:
+    file: uberon-2026-11-05-basic.obo
+    sha256: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+silver_dev_sha256: 8dfc082d5e75f74fd897a16e5a88558feed361a1bd04b3a1db661cef2f05a7da
+silver_test_dan_gold_dibuka: false

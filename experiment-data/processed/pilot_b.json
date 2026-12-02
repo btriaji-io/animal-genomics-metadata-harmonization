@@ -1,0 +1,278 @@
+{
+ "diagnostik": {
+  "id_faang_organism_specimen": 81810,
+  "label": "DIAGNOSTIK DESKRIPTIF, tidak mengubah gerbang",
+  "nilai_unik_taxId_breed_norm": 2104,
+  "per_spesies_nilai_unik": {
+   "ayam": 447,
+   "babi": 451,
+   "domba": 575,
+   "kambing": 182,
+   "kuda": 166,
+   "sapi": 283
+  },
+  "per_spesies_sampel": {
+   "ayam": 5860,
+   "babi": 8502,
+   "domba": 3676,
+   "kambing": 2110,
+   "kuda": 1958,
+   "sapi": 11733
+  },
+  "sampel_faang_dengan_breed_biosamples": 33839
+ },
+ "faang_non_enam_spesies": {
+  "organism_kosong": 305,
+  "organism_kosong_dengan_lbo": 305,
+  "organism_kosong_pasangan_unik_raw_lbo:LBO_0000378|large white": 60,
+  "organism_kosong_pasangan_unik_raw_lbo:LBO_0001037|chicken crossbreed": 31,
+  "organism_kosong_pasangan_unik_raw_lbo:LBO_0001040|pig crossbreed": 54,
+  "organism_kosong_pasangan_unik_raw_lbo:LBO_0001040|tn60": 50,
+  "organism_kosong_pasangan_unik_raw_lbo:LBO_0001040|tn70": 110,
+  "spesies_lain": 510,
+  "spesies_lain:NCBITaxon_13489": 39,
+  "spesies_lain:NCBITaxon_52904": 38,
+  "spesies_lain:NCBITaxon_630221": 50,
+  "spesies_lain:NCBITaxon_8022": 178,
+  "spesies_lain:NCBITaxon_8030": 50,
+  "spesies_lain:NCBITaxon_8175": 26,
+  "spesies_lain:NCBITaxon_89462": 13,
+  "spesies_lain:NCBITaxon_9870": 35,
+  "spesies_lain:NCBITaxon_9915": 67,
+  "spesies_lain:NCBITaxon_9986": 14
+ },
+ "faang_organism_dengan_lbo_ganda": 0,
+ "faang_organism_enam_spesies": 3422,
+ "faang_prefiks_lain_contoh": {},
+ "faang_total_organism": 4237,
+ "gerbang_i": {
+  "ambang": 200,
+  "batas_atas_test_70persen": {
+   "ekspansi_1n": 28,
+   "hanya_1_ke_1": 28
+  },
+  "catatan": "split TIDAK dibangun di pilot ini (pilot (g), seed 42)",
+  "lolos": false,
+  "pasangan_raw_lbo_unik_gabungan": 40,
+  "pasangan_raw_vbo_unik_ekspansi_1n": 40,
+  "pasangan_raw_vbo_unik_hanya_1_ke_1": 40,
+  "pasangan_tanpa_xref_dibuang": 0
+ },
+ "gerbang_ii": {
+  "ambang_persen": 70,
+  "dengan_xref_vbo": 30,
+  "id_lbo_unik": 30,
+  "lbo_1_ke_n_vbo_di_faang": [],
+  "lbo_tanpa_xref": [],
+  "lolos": true,
+  "pelengkap_pasangan_dengan_xref": 40,
+  "pelengkap_pasangan_total": 40,
+  "pelengkap_rasio_pasangan_persen": 100.0,
+  "persen": 100.0,
+  "tanpa_xref_vbo": 0,
+  "vbo_n_ke_1_lbo_di_faang": []
+ },
+ "id": "exp:pilot-b-silver-ras",
+ "parameter": {
+  "ambang_i": 200,
+  "ambang_ii": 0.7,
+  "definisi_pasangan": "FAANG organism breed.text + breed.ontologyTerms (LBO) saja",
+  "normalisasi": "trim+lowercase",
+  "taxa": {
+   "9031": "ayam",
+   "9796": "kuda",
+   "9823": "babi",
+   "9913": "sapi",
+   "9925": "kambing",
+   "9940": "domba"
+  }
+ },
+ "per_spesies": {
+  "ayam": {
+   "breed_text_terisi": 1404,
+   "id_lbo_unik": 5,
+   "kosong": 0,
+   "lbo_tanpa_teks": 0,
+   "not_applicable": 0,
+   "pasangan_unik_raw_lbo": 6,
+   "prefiks_LBO": 1404,
+   "prefiks_lain": 0,
+   "total": 1404
+  },
+  "babi": {
+   "breed_text_terisi": 1573,
+   "id_lbo_unik": 10,
+   "kosong": 96,
+   "lbo_tanpa_teks": 0,
+   "not_applicable": 0,
+   "pasangan_unik_raw_lbo": 15,
+   "prefiks_LBO": 1573,
+   "prefiks_lain": 0,
+   "total": 1669
+  },
+  "domba": {
+   "breed_text_terisi": 92,
+   "id_lbo_unik": 7,
+   "kosong": 0,
+   "lbo_tanpa_teks": 0,
+   "not_applicable": 0,
+   "pasangan_unik_raw_lbo": 10,
+   "prefiks_LBO": 92,
+   "prefiks_lain": 0,
+   "total": 92
+  },
+  "kambing": {
+   "breed_text_terisi": 11,
+   "id_lbo_unik": 2,
+   "kosong": 0,
+   "lbo_tanpa_teks": 0,
+   "not_applicable": 0,
+   "pasangan_unik_raw_lbo": 2,
+   "prefiks_LBO": 11,
+   "prefiks_lain": 0,
+   "total": 11
+  },
+  "kuda": {
+   "breed_text_terisi": 11,
+   "id_lbo_unik": 1,
+   "kosong": 0,
+   "lbo_tanpa_teks": 0,
+   "not_applicable": 0,
+   "pasangan_unik_raw_lbo": 1,
+   "prefiks_LBO": 11,
+   "prefiks_lain": 0,
+   "total": 11
+  },
+  "sapi": {
+   "breed_text_terisi": 235,
+   "id_lbo_unik": 5,
+   "kosong": 0,
+   "lbo_tanpa_teks": 0,
+   "not_applicable": 0,
+   "pasangan_unik_raw_lbo": 6,
+   "prefiks_LBO": 235,
+   "prefiks_lain": 0,
+   "total": 235
+  }
+ },
+ "per_spesies_per_standardMet": {
+  "ayam": {
+   "FAANG": {
+    "prefiks_LBO": 1400,
+    "total": 1400
+   },
+   "Legacy": {
+    "prefiks_LBO": 4,
+    "total": 4
+   }
+  },
+  "babi": {
+   "FAANG": {
+    "kosong": 96,
+    "prefiks_LBO": 1559,
+    "total": 1655
+   },
+   "Legacy": {
+    "prefiks_LBO": 14,
+    "total": 14
+   }
+  },
+  "domba": {
+   "FAANG": {
+    "prefiks_LBO": 80,
+    "total": 80
+   },
+   "Legacy": {
+    "prefiks_LBO": 12,
+    "total": 12
+   }
+  },
+  "kambing": {
+   "FAANG": {
+    "prefiks_LBO": 4,
+    "total": 4
+   },
+   "Legacy": {
+    "prefiks_LBO": 7,
+    "total": 7
+   }
+  },
+  "kuda": {
+   "FAANG": {
+    "prefiks_LBO": 6,
+    "total": 6
+   },
+   "Legacy": {
+    "prefiks_LBO": 5,
+    "total": 5
+   }
+  },
+  "sapi": {
+   "FAANG": {
+    "prefiks_LBO": 175,
+    "total": 175
+   },
+   "Legacy": {
+    "prefiks_LBO": 60,
+    "total": 60
+   }
+  }
+ },
+ "status": {
+  "gerbang_i": "GAGAL",
+  "gerbang_ii": "LOLOS",
+  "silver_ras": "pendukung; evaluasi ras bersandar pada Gold"
+ },
+ "sumber": {
+  "faang_organism": {
+   "hits_diterima": 4237,
+   "sha256": "b9b410da5f0a449d530f55369b6a7f9de329e5ecb10faf8c39f079969086fdf4",
+   "tanggal": "2026-12-01",
+   "total_api": 4237,
+   "ukuran_byte": 38282,
+   "url": "https://api.faang.org/data/organism/_search/?size=10000&_source=biosampleId,breed,organism,standardMet"
+  },
+  "ols4_vbo": {
+   "loaded": "2026-11-27T00:08:03.970467872",
+   "numberOfTerms": 20489,
+   "status": "LOADED",
+   "tanggal": "2026-12-01",
+   "updated": "2026-11-27T00:08:03.970467872",
+   "url": "https://www.ebi.ac.uk/ols4/api/ontologies/vbo",
+   "version": "2026-11-17"
+  },
+  "vbo_obo": {
+   "catatan": "URL rilis bertanggal",
+   "data_version_header": "releases/2026-11-17",
+   "sha256": "c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97",
+   "tanggal": "2026-12-01",
+   "ukuran_byte": 21426053,
+   "url": "http://purl.obolibrary.org/obo/vbo/releases/2026-11-17/vbo.obo",
+   "url_final": "https://raw.githubusercontent.com/monarch-initiative/vertebrate-breed-ontology/v2026-11-17/vbo.obo"
+  }
+ },
+ "total_enam_spesies": {
+  "breed_text_terisi": 3326,
+  "id_lbo_unik_gabungan": 30,
+  "kosong": 96,
+  "lbo_tanpa_teks": 0,
+  "not_applicable": 0,
+  "pasangan_unik_raw_lbo_gabungan": 40,
+  "pasangan_unik_spesies_raw_lbo": 40,
+  "prefiks_LBO": 3326,
+  "prefiks_lain": 0,
+  "total": 3422
+ },
+ "vbo_parse": {
+  "baris_xref_lbo_non_obsolete": 1118,
+  "baris_xref_lbo_total": 1118,
+  "lbo_1_ke_n_vbo": 0,
+  "lbo_hanya_obsolete": [],
+  "lbo_unik_non_obsolete": 1118,
+  "term_obsolete": 98,
+  "term_total": 20292,
+  "term_vbo": 19977,
+  "vbo_n_ke_1_lbo": 8,
+  "xref_lbo_hanya_di_term_obsolete": 0
+ }
+}

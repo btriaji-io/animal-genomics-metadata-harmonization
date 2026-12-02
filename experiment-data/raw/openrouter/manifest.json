@@ -1,0 +1,37 @@
+{
+ "endpoints_qwen__qwen3-14b": {
+  "file": "endpoints_qwen__qwen3-14b",
+  "sha256_isi": "621ed4c30f35e28d22b3d3d75b74b927cae68147c529316f064372b03453e1bb",
+  "tanggal": "2026-12-01",
+  "ukuran_byte_isi": 4427,
+  "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-14b/endpoints"
+ },
+ "endpoints_qwen__qwen3-32b": {
+  "file": "endpoints_qwen__qwen3-32b",
+  "sha256_isi": "0b317ea178dcf0b7e8253e1fba367f1fdb41484ee8550c8fbbc4e5144e864fe4",
+  "tanggal": "2026-12-01",
+  "ukuran_byte_isi": 5428,
+  "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-32b/endpoints"
+ },
+ "hf_Qwen__Qwen3-14B": {
+  "file": "hf_Qwen__Qwen3-14B",
+  "sha256_isi": "a8e1ae230c07459628397becf29a5ee74e21c76f67b6ea33d344d01b1cb721ae",
+  "tanggal": "2026-12-01",
+  "ukuran_byte_isi": 9501,
+  "url": "https://huggingface.co/api/models/Qwen/Qwen3-14B"
+ },
+ "hf_Qwen__Qwen3-32B": {
+  "file": "hf_Qwen__Qwen3-32B",
+  "sha256_isi": "110b5a3b53910d494b6e6dec08d97ca05bc1555c9861ffaba7ac77501583b084",
+  "tanggal": "2026-12-01",
+  "ukuran_byte_isi": 9964,
+  "url": "https://huggingface.co/api/models/Qwen/Qwen3-32B"
+ },
+ "models_list": {
+  "file": "models_list.gz",
+  "sha256_isi": "8602d480ae98a04904281eb90dd15c0d7aaaa8408f74f82ebf859a5da2832c4d",
+  "tanggal": "2026-12-01",
+  "ukuran_byte_isi": 917055,
+  "url": "https://openrouter.ai/api/v1/models"
+ }
+}
