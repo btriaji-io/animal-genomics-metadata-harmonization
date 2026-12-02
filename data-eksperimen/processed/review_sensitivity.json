@@ -1,0 +1,171 @@
+{
+ "eksperimen": "exp:review-sensitivity",
+ "seed": 2026,
+ "n_bootstrap": 10000,
+ "bootstrap_klaster_jaringan_semua": {
+  "n_pairs": 590,
+  "n_clusters": 285,
+  "systems": {
+   "B1": {
+    "F1": 0.9064748201438849,
+    "dF1_B3_minus": 0.036406680282372594,
+    "CI95": [
+     0.01589608213323611,
+     0.061344675027942594
+    ]
+   },
+   "B2": {
+    "F1": 0.9113697403760072,
+    "dF1_B3_minus": 0.03151176005025036,
+    "CI95": [
+     0.01305080507111184,
+     0.05419671510767112
+    ]
+   },
+   "B3": {
+    "F1": 0.9428815004262575
+   },
+   "B4": {
+    "F1": 0.9240282685512368,
+    "dF1_B3_minus": 0.01885323187502075,
+    "CI95": [
+     0.0017635915898394502,
+     0.03884792892223103
+    ]
+   },
+   "B5bersih": {
+    "F1": 0.8745762711864407,
+    "dF1_B3_minus": 0.06830522923981686,
+    "CI95": [
+     0.03319683321828499,
+     0.10741431938429645
+    ]
+   },
+   "B6": {
+    "F1": 0.928082191780822,
+    "dF1_B3_minus": 0.01479930864543555,
+    "CI95": [
+     0.0042012626096604305,
+     0.029279628306701316
+    ]
+   }
+  }
+ },
+ "bootstrap_klaster_jaringan_nonExact": {
+  "n_pairs": 68,
+  "n_clusters": 43,
+  "systems": {
+   "B1": {
+    "F1": 0.0,
+    "dF1_B3_minus": 0.7596899224806202,
+    "CI95": [
+     0.6213592233009708,
+     0.8633093525179856
+    ]
+   },
+   "B2": {
+    "F1": 0.136986301369863,
+    "dF1_B3_minus": 0.6227036211107572,
+    "CI95": [
+     0.3866736718705325,
+     0.8244274809160306
+    ]
+   },
+   "B3": {
+    "F1": 0.7596899224806202
+   },
+   "B4": {
+    "F1": 0.4946236559139785,
+    "dF1_B3_minus": 0.2650662665666417,
+    "CI95": [
+     0.07353859818168713,
+     0.48240391365391355
+    ]
+   },
+   "B5bersih": {
+    "F1": 0.35294117647058826,
+    "dF1_B3_minus": 0.4067487460100319,
+    "CI95": [
+     0.19740202602780238,
+     0.6003018529682203
+    ]
+   },
+   "B6": {
+    "F1": 0.7596899224806202,
+    "dF1_B3_minus": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "panggilan_silver_test": {
+  "jaringan+ras": {
+   "pasangan": 617,
+   "B6_panggilan": 599,
+   "B3_panggilan": 66,
+   "penurunan_pct": 89.0
+  },
+  "jaringan": {
+   "pasangan": 590,
+   "B6_panggilan": 572,
+   "B3_panggilan": 60,
+   "penurunan_pct": 89.5
+  },
+  "ras": {
+   "pasangan": 27,
+   "B6_panggilan": 27,
+   "B3_panggilan": 6,
+   "penurunan_pct": 77.8
+  }
+ },
+ "panggilan_pool": {
+  "breed": {
+   "exact": 631,
+   "fuzzy": 24,
+   "llm": 6231,
+   "tanpa_kandidat": 23,
+   "dapat_dikirim": 6886,
+   "penurunan_pct": 9.5
+  },
+  "tissue": {
+   "exact": 1284,
+   "fuzzy": 5,
+   "llm": 6087,
+   "tanpa_kandidat": 7,
+   "dapat_dikirim": 7376,
+   "penurunan_pct": 17.5
+  },
+  "gabungan": {
+   "exact": 1915,
+   "fuzzy": 29,
+   "llm": 12318,
+   "tanpa_kandidat": 30,
+   "dapat_dikirim": 14262,
+   "cek_jumlah": true,
+   "penurunan_pct": 13.6
+  }
+ },
+ "skala": {
+  "n_run": 12,
+  "R2_linear": 0.9492487924860236,
+  "R2_CI95_boot_per_ukuran": [
+   0.9336262623923125,
+   0.9687900839573905
+  ],
+  "loglog_slope": 0.663959106816619,
+  "loglog_slope_CI95_OLS_df10": [
+   0.5920320953777235,
+   0.7358861182555144
+  ],
+  "loglog_slope_rerata_ukuran": 0.6636383371389274,
+  "catatan": "12 run = 4 ukuran x 3 ulangan bersarang; CI bootstrap meresampel ulangan dalam ukuran; CI OLS mengasumsikan run independen (optimistis)."
+ },
+ "margin_noninferioritas": {
+  "delta": 0.03,
+  "item_setara_semua": 17.7,
+  "n_nonExact": 68,
+  "porsi_nonExact_pct": 26.0
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "eksperimen": "exp:main-gold-unlabeled",
+ "catatan": "TANPA label; tanpa P/R/F1; tanpa klaim akurasi",
+ "n_istilah": 288,
+ "n_nilai_unik": 288,
+ "n_records_total": 3924,
+ "konfigurasi": {
+  "T": 98,
+  "M": 0,
+  "k": 5,
+  "prompt": "P1",
+  "model": "qwen/qwen3-32b"
+ },
+ "cakupan_prediksi": {
+  "semua": {
+   "n": 288,
+   "B1": 0.0,
+   "B2": 0.003472222222222222,
+   "B3": 0.5173611111111112,
+   "B4": 0.09375,
+   "B5bersih": 0.5868055555555556,
+   "B5penuh": 0.5868055555555556,
+   "B6": 0.5208333333333334
+  },
+  "breed": {
+   "n": 144,
+   "B1": 0.0,
+   "B2": 0.006944444444444444,
+   "B3": 0.4236111111111111,
+   "B4": 0.020833333333333332,
+   "B5bersih": 0.3333333333333333,
+   "B5penuh": 0.3333333333333333,
+   "B6": 0.4375
+  },
+  "tissue": {
+   "n": 144,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.6111111111111112,
+   "B4": 0.16666666666666666,
+   "B5bersih": 0.8402777777777778,
+   "B5penuh": 0.8402777777777778,
+   "B6": 0.6041666666666666
+  },
+  "breed|ayam": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.3333333333333333,
+   "B4": 0.0,
+   "B5bersih": 0.375,
+   "B5penuh": 0.375,
+   "B6": 0.375
+  },
+  "breed|babi": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.3333333333333333,
+   "B4": 0.0,
+   "B5bersih": 0.041666666666666664,
+   "B5penuh": 0.041666666666666664,
+   "B6": 0.3333333333333333
+  },
+  "breed|domba": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.5,
+   "B4": 0.0,
+   "B5bersih": 0.4583333333333333,
+   "B5penuh": 0.4583333333333333,
+   "B6": 0.5416666666666666
+  },
+  "breed|kambing": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.375,
+   "B4": 0.0,
+   "B5bersih": 0.5416666666666666,
+   "B5penuh": 0.5416666666666666,
+   "B6": 0.375
+  },
+  "breed|kuda": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.041666666666666664,
+   "B3": 0.5833333333333334,
+   "B4": 0.125,
+   "B5bersih": 0.4583333333333333,
+   "B5penuh": 0.4583333333333333,
+   "B6": 0.5833333333333334
+  },
+  "breed|sapi": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.4166666666666667,
+   "B4": 0.0,
+   "B5bersih": 0.125,
+   "B5penuh": 0.125,
+   "B6": 0.4166666666666667
+  },
+  "tissue|ayam": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.625,
+   "B4": 0.16666666666666666,
+   "B5bersih": 0.9583333333333334,
+   "B5penuh": 0.9583333333333334,
+   "B6": 0.625
+  },
+  "tissue|babi": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.7916666666666666,
+   "B4": 0.125,
+   "B5bersih": 0.7916666666666666,
+   "B5penuh": 0.7916666666666666,
+   "B6": 0.7916666666666666
+  },
+  "tissue|domba": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.75,
+   "B4": 0.2916666666666667,
+   "B5bersih": 0.9583333333333334,
+   "B5penuh": 0.9583333333333334,
+   "B6": 0.75
+  },
+  "tissue|kambing": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.4583333333333333,
+   "B4": 0.125,
+   "B5bersih": 0.875,
+   "B5penuh": 0.875,
+   "B6": 0.4583333333333333
+  },
+  "tissue|kuda": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.5416666666666666,
+   "B4": 0.25,
+   "B5bersih": 0.9166666666666666,
+   "B5penuh": 0.9166666666666666,
+   "B6": 0.5
+  },
+  "tissue|sapi": {
+   "n": 24,
+   "B1": 0.0,
+   "B2": 0.0,
+   "B3": 0.5,
+   "B4": 0.041666666666666664,
+   "B5bersih": 0.5416666666666666,
+   "B5penuh": 0.5416666666666666,
+   "B6": 0.5
+  }
+ },
+ "tahap_B3": {
+  "semua": {
+   "llm": 148,
+   "abstain": 139,
+   "fuzzy": 1
+  },
+  "breed": {
+   "llm": 60,
+   "abstain": 83,
+   "fuzzy": 1
+  },
+  "tissue": {
+   "llm": 88,
+   "abstain": 56
+  },
+  "breed|ayam": {
+   "llm": 8,
+   "abstain": 16
+  },
+  "breed|babi": {
+   "abstain": 16,
+   "llm": 8
+  },
+  "breed|domba": {
+   "abstain": 12,
+   "llm": 12
+  },
+  "breed|kambing": {
+   "abstain": 15,
+   "llm": 9
+  },
+  "breed|kuda": {
+   "abstain": 10,
+   "llm": 13,
+   "fuzzy": 1
+  },
+  "breed|sapi": {
+   "abstain": 14,
+   "llm": 10
+  },
+  "tissue|ayam": {
+   "llm": 15,
+   "abstain": 9
+  },
+  "tissue|babi": {
+   "llm": 19,
+   "abstain": 5
+  },
+  "tissue|domba": {
+   "abstain": 6,
+   "llm": 18
+  },
+  "tissue|kambing": {
+   "abstain": 13,
+   "llm": 11
+  },
+  "tissue|kuda": {
+   "llm": 13,
+   "abstain": 11
+  },
+  "tissue|sapi": {
+   "abstain": 12,
+   "llm": 12
+  }
+ },
+ "kesepakatan_berpasangan": {
+  "B1-B2": {
+   "sepakat_semua_item": 0.9965277777777778,
+   "n_keduanya_prediksi": 0,
+   "sepakat_di_keduanya_prediksi": null
+  },
+  "B1-B3": {
+   "sepakat_semua_item": 0.4826388888888889,
+   "n_keduanya_prediksi": 0,
+   "sepakat_di_keduanya_prediksi": null
+  },
+  "B1-B4": {
+   "sepakat_semua_item": 0.90625,
+   "n_keduanya_prediksi": 0,
+   "sepakat_di_keduanya_prediksi": null
+  },
+  "B1-B5bersih": {
+   "sepakat_semua_item": 0.4131944444444444,
+   "n_keduanya_prediksi": 0,
+   "sepakat_di_keduanya_prediksi": null
+  },
+  "B1-B5penuh": {
+   "sepakat_semua_item": 0.4131944444444444,
+   "n_keduanya_prediksi": 0,
+   "sepakat_di_keduanya_prediksi": null
+  },
+  "B1-B6": {
+   "sepakat_semua_item": 0.4791666666666667,
+   "n_keduanya_prediksi": 0,
+   "sepakat_di_keduanya_prediksi": null
+  },
+  "B2-B3": {
+   "sepakat_semua_item": 0.4861111111111111,
+   "n_keduanya_prediksi": 1,
+   "sepakat_di_keduanya_prediksi": 1.0
+  },
+  "B2-B4": {
+   "sepakat_semua_item": 0.90625,
+   "n_keduanya_prediksi": 1,
+   "sepakat_di_keduanya_prediksi": 0.0
+  },
+  "B2-B5bersih": {
+   "sepakat_semua_item": 0.4131944444444444,
+   "n_keduanya_prediksi": 1,
+   "sepakat_di_keduanya_prediksi": 0.0
+  },
+  "B2-B5penuh": {
+   "sepakat_semua_item": 0.4131944444444444,
+   "n_keduanya_prediksi": 1,
+   "sepakat_di_keduanya_prediksi": 0.0
+  },
+  "B2-B6": {
+   "sepakat_semua_item": 0.4791666666666667,
+   "n_keduanya_prediksi": 1,
+   "sepakat_di_keduanya_prediksi": 0.0
+  },
+  "B3-B4": {
+   "sepakat_semua_item": 0.5381944444444444,
+   "n_keduanya_prediksi": 25,
+   "sepakat_di_keduanya_prediksi": 0.72
+  },
+  "B3-B5bersih": {
+   "sepakat_semua_item": 0.4409722222222222,
+   "n_keduanya_prediksi": 109,
+   "sepakat_di_keduanya_prediksi": 0.44036697247706424
+  },
+  "B3-B5penuh": {
+   "sepakat_semua_item": 0.4444444444444444,
+   "n_keduanya_prediksi": 109,
+   "sepakat_di_keduanya_prediksi": 0.44954128440366975
+  },
+  "B3-B6": {
+   "sepakat_semua_item": 0.9756944444444444,
+   "n_keduanya_prediksi": 148,
+   "sepakat_di_keduanya_prediksi": 0.972972972972973
+  },
+  "B4-B5bersih": {
+   "sepakat_semua_item": 0.4618055555555556,
+   "n_keduanya_prediksi": 27,
+   "sepakat_di_keduanya_prediksi": 0.5185185185185185
+  },
+  "B4-B5penuh": {
+   "sepakat_semua_item": 0.4618055555555556,
+   "n_keduanya_prediksi": 27,
+   "sepakat_di_keduanya_prediksi": 0.5185185185185185
+  },
+  "B4-B6": {
+   "sepakat_semua_item": 0.5381944444444444,
+   "n_keduanya_prediksi": 25,
+   "sepakat_di_keduanya_prediksi": 0.76
+  },
+  "B5bersih-B5penuh": {
+   "sepakat_semua_item": 0.9965277777777778,
+   "n_keduanya_prediksi": 169,
+   "sepakat_di_keduanya_prediksi": 0.9940828402366864
+  },
+  "B5bersih-B6": {
+   "sepakat_semua_item": 0.4409722222222222,
+   "n_keduanya_prediksi": 109,
+   "sepakat_di_keduanya_prediksi": 0.44954128440366975
+  },
+  "B5penuh-B6": {
+   "sepakat_semua_item": 0.4444444444444444,
+   "n_keduanya_prediksi": 109,
+   "sepakat_di_keduanya_prediksi": 0.45871559633027525
+  }
+ },
+ "kesepakatan_non_exact_semua_item": {
+  "B1-B2": 0.9965277777777778,
+  "B1-B3": 0.4826388888888889,
+  "B1-B4": 0.90625,
+  "B1-B5bersih": 0.4131944444444444,
+  "B1-B5penuh": 0.4131944444444444,
+  "B1-B6": 0.4791666666666667,
+  "B2-B3": 0.4861111111111111,
+  "B2-B4": 0.90625,
+  "B2-B5bersih": 0.4131944444444444,
+  "B2-B5penuh": 0.4131944444444444,
+  "B2-B6": 0.4791666666666667,
+  "B3-B4": 0.5381944444444444,
+  "B3-B5bersih": 0.4409722222222222,
+  "B3-B5penuh": 0.4444444444444444,
+  "B3-B6": 0.9756944444444444,
+  "B4-B5bersih": 0.4618055555555556,
+  "B4-B5penuh": 0.4618055555555556,
+  "B4-B6": 0.5381944444444444,
+  "B5bersih-B5penuh": 0.9965277777777778,
+  "B5bersih-B6": 0.4409722222222222,
+  "B5penuh-B6": 0.4444444444444444
+ },
+ "n_istilah_ketujuh_sistem_sama_dan_terisi": 0,
+ "biaya": {
+  "B3": {
+   "calls": 287,
+   "retries": 0,
+   "prompt_tokens": 55097,
+   "completion_tokens": 3429,
+   "cost_usd": 0.005378,
+   "latency_p50_s": 1.654,
+   "latency_p95_s": 2.4059
+  },
+  "B6": {
+   "calls": 288,
+   "retries": 0,
+   "prompt_tokens": 55289,
+   "completion_tokens": 3453,
+   "cost_usd": 0.00539,
+   "latency_p50_s": 1.9,
+   "latency_p95_s": 3.1293999999999995
+  },
+  "total": {
+   "calls": 575,
+   "retries": 0,
+   "prompt_tokens": 110386,
+   "completion_tokens": 6882,
+   "cost_usd": 0.010768,
+   "latency_p50_s": 1.748,
+   "latency_p95_s": 2.776199999999999
+  }
+ },
+ "penurunan_panggilan": {
+  "B3_panggilan": 287,
+  "B6_panggilan": 288,
+  "penurunan": 0.00347222222222221,
+  "kriteria_ge_60pct": false,
+  "usd_B3": 0.005378,
+  "usd_B6": 0.00539,
+  "usd_penurunan": 0.0022263450834879572,
+  "nilai_non_exact": 288
+ },
+ "provider_model": {
+  "DeepInfra | qwen/qwen3-32b": 575
+ },
+ "B5_penuh_sumber_prediksi": {
+  "uberon|GOOD": 117,
+  "vbo|GOOD": 48,
+  "uberon|HIGH": 2,
+  "atlas|HIGH": 1,
+  "faang|HIGH": 1
+ },
+ "B5_penuh_prediksi_faang": 1,
+ "zooma": {
+  "cache": 5,
+  "jaringan": 283,
+  "non200": 0
+ },
+ "B4_B5_versi": {
+  "text2term": "4.1.2",
+  "owlready2": "0.51",
+  "sparse-dot-topn": "1.2.1",
+  "rapidfuzz": "3.14.6",
+  "scikit-learn": "1.9.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "nltk": "3.10.4",
+  "gensim": "4.4.0",
+  "bioregistry": "0.15.16"
+ },
+ "waktu_dinding_s": 657.7471759319305
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it."
+title: "Cost-Aware LLM Cascade for Integrating Livestock Genomic Sample Metadata into a Knowledge Graph"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/btriaji-io/animal-genomics-metadata-harmonization"
+authors:
+  - family-names: Triaji
+    given-names: Bagas
+    affiliation: "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"
+  - family-names: Cahyadi
+    given-names: Yagus
+    affiliation: "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"
+  - family-names: Redjeki
+    given-names: Sri
+    affiliation: "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"
+  - family-names: Prayitno
+    given-names: Edy
+    affiliation: "Faculty of Information Technology, Universitas Teknologi Digital Indonesia"
