@@ -2,8 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24751747.svg)](https://doi.org/10.5281/zenodo.24751747)
 
-Artifacts for the paper *Cost-Aware LLM Cascade for Integrating Livestock Genomic Sample
-Metadata into a Knowledge Graph: A Stage-wise Ablation*. An Exact → Fuzzy → LLM cascade maps
+Artifacts for the paper *Cost-Aware LLM Cascade for Harmonizing Sample Metadata into a
+Knowledge Graph: A Stage-wise Ablation on Livestock Genomic Records*. An Exact → Fuzzy → LLM cascade maps
 free-text sample metadata (FAANG/BioSamples, ENA, AnimalQTLdb) to ontology terms (UBERON, VBO)
 and links them in a knowledge graph (LadybugDB/Cypher).
 
