@@ -1,0 +1,1322 @@
+{
+ "angka": {
+  "9031": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 70348,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 69717,
+   "breed_bermakna_tanpa_placeholder": 46494,
+   "breed_placeholder": 4891,
+   "breed_terisi_termasuk_placeholder": 51385,
+   "datahub_dcc_faang_total": 1316,
+   "faang_breed_placeholder": 1,
+   "faang_breed_terisi_bermakna": 5859,
+   "faang_terbuang": 16841,
+   "faang_via_datahub_saja_dikeluarkan": 114,
+   "info_proxy_tambahan_tanpa_placeholder": 6948,
+   "non_faang": 115421,
+   "placeholder_per_nilai_breed": {
+    "missing": 3390,
+    "not applicable": 986,
+    "not collected": 416,
+    "not determined": 24,
+    "not provided": 75
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 781,
+    "not applicable": 6
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 45141,
+   "pool_breed_saja_tanpa_placeholder": 1353,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 69151,
+   "pool_tissue_saja_tanpa_placeholder": 23223,
+   "proxy_breed_bermakna": 25851,
+   "proxy_breed_placeholder_any": 5411,
+   "proxy_breed_terisi_termasuk_placeholder": 30972,
+   "scientific_name_ena_top5": {
+    "Gallus gallus": 128963,
+    "Gallus gallus gallus": 3097,
+    "Gallus gallus jabouillei": 25,
+    "Gallus gallus murghi": 78,
+    "Gallus gallus spadiceus": 78
+   },
+   "semua_ena": 132262,
+   "terisi_bermakna_cultivar": 9529,
+   "terisi_bermakna_strain": 12806,
+   "terisi_bermakna_sub_species": 2795,
+   "terisi_bermakna_variety": 1187,
+   "tissue_bermakna_tanpa_placeholder": 68364,
+   "tissue_placeholder": 787,
+   "tissue_terisi_termasuk_placeholder": 69151,
+   "top10_breed": [
+    [
+     "ail",
+     8813
+    ],
+    [
+     "white plymouth rock",
+     4915
+    ],
+    [
+     "rhode island red",
+     3079
+    ],
+    [
+     "virginia lines",
+     2667
+    ],
+    [
+     "white leghorn",
+     1929
+    ],
+    [
+     "chicken",
+     1516
+    ],
+    [
+     "cobb500 broiler",
+     1193
+    ],
+    [
+     "f2 descendant",
+     741
+    ],
+    [
+     "leghorn",
+     710
+    ],
+    [
+     "ross 308",
+     651
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "ail",
+     8687
+    ],
+    [
+     "gallus",
+     2717
+    ],
+    [
+     "gut microbiota",
+     1556
+    ],
+    [
+     "chicken",
+     952
+    ],
+    [
+     "baicheng-you chicken",
+     844
+    ],
+    [
+     "f2",
+     705
+    ],
+    [
+     "wl-36",
+     392
+    ],
+    [
+     "lohmann brown",
+     352
+    ],
+    [
+     "white leghorns",
+     343
+    ],
+    [
+     "yw",
+     316
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "blood",
+     27465
+    ],
+    [
+     "liver",
+     4425
+    ],
+    [
+     "basilar papilla",
+     3831
+    ],
+    [
+     "basilar papillae",
+     2400
+    ],
+    [
+     "whole blood",
+     1986
+    ],
+    [
+     "cecum",
+     1438
+    ],
+    [
+     "ovary",
+     1167
+    ],
+    [
+     "spleen",
+     1006
+    ],
+    [
+     "ileum",
+     922
+    ],
+    [
+     "breast muscle",
+     863
+    ]
+   ],
+   "unik_breed_norm_bermakna": 1994,
+   "unik_proxy_breed_gabungan": 824,
+   "unik_tissue_norm_bermakna": 1639
+  },
+  "9796": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 6495,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 6460,
+   "breed_bermakna_tanpa_placeholder": 4237,
+   "breed_placeholder": 233,
+   "breed_terisi_termasuk_placeholder": 4470,
+   "datahub_dcc_faang_total": 163,
+   "faang_breed_placeholder": 22,
+   "faang_breed_terisi_bermakna": 1936,
+   "faang_terbuang": 4015,
+   "faang_via_datahub_saja_dikeluarkan": 37,
+   "info_proxy_tambahan_tanpa_placeholder": 105,
+   "non_faang": 20410,
+   "placeholder_per_nilai_breed": {
+    "missing": 54,
+    "na": 60,
+    "not applicable": 10,
+    "not collected": 92,
+    "not provided": 17
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 20
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 3725,
+   "pool_breed_saja_tanpa_placeholder": 512,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 5968,
+   "pool_tissue_saja_tanpa_placeholder": 2223,
+   "proxy_breed_bermakna": 488,
+   "proxy_breed_placeholder_any": 56,
+   "proxy_breed_terisi_termasuk_placeholder": 544,
+   "scientific_name_ena_top5": {
+    "Equus caballus": 24425
+   },
+   "semua_ena": 24425,
+   "terisi_bermakna_cultivar": 179,
+   "terisi_bermakna_strain": 438,
+   "terisi_bermakna_sub_species": 0,
+   "terisi_bermakna_variety": 0,
+   "tissue_bermakna_tanpa_placeholder": 5948,
+   "tissue_placeholder": 20,
+   "tissue_terisi_termasuk_placeholder": 5968,
+   "top10_breed": [
+    [
+     "thoroughbred",
+     907
+    ],
+    [
+     "quarter_horse",
+     213
+    ],
+    [
+     "warmblood",
+     208
+    ],
+    [
+     "northeast draft horse",
+     204
+    ],
+    [
+     "welsh",
+     204
+    ],
+    [
+     "quarter horse",
+     160
+    ],
+    [
+     "mongolian horse",
+     157
+    ],
+    [
+     "standardbred",
+     125
+    ],
+    [
+     "equine",
+     116
+    ],
+    [
+     "pony-mix",
+     108
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "eukariote",
+     108
+    ],
+    [
+     "horse",
+     106
+    ],
+    [
+     "equus",
+     60
+    ],
+    [
+     "warmblood",
+     46
+    ],
+    [
+     "thoroughbred",
+     33
+    ],
+    [
+     "chinese local varieties",
+     12
+    ],
+    [
+     "tissue",
+     9
+    ],
+    [
+     "e.derm (nbl-6)-quarterhorse",
+     3
+    ],
+    [
+     "arabian",
+     2
+    ],
+    [
+     "belgian draft",
+     2
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "blood",
+     1540
+    ],
+    [
+     "bone",
+     353
+    ],
+    [
+     "faeces",
+     204
+    ],
+    [
+     "endometrium",
+     190
+    ],
+    [
+     "synovial fluid",
+     151
+    ],
+    [
+     "gluteal muscle",
+     143
+    ],
+    [
+     "liver",
+     122
+    ],
+    [
+     "buffy coat",
+     112
+    ],
+    [
+     "skin biopsy from neck",
+     108
+    ],
+    [
+     "feces",
+     105
+    ]
+   ],
+   "unik_breed_norm_bermakna": 219,
+   "unik_proxy_breed_gabungan": 88,
+   "unik_tissue_norm_bermakna": 346
+  },
+  "9823": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 72697,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 72486,
+   "breed_bermakna_tanpa_placeholder": 33303,
+   "breed_placeholder": 6788,
+   "breed_terisi_termasuk_placeholder": 40091,
+   "datahub_dcc_faang_total": 2642,
+   "faang_breed_placeholder": 7,
+   "faang_breed_terisi_bermakna": 8495,
+   "faang_terbuang": 21588,
+   "faang_via_datahub_saja_dikeluarkan": 72,
+   "info_proxy_tambahan_tanpa_placeholder": 6665,
+   "non_faang": 121318,
+   "placeholder_per_nilai_breed": {
+    "missing": 4743,
+    "n/a": 64,
+    "not applicable": 588,
+    "not collected": 1291,
+    "not determined": 17,
+    "not provided": 85
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 184,
+    "not applicable": 14,
+    "not collected": 4
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 32369,
+   "pool_breed_saja_tanpa_placeholder": 934,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 71754,
+   "pool_tissue_saja_tanpa_placeholder": 39183,
+   "proxy_breed_bermakna": 14556,
+   "proxy_breed_placeholder_any": 7145,
+   "proxy_breed_terisi_termasuk_placeholder": 21450,
+   "scientific_name_ena_top5": {
+    "Sus scrofa": 130444,
+    "Sus scrofa domesticus": 11990,
+    "Sus scrofa scrofa": 459,
+    "Sus scrofa ussuricus": 4,
+    "Sus scrofa vittatus": 6
+   },
+   "semua_ena": 142906,
+   "terisi_bermakna_cultivar": 1459,
+   "terisi_bermakna_strain": 12375,
+   "terisi_bermakna_sub_species": 1892,
+   "terisi_bermakna_variety": 0,
+   "tissue_bermakna_tanpa_placeholder": 71552,
+   "tissue_placeholder": 202,
+   "tissue_terisi_termasuk_placeholder": 71754,
+   "top10_breed": [
+    [
+     "duroc",
+     3406
+    ],
+    [
+     "large white",
+     1763
+    ],
+    [
+     "yorkshire",
+     1028
+    ],
+    [
+     "landrace",
+     955
+    ],
+    [
+     "large white x landrance",
+     945
+    ],
+    [
+     "pig",
+     944
+    ],
+    [
+     "ningxiang",
+     857
+    ],
+    [
+     "wuzhishan pig",
+     794
+    ],
+    [
+     "swiss large white",
+     711
+    ],
+    [
+     "large white x landrace",
+     706
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "domesticus",
+     1644
+    ],
+    [
+     "largewhitemeishan",
+     1062
+    ],
+    [
+     "german landrace",
+     796
+    ],
+    [
+     "pig",
+     468
+    ],
+    [
+     "domestic pig",
+     420
+    ],
+    [
+     "landrace",
+     367
+    ],
+    [
+     "large white",
+     346
+    ],
+    [
+     "cross-bred large white",
+     337
+    ],
+    [
+     "hampshire",
+     304
+    ],
+    [
+     "duroc",
+     240
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "tail",
+     16817
+    ],
+    [
+     "ear",
+     5000
+    ],
+    [
+     "blood",
+     4880
+    ],
+    [
+     "feces",
+     4431
+    ],
+    [
+     "liver",
+     2362
+    ],
+    [
+     "muscle",
+     1915
+    ],
+    [
+     "connective tissue",
+     1509
+    ],
+    [
+     "lung",
+     1329
+    ],
+    [
+     "faeces",
+     1150
+    ],
+    [
+     "longissimus dorsi muscle",
+     916
+    ]
+   ],
+   "unik_breed_norm_bermakna": 1239,
+   "unik_proxy_breed_gabungan": 1608,
+   "unik_tissue_norm_bermakna": 2454
+  },
+  "9913": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 41190,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 41116,
+   "breed_bermakna_tanpa_placeholder": 25961,
+   "breed_placeholder": 2491,
+   "breed_terisi_termasuk_placeholder": 28452,
+   "datahub_dcc_faang_total": 803,
+   "faang_breed_placeholder": 18,
+   "faang_breed_terisi_bermakna": 11715,
+   "faang_terbuang": 22588,
+   "faang_via_datahub_saja_dikeluarkan": 211,
+   "info_proxy_tambahan_tanpa_placeholder": 4593,
+   "non_faang": 155797,
+   "placeholder_per_nilai_breed": {
+    "missing": 1350,
+    "not applicable": 344,
+    "not collected": 797
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 207
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 23428,
+   "pool_breed_saja_tanpa_placeholder": 2533,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 38790,
+   "pool_tissue_saja_tanpa_placeholder": 15155,
+   "proxy_breed_bermakna": 9041,
+   "proxy_breed_placeholder_any": 2662,
+   "proxy_breed_terisi_termasuk_placeholder": 11165,
+   "scientific_name_ena_top5": {
+    "Bos Taurus;Bos taurus": 161,
+    "Bos indicus;Bos taurus": 23,
+    "Bos taurus": 178201
+   },
+   "semua_ena": 178385,
+   "terisi_bermakna_cultivar": 1334,
+   "terisi_bermakna_strain": 8005,
+   "terisi_bermakna_sub_species": 425,
+   "terisi_bermakna_variety": 0,
+   "tissue_bermakna_tanpa_placeholder": 38583,
+   "tissue_placeholder": 207,
+   "tissue_terisi_termasuk_placeholder": 38790,
+   "top10_breed": [
+    [
+     "holstein",
+     5742
+    ],
+    [
+     "cattle",
+     1169
+    ],
+    [
+     "holstein-friesian",
+     1030
+    ],
+    [
+     "hfxj",
+     658
+    ],
+    [
+     "jersey",
+     652
+    ],
+    [
+     "angus",
+     634
+    ],
+    [
+     "simmental cattle",
+     400
+    ],
+    [
+     "hereford",
+     364
+    ],
+    [
+     "misssing",
+     364
+    ],
+    [
+     "xb",
+     360
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "holstein",
+     1316
+    ],
+    [
+     "holstein friesian",
+     892
+    ],
+    [
+     "bos taurus",
+     773
+    ],
+    [
+     "mammals",
+     741
+    ],
+    [
+     "eukaryotic",
+     320
+    ],
+    [
+     "montbeliarde",
+     264
+    ],
+    [
+     "cattle",
+     149
+    ],
+    [
+     "holstein-friesian",
+     140
+    ],
+    [
+     "normande",
+     132
+    ],
+    [
+     "angus",
+     126
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "blood",
+     8467
+    ],
+    [
+     "whole blood",
+     2710
+    ],
+    [
+     "sperm",
+     1736
+    ],
+    [
+     "liver",
+     1302
+    ],
+    [
+     "rumen",
+     1244
+    ],
+    [
+     "ear punch, sperm, or blood",
+     1126
+    ],
+    [
+     "white blood cells",
+     1052
+    ],
+    [
+     "semen",
+     881
+    ],
+    [
+     "muscle",
+     586
+    ],
+    [
+     "longissimus dorsi",
+     582
+    ]
+   ],
+   "unik_breed_norm_bermakna": 1693,
+   "unik_proxy_breed_gabungan": 718,
+   "unik_tissue_norm_bermakna": 1510
+  },
+  "9925": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 15745,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 15690,
+   "breed_bermakna_tanpa_placeholder": 9934,
+   "breed_placeholder": 1384,
+   "breed_terisi_termasuk_placeholder": 11318,
+   "datahub_dcc_faang_total": 81,
+   "faang_breed_placeholder": 15,
+   "faang_breed_terisi_bermakna": 2095,
+   "faang_terbuang": 4913,
+   "faang_via_datahub_saja_dikeluarkan": 0,
+   "info_proxy_tambahan_tanpa_placeholder": 10127,
+   "non_faang": 31536,
+   "placeholder_per_nilai_breed": {
+    "missing": 1003,
+    "not applicable": 259,
+    "not collected": 122
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 55
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 9870,
+   "pool_breed_saja_tanpa_placeholder": 64,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 15681,
+   "pool_tissue_saja_tanpa_placeholder": 5756,
+   "proxy_breed_bermakna": 11967,
+   "proxy_breed_placeholder_any": 2016,
+   "proxy_breed_terisi_termasuk_placeholder": 13961,
+   "scientific_name_ena_top5": {
+    "Capra hircus": 36449
+   },
+   "semua_ena": 36449,
+   "terisi_bermakna_cultivar": 397,
+   "terisi_bermakna_strain": 11756,
+   "terisi_bermakna_sub_species": 0,
+   "terisi_bermakna_variety": 55,
+   "tissue_bermakna_tanpa_placeholder": 15626,
+   "tissue_placeholder": 55,
+   "tissue_terisi_termasuk_placeholder": 15681,
+   "top10_breed": [
+    [
+     "inner mongolia cashmere goat",
+     996
+    ],
+    [
+     "goat",
+     467
+    ],
+    [
+     "zhongwei goat",
+     455
+    ],
+    [
+     "alpine",
+     418
+    ],
+    [
+     "saanen",
+     400
+    ],
+    [
+     "dazu black goat",
+     320
+    ],
+    [
+     "hechuan white goat",
+     304
+    ],
+    [
+     "haimen white goat",
+     208
+    ],
+    [
+     "banjiao goat",
+     202
+    ],
+    [
+     "murciano -granadina",
+     198
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "domestic goat",
+     216
+    ],
+    [
+     "goat",
+     114
+    ],
+    [
+     "aerbasi",
+     110
+    ],
+    [
+     "eukaryotic",
+     69
+    ],
+    [
+     "yiling goat",
+     65
+    ],
+    [
+     "mammals",
+     62
+    ],
+    [
+     "boer goat",
+     51
+    ],
+    [
+     "nuclear dna",
+     30
+    ],
+    [
+     "no collected",
+     27
+    ],
+    [
+     "dairy goat",
+     21
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "blood",
+     6061
+    ],
+    [
+     "white blood cells",
+     1387
+    ],
+    [
+     "ear tissue",
+     771
+    ],
+    [
+     "skin",
+     721
+    ],
+    [
+     "ear pinna",
+     396
+    ],
+    [
+     "ear",
+     304
+    ],
+    [
+     "rumen",
+     275
+    ],
+    [
+     "mammary gland",
+     245
+    ],
+    [
+     "liver",
+     228
+    ],
+    [
+     "ovary",
+     208
+    ]
+   ],
+   "unik_breed_norm_bermakna": 1016,
+   "unik_proxy_breed_gabungan": 7712,
+   "unik_tissue_norm_bermakna": 554
+  },
+  "9940": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 37704,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 37668,
+   "breed_bermakna_tanpa_placeholder": 19526,
+   "breed_placeholder": 1632,
+   "breed_terisi_termasuk_placeholder": 21158,
+   "datahub_dcc_faang_total": 652,
+   "faang_breed_placeholder": 17,
+   "faang_breed_terisi_bermakna": 3659,
+   "faang_terbuang": 8433,
+   "faang_via_datahub_saja_dikeluarkan": 0,
+   "info_proxy_tambahan_tanpa_placeholder": 1036,
+   "non_faang": 55232,
+   "placeholder_per_nilai_breed": {
+    "missing": 1084,
+    "not applicable": 146,
+    "not collected": 402
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 62
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 19042,
+   "pool_breed_saja_tanpa_placeholder": 484,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 37246,
+   "pool_tissue_saja_tanpa_placeholder": 18142,
+   "proxy_breed_bermakna": 5997,
+   "proxy_breed_placeholder_any": 3646,
+   "proxy_breed_terisi_termasuk_placeholder": 8060,
+   "scientific_name_ena_top5": {
+    "Ovis aries": 63552,
+    "Ovis aries musimon": 113
+   },
+   "semua_ena": 63665,
+   "terisi_bermakna_cultivar": 2218,
+   "terisi_bermakna_strain": 3746,
+   "terisi_bermakna_sub_species": 33,
+   "terisi_bermakna_variety": 337,
+   "tissue_bermakna_tanpa_placeholder": 37184,
+   "tissue_placeholder": 62,
+   "tissue_terisi_termasuk_placeholder": 37246,
+   "top10_breed": [
+    [
+     "hu sheep",
+     4386
+    ],
+    [
+     "sheep",
+     2365
+    ],
+    [
+     "small-tailed_han",
+     1935
+    ],
+    [
+     "tibetan sheep",
+     1280
+    ],
+    [
+     "huameng",
+     454
+    ],
+    [
+     "tan sheep",
+     332
+    ],
+    [
+     "small-tail han sheep",
+     258
+    ],
+    [
+     "texel cross",
+     208
+    ],
+    [
+     "liangshan black sheep",
+     203
+    ],
+    [
+     "ysat",
+     187
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "black tibetan sheep",
+     852
+    ],
+    [
+     "tibetan sheep",
+     432
+    ],
+    [
+     "alpine merino",
+     337
+    ],
+    [
+     "duolang sheep",
+     328
+    ],
+    [
+     "hu sheep",
+     262
+    ],
+    [
+     "sheep",
+     141
+    ],
+    [
+     "chinese merino sheep",
+     120
+    ],
+    [
+     "sheep blood genome",
+     115
+    ],
+    [
+     "f2 hybrids of texel and kazakh sheep",
+     110
+    ],
+    [
+     "up to 5 pen raised, nematode naïve, outbreed romney sheep",
+     100
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "blood",
+     9856
+    ],
+    [
+     "ear biopsy",
+     6313
+    ],
+    [
+     "muscle",
+     1427
+    ],
+    [
+     "liver",
+     1227
+    ],
+    [
+     "rumen",
+     1022
+    ],
+    [
+     "serum",
+     952
+    ],
+    [
+     "skin",
+     928
+    ],
+    [
+     "white blood cells",
+     486
+    ],
+    [
+     "lung",
+     459
+    ],
+    [
+     "ileum",
+     444
+    ]
+   ],
+   "unik_breed_norm_bermakna": 611,
+   "unik_proxy_breed_gabungan": 877,
+   "unik_tissue_norm_bermakna": 880
+  },
+  "TOTAL": {
+   "POOL_breed_atau_tissue_dengan_placeholder": 244179,
+   "POOL_breed_atau_tissue_tanpa_placeholder": 243137,
+   "breed_bermakna_tanpa_placeholder": 139455,
+   "breed_placeholder": 17419,
+   "breed_terisi_termasuk_placeholder": 156874,
+   "datahub_dcc_faang_total": 5657,
+   "faang_breed_placeholder": 80,
+   "faang_breed_terisi_bermakna": 33759,
+   "faang_terbuang": 78378,
+   "faang_via_datahub_saja_dikeluarkan": 434,
+   "info_proxy_tambahan_tanpa_placeholder": 29474,
+   "non_faang": 499714,
+   "placeholder_per_nilai_breed": {
+    "missing": 11624,
+    "n/a": 64,
+    "na": 60,
+    "not applicable": 2333,
+    "not collected": 3120,
+    "not determined": 41,
+    "not provided": 177
+   },
+   "placeholder_per_nilai_tissue": {
+    "missing": 1309,
+    "not applicable": 20,
+    "not collected": 4
+   },
+   "pool_breed_dan_tissue_tanpa_placeholder": 133575,
+   "pool_breed_saja_tanpa_placeholder": 5880,
+   "pool_tissue_saja_dengan_placeholder_total_tissue": 238590,
+   "pool_tissue_saja_tanpa_placeholder": 103682,
+   "proxy_breed_bermakna": 67900,
+   "proxy_breed_placeholder_any": 20936,
+   "proxy_breed_terisi_termasuk_placeholder": 86152,
+   "scientific_name_ena_top5": null,
+   "semua_ena": 578092,
+   "terisi_bermakna_cultivar": 15116,
+   "terisi_bermakna_strain": 49126,
+   "terisi_bermakna_sub_species": 5145,
+   "terisi_bermakna_variety": 1579,
+   "tissue_bermakna_tanpa_placeholder": 237257,
+   "tissue_placeholder": 1333,
+   "tissue_terisi_termasuk_placeholder": 238590,
+   "top10_breed": [
+    [
+     "ail",
+     8813
+    ],
+    [
+     "holstein",
+     5743
+    ],
+    [
+     "white plymouth rock",
+     4915
+    ],
+    [
+     "hu sheep",
+     4386
+    ],
+    [
+     "duroc",
+     3406
+    ],
+    [
+     "rhode island red",
+     3079
+    ],
+    [
+     "virginia lines",
+     2667
+    ],
+    [
+     "sheep",
+     2366
+    ],
+    [
+     "small-tailed_han",
+     1935
+    ],
+    [
+     "white leghorn",
+     1929
+    ]
+   ],
+   "top10_proxy_breed": [
+    [
+     "ail",
+     8687
+    ],
+    [
+     "gallus",
+     2717
+    ],
+    [
+     "domesticus",
+     1686
+    ],
+    [
+     "gut microbiota",
+     1565
+    ],
+    [
+     "holstein",
+     1316
+    ],
+    [
+     "largewhitemeishan",
+     1062
+    ],
+    [
+     "chicken",
+     952
+    ],
+    [
+     "holstein friesian",
+     892
+    ],
+    [
+     "black tibetan sheep",
+     852
+    ],
+    [
+     "baicheng-you chicken",
+     844
+    ]
+   ],
+   "top10_tissue": [
+    [
+     "blood",
+     58269
+    ],
+    [
+     "tail",
+     16889
+    ],
+    [
+     "liver",
+     9666
+    ],
+    [
+     "ear biopsy",
+     6358
+    ],
+    [
+     "ear",
+     6103
+    ],
+    [
+     "whole blood",
+     5621
+    ],
+    [
+     "feces",
+     4883
+    ],
+    [
+     "muscle",
+     4716
+    ],
+    [
+     "basilar papilla",
+     3831
+    ],
+    [
+     "white blood cells",
+     2988
+    ]
+   ],
+   "unik_breed_norm_bermakna": 6676,
+   "unik_proxy_breed_gabungan": 11695,
+   "unik_tissue_norm_bermakna": 6134
+  }
+ },
+ "biosamples": {
+  "akun_hanya_Breed_kapital": 99,
+  "akun_kedua_kunci": 0,
+  "akun_kunci_Breed_kapital": 99,
+  "akun_kunci_breed_huruf_kecil": 192846,
+  "baris_mentah_tanpa_dedup": 192945,
+  "biosamples_accession_unik_total": 192945,
+  "biosamples_cocok_ke_ena_enam_spesies": 191257,
+  "biosamples_tidak_cocok_ke_ena": 1688,
+  "biosamples_tidak_cocok_organism_mentah_top10": [
+   [
+    "[Sus scrofa]",
+    737
+   ],
+   [
+    "[Ovis aries]",
+    324
+   ],
+   [
+    "[Bos taurus]",
+    306
+   ],
+   [
+    "[Gallus gallus]",
+    195
+   ],
+   [
+    "[Capra hircus]",
+    110
+   ],
+   [
+    "[Equus caballus]",
+    16
+   ]
+  ],
+  "duplikat_baris_dibuang": 0,
+  "faang_cocok_ena_total": 77944,
+  "pasangan_accession_kunci_unik": 192945
+ },
+ "faang": {
+  "catatan": "anti-join pada sample_accession; cocok_via_secondary hanya diagnostik, TIDAK dikeluarkan dari pool",
+  "cocok_ke_ena_enam_spesies": 77944,
+  "cocok_organism": 3322,
+  "cocok_specimen": 74622,
+  "cocok_via_secondary_accession_tambahan_diagnostik": 0,
+  "id_faang_unik_gabungan": 81810,
+  "id_organism_unik": 4237,
+  "id_specimen_unik": 77573
+ },
+ "gerbang": {
+  "RESMI_breed_atau_tissue_dengan_placeholder": [
+   244179,
+   "LOLOS: total pool >= 50.000 -> kurva skala sesuai rencana"
+  ],
+  "RESMI_breed_atau_tissue_tanpa_placeholder": [
+   243137,
+   "LOLOS: total pool >= 50.000 -> kurva skala sesuai rencana"
+  ],
+  "ambang": 50000,
+  "non_faang_tanpa_filter_atribut": 499714,
+  "per_spesies_ge_50000_dengan_placeholder": {
+   "ayam": true,
+   "babi": true,
+   "domba": false,
+   "kambing": false,
+   "kuda": false,
+   "sapi": false
+  },
+  "per_spesies_ge_50000_tanpa_placeholder": {
+   "ayam": true,
+   "babi": true,
+   "domba": false,
+   "kambing": false,
+   "kuda": false,
+   "sapi": false
+  }
+ },
+ "pilot": "f",
+ "placeholder_list": [
+  "missing",
+  "not collected",
+  "not applicable",
+  "na",
+  "n/a",
+  "n.a.",
+  "unknown",
+  "-",
+  "--",
+  "not provided",
+  "not available",
+  "not determined",
+  "not specified",
+  "none",
+  "null",
+  "nd",
+  "unspecified",
+  "?",
+  "restricted access",
+  "not known",
+  "unk"
+ ],
+ "seed": 42,
+ "spesies": {
+  "9031": "ayam",
+  "9796": "kuda",
+  "9823": "babi",
+  "9913": "sapi",
+  "9925": "kambing",
+  "9940": "domba"
+ }
+}

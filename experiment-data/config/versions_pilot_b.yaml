@@ -1,0 +1,40 @@
+# Provenans pilot (b), dibangkitkan oleh pilot_b_silver_breed.py
+tanggal_unduh: "2026-12-01"
+versi:
+  python: "3.13.14"
+  requests: "2.34.2"
+parameter:
+  ambang_gerbang_i: 200
+  ambang_gerbang_ii: 0.7
+  normalisasi: "trim+lowercase"
+sumber:
+  faang_organism:
+    hits_diterima: 4237
+    sha256: "b9b410da5f0a449d530f55369b6a7f9de329e5ecb10faf8c39f079969086fdf4"
+    tanggal: "2026-12-01"
+    total_api: 4237
+    ukuran_byte: 38282
+    url: "https://api.faang.org/data/organism/_search/?size=10000&_source=biosampleId,breed,organism,standardMet"
+  vbo_obo:
+    catatan: "URL rilis bertanggal"
+    data_version_header: "releases/2026-11-17"
+    sha256: "c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97"
+    tanggal: "2026-12-01"
+    ukuran_byte: 21426053
+    url: "http://purl.obolibrary.org/obo/vbo/releases/2026-11-17/vbo.obo"
+    url_final: "https://raw.githubusercontent.com/monarch-initiative/vertebrate-breed-ontology/v2026-11-17/vbo.obo"
+  ols4_vbo:
+    loaded: "2026-11-27T00:08:03.970467872"
+    numberOfTerms: 20489
+    status: "LOADED"
+    tanggal: "2026-12-01"
+    updated: "2026-11-27T00:08:03.970467872"
+    url: "https://www.ebi.ac.uk/ols4/api/ontologies/vbo"
+    version: "2026-11-17"
+berkas_raw:
+  - path: "raw/faang/organism.breed.json.gz"
+    sha256: "b9b410da5f0a449d530f55369b6a7f9de329e5ecb10faf8c39f079969086fdf4"
+    ukuran_byte: 38282
+  - path: "raw/ontology/vbo-2026-11-17.obo"
+    sha256: "c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97"
+    ukuran_byte: 21426053

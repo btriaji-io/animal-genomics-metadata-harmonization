@@ -10,24 +10,24 @@ Frozen configuration: `T=98, M=0, k=5`, prompt P1, `qwen/qwen3-32b`, temperature
 ## Contents
 | Path | What |
 |---|---|
-| `data-eksperimen/src/` | code: `cascade/`, `baselines/`, `main/`, `scale/`, `figures/`, and the three `pilot/` scripts that build the Silver split and freeze the configuration |
-| `data-eksperimen/config/cascade_frozen.yaml` | frozen configuration and prompt P1 (with SHA-256) |
-| `data-eksperimen/config/versions_*.yaml`, `requirements_*.lock` | run provenance and pinned dependencies |
-| `data-eksperimen/processed/silver/` | Silver pair lists (`silver_dev.csv`, sealed test split) |
-| `data-eksperimen/raw/openrouter/main_replay_cache.jsonl` | cached LLM responses for offline replay |
-| `data-eksperimen/processed/main_*`, `review_sensitivity.json` | outputs behind the reported results |
+| `experiment-data/src/` | code: `cascade/`, `baselines/`, `main/`, `scale/`, `figures/`, and the three `pilot/` scripts that build the Silver split and freeze the configuration |
+| `experiment-data/config/cascade_frozen.yaml` | frozen configuration and prompt P1 (with SHA-256) |
+| `experiment-data/config/versions_*.yaml`, `requirements_*.lock` | run provenance and pinned dependencies |
+| `experiment-data/processed/silver/` | Silver pair lists (`silver_dev.csv`, sealed test split) |
+| `experiment-data/raw/openrouter/main_replay_cache.jsonl` | cached LLM responses for offline replay |
+| `experiment-data/processed/main_*`, `review_sensitivity.json` | outputs behind the reported results |
 
 ## Reproduce
 Python 3.13.
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -r data-eksperimen/config/requirements_pilot_c.lock
-pip install -r data-eksperimen/config/requirements_baselines.lock   # baselines only
+pip install -r experiment-data/config/requirements_pilot_c.lock
+pip install -r experiment-data/config/requirements_baselines.lock   # baselines only
 ```
 
 Source data (BioSamples, ENA, AnimalQTLdb, UBERON and VBO OBO files) are not redistributed;
-download them from the original providers into `data-eksperimen/raw/` (exact releases and dates
+download them from the original providers into `experiment-data/raw/` (exact releases and dates
 are recorded in `config/versions_*.yaml`). Live LLM calls need `OPENROUTER_API_KEY`; without it,
 replay from `main_replay_cache.jsonl`.
 

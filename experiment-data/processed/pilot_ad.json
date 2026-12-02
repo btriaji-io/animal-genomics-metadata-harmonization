@@ -1,0 +1,528 @@
+{
+ "faangmine": {
+  "api_version": "35",
+  "datasets": [
+   [
+    "Bos taurus QTL from Animal QTLdb data set",
+    "",
+    "Animal QTLdb"
+   ],
+   [
+    "Capra hircus QTL from Animal QTLdb data set",
+    "",
+    "Animal QTLdb"
+   ],
+   [
+    "Equus caballus QTL from Animal QTLdb data set",
+    "",
+    "Animal QTLdb"
+   ],
+   [
+    "Gallus gallus QTL from Animal QTLdb data set",
+    "",
+    "Animal QTLdb"
+   ],
+   [
+    "Ovis aries QTL from Animal QTLdb data set",
+    "",
+    "Animal QTLdb"
+   ],
+   [
+    "Sus scrofa QTL from Animal QTLdb data set",
+    "",
+    "Animal QTLdb"
+   ]
+  ],
+  "release": "1.4"
+ },
+ "gerbang_a": "LOLOS: ID VT/LPT ada per QTL -> Trait.scheme = VT/LPT (QTL tanpa ID tetap dicatat dengan label trait)",
+ "gerbang_d": "TEKS BEBAS: tanpa ID ontologi, daftar koma dan varian kapitalisasi -> harmonisasi dengan cascade terkunci (dev dibekukan)",
+ "input_files": {
+  "faangmine_meta.json": "a2f6a26224a81ea3e70bd43213540456ebf4ba0fd56efa81576a0fc53be2221b",
+  "faangmine_qtl_BT.tsv": "395362e2f6e6520e39601921ab6468ce1bda4daa4204d471fd3122f619d30a02",
+  "faangmine_qtl_CH.tsv": "77ed58ff0e7021ce4169e3d363f3438ee32afd57db9463396933c8202057ac0d",
+  "faangmine_qtl_EC.tsv": "a08f72b30c6a086980bb7099713f23d06533b509881d2fefeca6614067a882e8",
+  "faangmine_qtl_GG.tsv": "255f135b4cc6d8946c51da9846686060893c219101a90961fb0b22b12d614ad8",
+  "faangmine_qtl_OA.tsv": "8d8a49b9cf0ac81e4051a423c9f4b8b13fbd3e27ebab20e56498e614276d8b90",
+  "faangmine_qtl_SS.tsv": "6f79e1123d8c4fc5f89824051053a0d723ef17d14aabe4ece656fc567316f68d"
+ },
+ "per_species": {
+  "BT": {
+   "breed": {
+    "ada_id_ontologi": false,
+    "n_multi_nilai": 22519,
+    "n_terisi": 175111,
+    "n_token_unik": 80,
+    "n_token_unik_lowercase": 80,
+    "n_unik_raw": 130,
+    "top10": [
+     [
+      "holstein",
+      97931
+     ],
+     [
+      "Tropical Composite",
+      18495
+     ],
+     [
+      "Angus",
+      12434
+     ],
+     [
+      "charolais, gelbvieh, hereford, limousin, simmental, Angus",
+      10804
+     ],
+     [
+      "brown swiss",
+      9528
+     ],
+     [
+      "norwegian red",
+      4364
+     ],
+     [
+      "ayrshire, danish red, Swedish Red-and-White",
+      4281
+     ],
+     [
+      "charolais, gelbvieh, hereford, limousin, pinzgauer, red angus, red poll, simmental, Angus",
+      3014
+     ],
+     [
+      "jersey",
+      2292
+     ],
+     [
+      "brahman",
+      1165
+     ]
+    ],
+    "varian_kapitalisasi": 0
+   },
+   "n_baris": 177544,
+   "n_id_unik": {
+    "cmo": 135,
+    "lpt": 155,
+    "vt": 210
+   },
+   "n_qtl": 177544,
+   "n_trait_unik": 521,
+   "nilai_id_tak_valid": {
+    "cmo": 0,
+    "lpt": 0,
+    "vt": 0
+   },
+   "organism": "Bos taurus",
+   "pct_qtl_dengan_id": {
+    "cmo": 47.96,
+    "lpt": 45.86,
+    "vt": 81.75
+   },
+   "pct_qtl_vt_atau_lpt": 89.83,
+   "qtl_dengan_id": {
+    "cmo": 85156,
+    "lpt": 81420,
+    "vt": 145146
+   },
+   "qtl_vt_atau_lpt": 159485
+  },
+  "CH": {
+   "breed": {
+    "ada_id_ontologi": false,
+    "n_multi_nilai": 207,
+    "n_terisi": 657,
+    "n_token_unik": 10,
+    "n_token_unik_lowercase": 10,
+    "n_unik_raw": 12,
+    "top10": [
+     [
+      "Murcia-Granada",
+      213
+     ],
+     [
+      "Alpine, Anglo-Nubian (Nubian), Saanen, Toggenburg",
+      95
+     ],
+     [
+      "Sarda",
+      88
+     ],
+     [
+      "Saanen",
+      86
+     ],
+     [
+      "Alpine, Saanen, Toggenburg",
+      55
+     ],
+     [
+      "Alpine, Anglo-Nubian (Nubian), Saanen, Toggenburg, Sable",
+      51
+     ],
+     [
+      "Cashmere",
+      34
+     ],
+     [
+      "Mongolian Cashmere",
+      11
+     ],
+     [
+      "Anglo-Nubian (Nubian)",
+      10
+     ],
+     [
+      "Alpine, Saanen",
+      6
+     ]
+    ],
+    "varian_kapitalisasi": 0
+   },
+   "n_baris": 1631,
+   "n_id_unik": {
+    "cmo": 37,
+    "lpt": 20,
+    "vt": 46
+   },
+   "n_qtl": 1631,
+   "n_trait_unik": 75,
+   "nilai_id_tak_valid": {
+    "cmo": 0,
+    "lpt": 0,
+    "vt": 0
+   },
+   "organism": "Capra hircus",
+   "pct_qtl_dengan_id": {
+    "cmo": 63.09,
+    "lpt": 20.54,
+    "vt": 83.57
+   },
+   "pct_qtl_vt_atau_lpt": 87.68,
+   "qtl_dengan_id": {
+    "cmo": 1029,
+    "lpt": 335,
+    "vt": 1363
+   },
+   "qtl_vt_atau_lpt": 1430
+  },
+  "EC": {
+   "breed": {
+    "ada_id_ontologi": false,
+    "n_multi_nilai": 553,
+    "n_terisi": 2282,
+    "n_token_unik": 60,
+    "n_token_unik_lowercase": 60,
+    "n_unik_raw": 48,
+    "top10": [
+     [
+      "Connemara Pony, Fell Pony, Highland Pony, Welsh Pony and Cob",
+      394
+     ],
+     [
+      "Standardbred",
+      255
+     ],
+     [
+      "Thoroughbred",
+      211
+     ],
+     [
+      "German warmblood",
+      199
+     ],
+     [
+      "Friesian",
+      155
+     ],
+     [
+      "Icelandic",
+      114
+     ],
+     [
+      "Welsh Pony and Cob",
+      104
+     ],
+     [
+      "Shetland Pony",
+      99
+     ],
+     [
+      "Arabian",
+      77
+     ],
+     [
+      "Quarter",
+      72
+     ]
+    ],
+    "varian_kapitalisasi": 0
+   },
+   "n_baris": 2335,
+   "n_id_unik": {
+    "cmo": 17,
+    "lpt": 4,
+    "vt": 24
+   },
+   "n_qtl": 2335,
+   "n_trait_unik": 61,
+   "nilai_id_tak_valid": {
+    "cmo": 0,
+    "lpt": 0,
+    "vt": 0
+   },
+   "organism": "Equus caballus",
+   "pct_qtl_dengan_id": {
+    "cmo": 80.47,
+    "lpt": 0.73,
+    "vt": 56.83
+   },
+   "pct_qtl_vt_atau_lpt": 56.83,
+   "qtl_dengan_id": {
+    "cmo": 1879,
+    "lpt": 17,
+    "vt": 1327
+   },
+   "qtl_vt_atau_lpt": 1327
+  },
+  "GG": {
+   "breed": {
+    "ada_id_ontologi": false,
+    "n_multi_nilai": 727,
+    "n_terisi": 5062,
+    "n_token_unik": 13,
+    "n_token_unik_lowercase": 13,
+    "n_unik_raw": 18,
+    "top10": [
+     [
+      "leghorn",
+      3026
+     ],
+     [
+      "Rhode Island Red",
+      731
+     ],
+     [
+      "Beijing You Chicken",
+      302
+     ],
+     [
+      "leghorn, Ogye",
+      212
+     ],
+     [
+      "leghorn, Rhode Island Red",
+      176
+     ],
+     [
+      "cornish, Silkie Bantam",
+      163
+     ],
+     [
+      "Polverara",
+      146
+     ],
+     [
+      "leghorn, Rhode Island Red, Beijing You Chicken",
+      107
+     ],
+     [
+      "Plymouth Rock",
+      64
+     ],
+     [
+      "Qingyuan Partridge Chicken",
+      37
+     ]
+    ],
+    "varian_kapitalisasi": 0
+   },
+   "n_baris": 27242,
+   "n_id_unik": {
+    "cmo": 61,
+    "lpt": 46,
+    "vt": 92
+   },
+   "n_qtl": 27242,
+   "n_trait_unik": 205,
+   "nilai_id_tak_valid": {
+    "cmo": 0,
+    "lpt": 0,
+    "vt": 0
+   },
+   "organism": "Gallus gallus",
+   "pct_qtl_dengan_id": {
+    "cmo": 59.77,
+    "lpt": 7.93,
+    "vt": 86.37
+   },
+   "pct_qtl_vt_atau_lpt": 93.16,
+   "qtl_dengan_id": {
+    "cmo": 16283,
+    "lpt": 2160,
+    "vt": 23529
+   },
+   "qtl_vt_atau_lpt": 25378
+  },
+  "OA": {
+   "breed": {
+    "ada_id_ontologi": false,
+    "n_multi_nilai": 549,
+    "n_terisi": 3104,
+    "n_token_unik": 70,
+    "n_token_unik_lowercase": 70,
+    "n_unik_raw": 73,
+    "top10": [
+     [
+      "hu",
+      450
+     ],
+     [
+      "Sardianian",
+      432
+     ],
+     [
+      "Merino",
+      403
+     ],
+     [
+      "soay",
+      139
+     ],
+     [
+      "scottish blackface",
+      117
+     ],
+     [
+      "hu, Dorper",
+      103
+     ],
+     [
+      "Swiss White Alpine",
+      98
+     ],
+     [
+      "columbia, polypay, rambouillet",
+      97
+     ],
+     [
+      "baluchi",
+      94
+     ],
+     [
+      "chios",
+      76
+     ]
+    ],
+    "varian_kapitalisasi": 0
+   },
+   "n_baris": 6660,
+   "n_id_unik": {
+    "cmo": 58,
+    "lpt": 36,
+    "vt": 60
+   },
+   "n_qtl": 6660,
+   "n_trait_unik": 131,
+   "nilai_id_tak_valid": {
+    "cmo": 0,
+    "lpt": 0,
+    "vt": 0
+   },
+   "organism": "Ovis aries",
+   "pct_qtl_dengan_id": {
+    "cmo": 83.74,
+    "lpt": 17.99,
+    "vt": 78.03
+   },
+   "pct_qtl_vt_atau_lpt": 86.47,
+   "qtl_dengan_id": {
+    "cmo": 5577,
+    "lpt": 1198,
+    "vt": 5197
+   },
+   "qtl_vt_atau_lpt": 5759
+  },
+  "SS": {
+   "breed": {
+    "ada_id_ontologi": false,
+    "n_multi_nilai": 21509,
+    "n_terisi": 48688,
+    "n_token_unik": 43,
+    "n_token_unik_lowercase": 43,
+    "n_unik_raw": 85,
+    "top10": [
+     [
+      "Suhuai",
+      12408
+     ],
+     [
+      "duroc, meishan, pietrain, Yorkshire, Landrace, Wild boar, Erhualian, G, Suhuai",
+      6394
+     ],
+     [
+      "duroc",
+      6149
+     ],
+     [
+      "duroc, pietrain, Yorkshire, Landrace",
+      3988
+     ],
+     [
+      "duroc, Erhualian",
+      3704
+     ],
+     [
+      "large white",
+      2071
+     ],
+     [
+      "duroc, Yorkshire, Landrace",
+      2069
+     ],
+     [
+      "german landrace",
+      1297
+     ],
+     [
+      "Yorkshire",
+      1196
+     ],
+     [
+      "Landrace",
+      1048
+     ]
+    ],
+    "varian_kapitalisasi": 0
+   },
+   "n_baris": 50555,
+   "n_id_unik": {
+    "cmo": 121,
+    "lpt": 67,
+    "vt": 165
+   },
+   "n_qtl": 50555,
+   "n_trait_unik": 391,
+   "nilai_id_tak_valid": {
+    "cmo": 0,
+    "lpt": 0,
+    "vt": 0
+   },
+   "organism": "Sus scrofa",
+   "pct_qtl_dengan_id": {
+    "cmo": 52.75,
+    "lpt": 26.33,
+    "vt": 70.16
+   },
+   "pct_qtl_vt_atau_lpt": 93.07,
+   "qtl_dengan_id": {
+    "cmo": 26667,
+    "lpt": 13310,
+    "vt": 35468
+   },
+   "qtl_vt_atau_lpt": 47051
+  }
+ },
+ "python": "3.13.14",
+ "seed": 42,
+ "sumber": "https://faangmine.rnet.missouri.edu/faangmine/service"
+}

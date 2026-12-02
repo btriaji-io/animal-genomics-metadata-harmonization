@@ -1,0 +1,289 @@
+term_id,species,attribute,raw_text,n_records,stratum_gold,exact_status,norm_empty
+G001,ayam,breed,ly9,1,breed|ayam,none,False
+G002,babi,tissue,spermatozoa from post-spf boar 1,1,tissue|babi,none,False
+G003,kambing,tissue,rhinencephalon,14,tissue|kambing,none,False
+G004,domba,breed,shuangqian sheep_4,1,breed|domba,none,False
+G005,sapi,tissue,"epithelial, muscle",1,tissue|sapi,none,False
+G006,babi,tissue,06436m - ear sample,1,tissue|babi,none,False
+G007,kuda,breed,swedish ardennes,22,breed|kuda,none,False
+G008,sapi,tissue,"nasal turbinate, soft palate, and trachea",12,tissue|sapi,none,False
+G009,domba,tissue,neutrophils,6,tissue|domba,none,False
+G010,domba,breed,balwen,1,breed|domba,none,False
+G011,sapi,tissue,brain cortex4,2,tissue|sapi,none,False
+G012,sapi,tissue,musscle_802,1,tissue|sapi,none,False
+G013,sapi,breed,hunan_black_cattle.537,1,breed|sapi,none,False
+G014,kambing,breed,goat17,1,breed|kambing,none,False
+G015,kambing,breed,goat13,1,breed|kambing,none,False
+G016,kuda,breed,hannoveraner,3,breed|kuda,none,False
+G017,domba,breed,hu sheep49,1,breed|domba,none,False
+G018,kambing,tissue,embroy-13,1,tissue|kambing,none,False
+G019,sapi,tissue,hx:ld muscle9,1,tissue|sapi,none,False
+G020,domba,tissue,liver9,1,tissue|domba,none,False
+G021,domba,breed,small tail han sheep 6,2,breed|domba,none,False
+G022,kambing,tissue,musculus trapezius thoracalis,2,tissue|kambing,none,False
+G023,domba,breed,crossbreed sheep of sahu lake-1,1,breed|domba,none,False
+G024,ayam,breed,chicken84,1,breed|ayam,none,False
+G025,kuda,breed,miniature horse,2,breed|kuda,ambiguous,False
+G026,domba,breed,hu sheep48,1,breed|domba,none,False
+G027,ayam,tissue,blood-74,1,tissue|ayam,none,False
+G028,domba,tissue,blood_81,1,tissue|domba,none,False
+G029,kuda,breed,grassland-thoroughbreds,3,breed|kuda,none,False
+G030,babi,breed,berkshire x shaziling,5,breed|babi,none,False
+G031,babi,breed,baoshan,18,breed|babi,none,False
+G032,domba,tissue,blood_42,1,tissue|domba,none,False
+G033,ayam,tissue,blood3,5,tissue|ayam,none,False
+G034,sapi,breed,hunan_black_cattle.768,1,breed|sapi,none,False
+G035,domba,breed,lacaune-8,1,breed|domba,none,False
+G036,sapi,tissue,fecal 853fec1std 341805,1,tissue|sapi,none,False
+G037,babi,tissue,spermatozoa from srf boar 3,1,tissue|babi,none,False
+G038,kuda,breed,brazilian sport horses,1,breed|kuda,none,False
+G039,ayam,breed,hisex brown,1,breed|ayam,none,False
+G040,kuda,tissue,"bone, native tissue",3,tissue|kuda,none,False
+G041,babi,tissue,iugr3_longissimus dorsi muscle,1,tissue|babi,none,False
+G042,babi,breed,yunnan titetan pigs40,1,breed|babi,none,False
+G043,kuda,tissue,gv oocyte 1,1,tissue|kuda,none,False
+G044,babi,tissue,visceral adipose,17,tissue|babi,none,False
+G045,ayam,breed,chicken174,1,breed|ayam,none,False
+G046,kambing,tissue,secondary hair follicle,17,tissue|kambing,none,False
+G047,sapi,breed,canadian holstein,324,breed|sapi,none,False
+G048,sapi,breed,chinese yellow cattle,7,breed|sapi,none,False
+G049,ayam,breed,dekalb white leghorn-type laying chicken/bovans robust,36,breed|ayam,none,False
+G050,domba,tissue,liver10,1,tissue|domba,none,False
+G051,babi,breed,dly pigs,3,breed|babi,none,False
+G052,domba,breed,hu sheep61,1,breed|domba,none,False
+G053,sapi,tissue,spermatozoa,50,tissue|sapi,none,False
+G054,domba,tissue,blood_61,1,tissue|domba,none,False
+G055,domba,tissue,adipose 1,2,tissue|domba,none,False
+G056,kuda,tissue,dorsal hippocampus,2,tissue|kuda,none,False
+G057,domba,breed,huoba tibetan sheep,2,breed|domba,none,False
+G058,babi,breed,guanzhuanghua,10,breed|babi,none,False
+G059,sapi,tissue,raw milk,2,tissue|sapi,none,False
+G060,sapi,breed,hunan_black_cattle.083,1,breed|sapi,none,False
+G061,sapi,tissue,fecal 41fec2ndd 341805,1,tissue|sapi,none,False
+G062,sapi,breed,kuri_009,1,breed|sapi,none,False
+G063,kambing,tissue,lobus hepatic dexter,2,tissue|kambing,none,False
+G064,sapi,breed,hunan_black_cattle.799,1,breed|sapi,none,False
+G065,ayam,tissue,sinus rhomboidalis,2,tissue|ayam,none,False
+G066,kuda,tissue,subarticular_cartilage,7,tissue|kuda,none,False
+G067,sapi,tissue,hn:ld muscle8,1,tissue|sapi,none,False
+G068,kambing,breed,tibetan cashmere goat277,1,breed|kambing,none,False
+G069,kambing,tissue,hfscs and dpcs-7,1,tissue|kambing,none,False
+G070,ayam,breed,guang ming no. 13 broiler line b,1,breed|ayam,none,False
+G071,ayam,tissue,blood145,4,tissue|ayam,none,False
+G072,kambing,tissue,ileal contents,12,tissue|kambing,none,False
+G073,kuda,tissue,fat_shoulder,5,tissue|kuda,none,False
+G074,ayam,tissue,pulp from early growth phase,2,tissue|ayam,none,False
+G075,domba,breed,mixed,2,breed|domba,none,False
+G076,kambing,breed,yunshang black goat,126,breed|kambing,none,False
+G077,babi,breed,bamaxiang2_2,1,breed|babi,none,False
+G078,sapi,tissue,milk exosome,5,tissue|sapi,none,False
+G079,domba,breed,liangshan black sheep,203,breed|domba,none,False
+G080,kuda,tissue,uterine extracellular vesicles,38,tissue|kuda,none,False
+G081,kambing,breed,tibetan cashmere goat197,1,breed|kambing,none,False
+G082,sapi,tissue,hx:ld muscle89,1,tissue|sapi,none,False
+G083,sapi,breed,hunan_black_cattle.864,1,breed|sapi,none,False
+G084,kambing,breed,tibetan cashmere goat60,1,breed|kambing,none,False
+G085,kuda,breed,daenisches wb,1,breed|kuda,none,False
+G086,babi,tissue,"skeletal muscle, biceps femoris",2,tissue|babi,none,False
+G087,sapi,tissue,hx:ld muscle32,1,tissue|sapi,none,False
+G088,sapi,breed,hunan_black_cattle.707,1,breed|sapi,none,False
+G089,kuda,tissue,gv oocyte 3,1,tissue|kuda,none,False
+G090,sapi,tissue,abomasal draining lymph nodes,6,tissue|sapi,none,False
+G091,domba,breed,the offspring of dorper and han sheep 7,1,breed|domba,none,False
+G092,ayam,tissue,skin2,1,tissue|ayam,none,False
+G093,ayam,breed,b6-s,1,breed|ayam,none,False
+G094,sapi,breed,dq54,1,breed|sapi,none,False
+G095,sapi,tissue,brain hypothalmus,1,tissue|sapi,none,False
+G096,kambing,breed,sheep,1,breed|kambing,none,False
+G097,ayam,tissue,blood-40,1,tissue|ayam,none,False
+G098,sapi,tissue,ooplasm-biopsy,12,tissue|sapi,none,False
+G099,babi,tissue,rv,10,tissue|babi,none,False
+G100,kambing,breed,tibetan cashmere goat250,1,breed|kambing,none,False
+G101,kambing,breed,jianzhou?da'er,8,breed|kambing,none,False
+G102,kuda,breed,sb_1,1,breed|kuda,none,False
+G103,kambing,breed,jiangnan cashmere goat251,1,breed|kambing,none,False
+G104,sapi,breed,cow mammary epithelial follicle,1,breed|sapi,none,False
+G105,babi,breed,shaziling pigs,33,breed|babi,none,False
+G106,domba,tissue,muscle4,3,tissue|domba,none,False
+G107,babi,tissue,skeletal musle,6,tissue|babi,none,False
+G108,sapi,breed,asturiana valles,2,breed|sapi,none,False
+G109,babi,breed,jinhua2_2,1,breed|babi,none,False
+G110,ayam,tissue,sperm,35,tissue|ayam,none,False
+G111,babi,tissue,gut faeces2,1,tissue|babi,none,False
+G112,sapi,breed,hunan_black_cattle.413,1,breed|sapi,none,False
+G113,kuda,tissue,auxiliary lobe,2,tissue|kuda,none,False
+G114,babi,breed,danish landrace x large white x duroc,1,breed|babi,none,False
+G115,kambing,tissue,uterus1,2,tissue|kambing,none,False
+G116,sapi,tissue,hn:ld muscle44,1,tissue|sapi,none,False
+G117,babi,breed,henan native breed,4,breed|babi,none,False
+G118,kambing,tissue,muscle fiber24,1,tissue|kambing,none,False
+G119,kuda,tissue,m.omohyoideus,1,tissue|kuda,none,False
+G120,domba,tissue,cell,34,tissue|domba,none,False
+G121,kambing,tissue,ear biopsie,20,tissue|kambing,none,False
+G122,ayam,breed,yellow-feathered broiler,36,breed|ayam,none,False
+G123,babi,tissue,ear_29,1,tissue|babi,none,False
+G124,kuda,tissue,lymphocytes,1,tissue|kuda,none,False
+G125,sapi,breed,hunan_black_cattle.473,1,breed|sapi,none,False
+G126,domba,tissue,liver7,1,tissue|domba,none,False
+G127,domba,breed,black-faced club lamb cross,9,breed|domba,none,False
+G128,sapi,breed,hunan_black_cattle.829,1,breed|sapi,none,False
+G129,kuda,tissue,ff,1,tissue|kuda,none,False
+G130,kuda,tissue,hair bulbs,1,tissue|kuda,none,False
+G131,ayam,breed,jsw1,1,breed|ayam,none,False
+G132,domba,tissue,liver tissue19,1,tissue|domba,none,False
+G133,domba,breed,white tibetan sheep,6,breed|domba,none,False
+G134,kambing,breed,tibetan cashmere goat-1,1,breed|kambing,none,False
+G135,babi,tissue,pancreatic islets,6,tissue|babi,none,False
+G136,kambing,breed,guizhou balck goat,104,breed|kambing,none,False
+G137,kuda,breed,mongolian baicha horse,10,breed|kuda,none,False
+G138,ayam,breed,mixed/crested/nakedneck/toenailed,1,breed|ayam,none,False
+G139,babi,breed,danbred 600 x newsham nc38,1,breed|babi,none,False
+G140,kuda,breed,throughbred,8,breed|kuda,none,False
+G141,kambing,breed,tibetan cashmere goat163,1,breed|kambing,none,False
+G142,babi,breed,diannan small ear pig,3,breed|babi,none,False
+G143,ayam,breed,hy line brown,74,breed|ayam,none,False
+G144,kambing,breed,tibetan cashmere goat17,1,breed|kambing,none,False
+G145,sapi,tissue,hn:ld muscle3,1,tissue|sapi,none,False
+G146,kuda,tissue,ear epithelial cells,6,tissue|kuda,none,False
+G147,ayam,tissue,blood (wind vein,32,tissue|ayam,none,False
+G148,domba,breed,small tailed han sheep,60,breed|domba,none,False
+G149,babi,breed,zhejiang,3,breed|babi,none,False
+G150,sapi,tissue,mammary gland epithelial cell,12,tissue|sapi,none,False
+G151,kuda,tissue,heathy skin,20,tissue|kuda,none,False
+G152,kambing,tissue,"embryo, uterus (d4-8 pregnancy)",1,tissue|kambing,none,False
+G153,kuda,tissue,upper left lobe lung,1,tissue|kuda,none,False
+G154,kambing,breed,tibetan cashmere goat298,1,breed|kambing,none,False
+G155,kambing,tissue,serum exosomes,8,tissue|kambing,none,False
+G156,sapi,breed,hunan_black_cattle.136,1,breed|sapi,none,False
+G157,domba,breed,chinese mongolian sheep,1,breed|domba,none,False
+G158,babi,tissue,skin 34,1,tissue|babi,none,False
+G159,kambing,breed,jiangnan cashmere goat276,1,breed|kambing,none,False
+G160,babi,breed,yunnan titetan pigs9,1,breed|babi,none,False
+G161,kambing,breed,tibetan cashmere goat258,1,breed|kambing,none,False
+G162,babi,breed,duroc landrace large white pigs,6,breed|babi,none,False
+G163,kambing,breed,tibetan cashmere goat165,1,breed|kambing,none,False
+G164,ayam,tissue,graft distal limb bud,2,tissue|ayam,none,False
+G165,babi,tissue,skeletal muscle2,6,tissue|babi,none,False
+G166,domba,tissue,adipose 2,2,tissue|domba,none,False
+G167,kuda,breed,mixed,1,breed|kuda,none,False
+G168,babi,tissue,blastoid,2,tissue|babi,none,False
+G169,babi,tissue,ear22,2,tissue|babi,none,False
+G170,kuda,breed,north-swedish draught horse,1,breed|kuda,none,False
+G171,domba,tissue,ovarian granulosa cells,9,tissue|domba,none,False
+G172,domba,tissue,musculus trapezius thoracalis,4,tissue|domba,none,False
+G173,babi,tissue,secondary hair,9,tissue|babi,none,False
+G174,babi,tissue,blastocyst stage embryo12,1,tissue|babi,none,False
+G175,ayam,breed,no.31,1,breed|ayam,none,False
+G176,kuda,breed,jianchang horse,8,breed|kuda,none,False
+G177,ayam,tissue,spleens,18,tissue|ayam,none,False
+G178,ayam,tissue,blood129,4,tissue|ayam,none,False
+G179,sapi,tissue,"spleen, mesenteric lymph nodes",4,tissue|sapi,none,False
+G180,ayam,tissue,'not applicable',4,tissue|ayam,none,False
+G181,kambing,breed,jiangnan cashmere goat81,1,breed|kambing,none,False
+G182,sapi,breed,hunan_black_cattle.524,1,breed|sapi,none,False
+G183,kambing,tissue,intramuscular adipocyte,5,tissue|kambing,none,False
+G184,ayam,tissue,jejenum 18,1,tissue|ayam,none,False
+G185,kambing,breed,tibetan cashmere goat135,1,breed|kambing,none,False
+G186,kuda,breed,welsh mountain,1,breed|kuda,none,False
+G187,babi,breed,jinhua6_2,1,breed|babi,none,False
+G188,kambing,tissue,embroy-19,1,tissue|kambing,none,False
+G189,ayam,breed,chicken58,1,breed|ayam,none,False
+G190,ayam,breed,no.127,1,breed|ayam,none,False
+G191,ayam,breed,slow-feathering hen,3,breed|ayam,none,False
+G192,kuda,tissue,tenocytes,60,tissue|kuda,none,False
+G193,kuda,breed,cbt_2,1,breed|kuda,none,False
+G194,babi,breed,rongchang_pig,20,breed|babi,none,False
+G195,kuda,breed,przewalskii,1,breed|kuda,none,False
+G196,ayam,tissue,blood220,4,tissue|ayam,none,False
+G197,kuda,breed,chinese jinjiang,32,breed|kuda,none,False
+G198,domba,tissue,blood_27,1,tissue|domba,none,False
+G199,babi,tissue,skin 166,1,tissue|babi,none,False
+G200,kambing,tissue,wbcs,36,tissue|kambing,none,False
+G201,domba,tissue,endometrium 7,1,tissue|domba,none,False
+G202,kuda,breed,y1,1,breed|kuda,none,False
+G203,babi,breed,bama020,1,breed|babi,none,False
+G204,babi,tissue,colon contexts3,1,tissue|babi,none,False
+G205,sapi,tissue,oral 42goral1str 341805,1,tissue|sapi,none,False
+G206,kuda,breed,percheron cross,1,breed|kuda,none,False
+G207,babi,breed,yunnan titetan pigs28,1,breed|babi,none,False
+G208,kuda,tissue,peripheral blood,2,tissue|kuda,none,False
+G209,domba,tissue,blood_55,1,tissue|domba,none,False
+G210,ayam,tissue,fibroblast,2,tissue|ayam,none,False
+G211,ayam,tissue,fallopian,1,tissue|ayam,none,False
+G212,sapi,breed,holstein 8,1,breed|sapi,none,False
+G213,sapi,tissue,oral 833oral2ndd 341805,1,tissue|sapi,none,False
+G214,babi,breed,big white,38,breed|babi,none,False
+G215,kuda,tissue,endometrial luminal epithelium,27,tissue|kuda,none,False
+G216,kambing,breed,jiangnan cashmere goat210,1,breed|kambing,none,False
+G217,sapi,breed,blcattle black cattle,10,breed|sapi,none,False
+G218,kuda,breed,ponyofamericas,1,breed|kuda,none,False
+G219,kuda,breed,jinjiang pony,9,breed|kuda,none,False
+G220,babi,breed,mini pigs,9,breed|babi,none,False
+G221,kuda,breed,oldenburger springpferd,13,breed|kuda,none,False
+G222,domba,tissue,pituitary9,1,tissue|domba,none,False
+G223,kuda,tissue,hind leg muscle,2,tissue|kuda,none,False
+G224,kambing,tissue,embroy-11,1,tissue|kambing,none,False
+G225,kuda,tissue,diarthrodial_joint,7,tissue|kuda,none,False
+G226,kuda,breed,akhale teke,5,breed|kuda,none,False
+G227,ayam,tissue,brachial motor neurons,4,tissue|ayam,none,False
+G228,sapi,tissue,fecal 821fec2ndd bac,1,tissue|sapi,none,False
+G229,babi,tissue,gas,1,tissue|babi,none,False
+G230,kambing,breed,goat1,1,breed|kambing,none,False
+G231,domba,tissue,intestinal,12,tissue|domba,none,False
+G232,domba,breed,yemule sheep,2,breed|domba,none,False
+G233,babi,tissue,gut faeces1,1,tissue|babi,none,False
+G234,domba,tissue,pituitary 9,1,tissue|domba,none,False
+G235,sapi,breed,hunan_black_cattle.556,1,breed|sapi,none,False
+G236,babi,breed,lyd [(landrace x yorkshire) x duroc] crossbred piglets,24,breed|babi,none,False
+G237,ayam,tissue,cecal content11,1,tissue|ayam,none,False
+G238,kambing,breed,jiangnan cashmere goat65,1,breed|kambing,none,False
+G239,kuda,breed,arab/mix,12,breed|kuda,none,False
+G240,ayam,breed,rugao yellow chicken,22,breed|ayam,none,False
+G241,domba,breed,dairy meade sheep,11,breed|domba,none,False
+G242,sapi,tissue,oral 881oral2ndr 341805,1,tissue|sapi,none,False
+G243,ayam,tissue,enteric canal,18,tissue|ayam,none,False
+G244,kuda,tissue,caput longum des m. triceps brachii,1,tissue|kuda,none,False
+G245,kuda,breed,langkazi horse,1,breed|kuda,none,False
+G246,kuda,tissue,mammary glands,6,tissue|kuda,none,False
+G247,kambing,tissue,caprine endometrial epithelial cells,2,tissue|kambing,none,False
+G248,ayam,breed,broiler-9,1,breed|ayam,none,False
+G249,kambing,tissue,dorsal hippocampus,2,tissue|kambing,none,False
+G250,ayam,breed,ross2,1,breed|ayam,none,False
+G251,kambing,tissue,omental adipose tissue,11,tissue|kambing,none,False
+G252,ayam,tissue,blood216,4,tissue|ayam,none,False
+G253,ayam,breed,chicken,1516,breed|ayam,none,True
+G254,domba,tissue,outer tissue of filamentous conceptus,1,tissue|domba,none,False
+G255,kambing,tissue,mussle,4,tissue|kambing,none,False
+G256,kuda,tissue,lobus hepatic sinister,2,tissue|kuda,none,False
+G257,ayam,breed,lh20,1,breed|ayam,none,False
+G258,ayam,breed,lhasa tibetan chicken nixi tibetan chicken linzhi tibetan chicken lhasa white lindian chicken white leghom-d white leghom-e chahua chicken,1,breed|ayam,none,False
+G259,sapi,breed,el_gir103_16,1,breed|sapi,none,False
+G260,sapi,breed,buryat,20,breed|sapi,none,False
+G261,ayam,breed,chicken166,1,breed|ayam,none,False
+G262,domba,breed,black suffolk,17,breed|domba,none,False
+G263,babi,tissue,biceps femoris muscle 23,1,tissue|babi,none,False
+G264,kambing,tissue,follicle 7,1,tissue|kambing,none,False
+G265,domba,breed,hu sheep12,2,breed|domba,none,False
+G266,domba,tissue,reticulum epithelium,6,tissue|domba,none,False
+G267,domba,breed,grazing,45,breed|domba,none,False
+G268,sapi,breed,domesticated animal,24,breed|sapi,none,False
+G269,ayam,breed,no.66,1,breed|ayam,none,False
+G270,domba,breed,hulunbuir short-tail,1,breed|domba,none,False
+G271,domba,breed,junken meat sheep,20,breed|domba,none,False
+G272,kuda,tissue,endometrial_brush,3,tissue|kuda,none,False
+G273,ayam,tissue,somites psm,1,tissue|ayam,none,False
+G274,domba,tissue,blood_84,1,tissue|domba,none,False
+G275,ayam,tissue,p. major,4,tissue|ayam,none,False
+G276,babi,breed,cx,12,breed|babi,none,False
+G277,babi,tissue,intestinal tract37,1,tissue|babi,none,False
+G278,domba,tissue,normal lung tissue,3,tissue|domba,none,False
+G279,domba,breed,qhs,30,breed|domba,none,False
+G280,kambing,tissue,blood-1,2,tissue|kambing,none,False
+G281,kambing,breed,jiangnan cashmere goat285,1,breed|kambing,none,False
+G282,ayam,tissue,blood130,4,tissue|ayam,none,False
+G283,ayam,breed,chicken57,1,breed|ayam,none,False
+G284,babi,breed,pig31,1,breed|babi,none,False
+G285,babi,tissue,ly4-heart,1,tissue|babi,none,False
+G286,kambing,tissue,subcutaneous preadipocyte,5,tissue|kambing,none,False
+G287,sapi,breed,hunan_black_cattle.312,1,breed|sapi,none,False
+G288,kambing,tissue,muscle fiber7,1,tissue|kambing,none,False

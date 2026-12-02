@@ -1,0 +1,79 @@
+eksperimen: exp:main-kg-linkage
+dibangkitkan_oleh: src/main/run_main_kg_linkage.py
+tanggal: '2026-12-01'
+seed:
+  bootstrap: 2026
+  n_bootstrap: 10000
+  urutan_kandidat_llm: 42
+versi:
+  python: 3.13.14
+  rapidfuzz: 3.14.6
+  numpy: 2.5.5
+  requests: 2.34.2
+config_beku:
+  T_fuzzy: 98
+  M_margin: 0
+  k: 5
+  prompt: P1
+  model: qwen/qwen3-32b
+  provider_pin:
+    order:
+    - DeepInfra
+    allow_fallbacks: false
+    quantizations:
+    - fp8
+integritas_beku:
+  config/cascade_frozen.yaml:
+    sha256: 59fd2aec291d8c535cf61433fdad95b4f2beb50056941be769a4fe0a971f9bc5
+    sama_dengan_beku: true
+  raw/ontology/vbo-2026-11-17.obo:
+    sha256: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+    sama_dengan_beku: true
+  raw/ontology/uberon-2026-11-05-basic.obo:
+    sha256: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+    sama_dengan_beku: true
+  src/cascade/exact.py:
+    sha256: 1ae4b810a8976635eed809282dfd779df7083644c7d3158d0277034ad2dbcbee
+    sama_dengan_beku: true
+  src/cascade/fuzzy.py:
+    sha256: e7566043e19f3ab5c0a96c83c4f65d1a0fb58fe129093e3b4eeb301923395e83
+    sama_dengan_beku: true
+  src/cascade/llm.py:
+    sha256: 3bf5e072fa13ab5f5c0c758828644023d9d00dffa81daa80e78edd01e6e26954
+    sama_dengan_beku: true
+  src/cascade/normalize.py:
+    sha256: fdab0bf718b2af748356e6931453985fe08a4b5b8b6a1506e247948b05bdc7e2
+    sama_dengan_beku: true
+  src/cascade/ontology_loader.py:
+    sha256: 175fc21f37fa95fa66ca18b7b1be2f9b9448f3b711028870b90d508689f87f94
+    sama_dengan_beku: true
+  src/cascade/abbreviations_v1.json:
+    sha256: c0611b90def3399d4672bdd52d04face912161694b334355f5d7bc03a2eb63f9
+    sama_dengan_beku: true
+input:
+  raw/animalqtldb/faangmine_qtl_BT.tsv: 395362e2f6e6520e39601921ab6468ce1bda4daa4204d471fd3122f619d30a02
+  raw/animalqtldb/faangmine_qtl_CH.tsv: 77ed58ff0e7021ce4169e3d363f3438ee32afd57db9463396933c8202057ac0d
+  raw/animalqtldb/faangmine_qtl_EC.tsv: a08f72b30c6a086980bb7099713f23d06533b509881d2fefeca6614067a882e8
+  raw/animalqtldb/faangmine_qtl_GG.tsv: 255f135b4cc6d8946c51da9846686060893c219101a90961fb0b22b12d614ad8
+  raw/animalqtldb/faangmine_qtl_OA.tsv: 8d8a49b9cf0ac81e4051a423c9f4b8b13fbd3e27ebab20e56498e614276d8b90
+  raw/animalqtldb/faangmine_qtl_SS.tsv: 6f79e1123d8c4fc5f89824051053a0d723ef17d14aabe4ece656fc567316f68d
+  raw/ena/9031.tsv.gz: 703122163c6916a974e96d6f8457c5c2973c66cdd5b1df98628091812c0e3188
+  raw/ena/9796.tsv.gz: 721887dd71c8f9816563d9c2f493e01a592679d834c55f15cf1fde0b6e706167
+  raw/ena/9823.tsv.gz: feec369926240c4ba9ecf683bdb37a86a9ccd45c01e54e42a5d5e607a3b7ec86
+  raw/ena/9913.tsv.gz: 9f7a77e8cddfcefefa66a06468be09eda77cc8ec06b12d89020a508e6a84eef6
+  raw/ena/9925.tsv.gz: aaa90f48c7aa8c3e40c0b028586cea73a0180cb7c3c807dbd37693686618f6b0
+  raw/ena/9940.tsv.gz: 3c2c3a6fcbc4ebe9f1e863bcea7b16e12d51308ec4b77cfb416892ea9c4f12e3
+  raw/biosamples/breed_ayam.jsonl.gz: 7b27ebcab5ea0ff15bf5812fa879852a71b7b611b81d2b835e7dad57dc4f094e
+  raw/biosamples/breed_babi.jsonl.gz: b9516c3f0ce263f9ed63a5fb0d0fcd59f6d50fedb6962c0192668867fd6edb83
+  raw/biosamples/breed_domba.jsonl.gz: 80ddb560ca067ef62c3e1935e01af371ebc56a49d5ff1370472bb4a743522ffe
+  raw/biosamples/breed_kambing.jsonl.gz: 70c7a4015126a1ecf8896bcfdaedd3095b0be10bb6b520ca13da79a992361367
+  raw/biosamples/breed_kuda.jsonl.gz: 0edfe0b15f69169d74e0157a947a6edda15b82dd56c88639e16a1012405d7b8e
+  raw/biosamples/breed_sapi.jsonl.gz: 8132d37d9b0ad69bdb8ccccf01df3c0660a947aa4471c1513c0cf474401e2b67
+  raw/faang/organism.ids.tsv.gz: 489267fbdca9a2ca8159cd57dada5cb0fa67dc7672e988d3abd2c92d3517e44e
+  raw/faang/specimen.ids.tsv.gz: 969c04fa489070006d6cce6e09d882da5b441237c0df67aee6c532b3f14fac75
+  raw/ontology/vbo-2026-11-17.obo: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+  raw/ontology/uberon-2026-11-05-basic.obo: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+keluaran_fase1:
+  processed/main_kg_mapping.csv: 8c574ff5525457f442ce976db29bce5dfc19d6cda4c32193939c81bc1b0ef243
+  processed/main_kg_calls.jsonl: a25e4c73196d0feb28e50e3db61b22b115b3e2c545e314544923477f74b4d989
+  raw/openrouter/main_replay_cache.jsonl: bf2b6c4916eababca87c2ee4e74c316af823b08a0aa180ebe824bfc8da81f715

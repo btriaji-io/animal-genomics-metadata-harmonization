@@ -1,0 +1,130 @@
+# Provenans pilot (g1), dibangkitkan oleh pilot_g1_split_gold.py
+pilot: g1
+dibangkitkan_oleh: src/pilot/pilot_g1_split_gold.py
+tanggal_unduh:
+  specimen_dan_uberon: '2026-12-01'
+  faang_organism_vbo: '2026-12-01'
+seed:
+  split_silver: 42
+  gold: 7
+  audit_exact: 7
+  catatan: audit memakai seed 7 pada instans random.Random terpisah dari Gold
+parameter:
+  dev_fraksi: 0.3
+  split_unit: nilai unik raw_text (trim+lowercase)
+  strata_split: atribut x spesies (12)
+  gold_target_per_strata: 24
+  gold_min_pool_strata: 20
+  audit_exact_per_atribut: 50
+  sinonim_exact:
+  - EXACT
+  kappa_usulan: 0.61
+  normalisasi: NFKC, lowercase, tanda baca->spasi, hapus token umum atribut dan nama umum spesies yang sama (cascade/normalize.py)
+  tabel_singkatan: kosong, dibekukan (cascade/abbreviations_v1.json)
+  kandidat_vbo: turunan akar kelas ras per spesies, bukan instans per negara (relationship VBO:0300020)
+  kandidat_uberon: turunan is_a anatomical entity UBERON:0001062, non-obsolete, minus term present_in_taxon hanya fungi/tumbuhan (pendekatan sederhana)
+versi:
+  python: 3.13.14
+  duckdb: 2.0.1
+  requests: 2.34.2
+  pyyaml: 6.0.3
+ontologi:
+  vbo:
+    catatan: URL rilis bertanggal
+    data_version_header: releases/2026-11-17
+    sha256: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+    tanggal: '2026-12-01'
+    ukuran_byte: 21426053
+    url: http://purl.obolibrary.org/obo/vbo/releases/2026-11-17/vbo.obo
+    url_final: https://raw.githubusercontent.com/monarch-initiative/vertebrate-breed-ontology/v2026-11-17/vbo.obo
+  uberon:
+    catatan: uberon-basic.obo dari rilis bertanggal purl.obolibrary.org (dialihkan ke GitHub release asset)
+    data_version_header: uberon/releases/2026-11-05/uberon-basic.owl
+    ols4_uberon:
+      loaded: '2026-11-27T00:08:03.150622632'
+      numberOfTerms: 26739
+    sha256: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+    tanggal: '2026-12-01'
+    ukuran_byte: 12161460
+    url: http://purl.obolibrary.org/obo/uberon/releases/2026-11-05/uberon-basic.obo
+sumber_unduhan:
+  faang_organism:
+    hits_diterima: 4237
+    sha256: b9b410da5f0a449d530f55369b6a7f9de329e5ecb10faf8c39f079969086fdf4
+    tanggal: '2026-12-01'
+    total_api: 4237
+    ukuran_byte: 38282
+    url: https://api.faang.org/data/organism/_search/?size=10000&_source=biosampleId,breed,organism,standardMet
+  faang_specimen:
+    hits_diterima: 77573
+    metode: GET _search tunggal size=100000 (path berakhiran /_search/)
+    sha256: e9dfd755c683cddc6ca0859b7573d310c0b418387b4496acf7721d2dcb9b4c6a
+    tanggal: '2026-12-01'
+    total_api: 77573
+    ukuran_byte: 1092500
+    url: https://api.faang.org/data/specimen/_search/?size=100000&_source=biosampleId,standardMet,organism,specimenFromOrganism.organismPart
+  ols4_search:
+    endpoint: https://www.ebi.ac.uk/ols4/api/search
+    parameter: 'q=<teks>&ontology=vbo|uberon&rows=100&type=class&obsoletes=false[&allChildrenOf=<IRI akar ras spesies>]; kueri bertingkat: mentah, ternormalisasi, token'
+    cache: raw/ols4_cache/
+berkas:
+  raw/ontology/vbo-2026-11-17.obo:
+    sha256: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+    ukuran_byte: 21426053
+  raw/ontology/uberon-2026-11-05-basic.obo:
+    sha256: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+    ukuran_byte: 12161460
+  raw/faang/organism.breed.json.gz:
+    sha256: b9b410da5f0a449d530f55369b6a7f9de329e5ecb10faf8c39f079969086fdf4
+    ukuran_byte: 38282
+  raw/faang/specimen.organismpart.json.gz:
+    sha256: e9dfd755c683cddc6ca0859b7573d310c0b418387b4496acf7721d2dcb9b4c6a
+    ukuran_byte: 1092500
+  src/cascade/abbreviations_v1.json:
+    sha256: c0611b90def3399d4672bdd52d04face912161694b334355f5d7bc03a2eb63f9
+    ukuran_byte: 334
+  src/cascade/normalize.py:
+    sha256: fdab0bf718b2af748356e6931453985fe08a4b5b8b6a1506e247948b05bdc7e2
+    ukuran_byte: 1979
+  raw/ena/9031.tsv.gz:
+    sha256: 703122163c6916a974e96d6f8457c5c2973c66cdd5b1df98628091812c0e3188
+    ukuran_byte: 1111682
+  raw/ena/9796.tsv.gz:
+    sha256: 721887dd71c8f9816563d9c2f493e01a592679d834c55f15cf1fde0b6e706167
+    ukuran_byte: 211503
+  raw/ena/9823.tsv.gz:
+    sha256: feec369926240c4ba9ecf683bdb37a86a9ccd45c01e54e42a5d5e607a3b7ec86
+    ukuran_byte: 1212352
+  raw/ena/9913.tsv.gz:
+    sha256: 9f7a77e8cddfcefefa66a06468be09eda77cc8ec06b12d89020a508e6a84eef6
+    ukuran_byte: 1349872
+  raw/ena/9925.tsv.gz:
+    sha256: aaa90f48c7aa8c3e40c0b028586cea73a0180cb7c3c807dbd37693686618f6b0
+    ukuran_byte: 353796
+  raw/ena/9940.tsv.gz:
+    sha256: 3c2c3a6fcbc4ebe9f1e863bcea7b16e12d51308ec4b77cfb416892ea9c4f12e3
+    ukuran_byte: 567648
+  raw/biosamples/breed_ayam.jsonl.gz:
+    sha256: 7b27ebcab5ea0ff15bf5812fa879852a71b7b611b81d2b835e7dad57dc4f094e
+    ukuran_byte: 250596
+  raw/biosamples/breed_babi.jsonl.gz:
+    sha256: b9516c3f0ce263f9ed63a5fb0d0fcd59f6d50fedb6962c0192668867fd6edb83
+    ukuran_byte: 220118
+  raw/biosamples/breed_domba.jsonl.gz:
+    sha256: 80ddb560ca067ef62c3e1935e01af371ebc56a49d5ff1370472bb4a743522ffe
+    ukuran_byte: 113025
+  raw/biosamples/breed_kambing.jsonl.gz:
+    sha256: 70c7a4015126a1ecf8896bcfdaedd3095b0be10bb6b520ca13da79a992361367
+    ukuran_byte: 63348
+  raw/biosamples/breed_kuda.jsonl.gz:
+    sha256: 0edfe0b15f69169d74e0157a947a6edda15b82dd56c88639e16a1012405d7b8e
+    ukuran_byte: 31405
+  raw/biosamples/breed_sapi.jsonl.gz:
+    sha256: 8132d37d9b0ad69bdb8ccccf01df3c0660a947aa4471c1513c0cf474401e2b67
+    ukuran_byte: 179171
+  raw/faang/organism.ids.tsv.gz:
+    sha256: 489267fbdca9a2ca8159cd57dada5cb0fa67dc7672e988d3abd2c92d3517e44e
+    ukuran_byte: 11860
+  raw/faang/specimen.ids.tsv.gz:
+    sha256: 969c04fa489070006d6cce6e09d882da5b441237c0df67aee6c532b3f14fac75
+    ukuran_byte: 192038

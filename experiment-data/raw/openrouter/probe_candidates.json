@@ -1,0 +1,642 @@
+{
+ "tanggal": "2026-12-01",
+ "sumber": "https://www.ebi.ac.uk/ols4/api/search",
+ "butir": [
+  {
+   "item_id": "ras1",
+   "ontologi": "vbo",
+   "label": "lrg white pig",
+   "gold_id": "VBO:0001163",
+   "kandidat": [
+    {
+     "id": "VBO:0001163",
+     "label": "Large White (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001163",
+       "Large White (Pig)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001189",
+     "label": "Pietrain (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001189",
+       "Pietrain (Pig)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001114",
+     "label": "Berkshire (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001114",
+       "Berkshire (Pig)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001130",
+     "label": "Estonian Large White (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001130",
+       "Estonian Large White (Pig)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "ras2",
+   "ontologi": "vbo",
+   "label": "Rhode Isl. Red",
+   "gold_id": "VBO:0000599",
+   "kandidat": [
+    {
+     "id": "VBO:0000599",
+     "label": "Rhode Island Red (Chicken)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000599",
+       "Rhode Island Red (Chicken)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000600",
+     "label": "Rhode Island Red Bantam (Chicken)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000600",
+       "Rhode Island Red Bantam (Chicken)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000576",
+     "label": "New Hampshire (Chicken)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000576",
+       "New Hampshire (Chicken)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000536",
+     "label": "Hampshire (Chicken)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000536",
+       "Hampshire (Chicken)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "ras3",
+   "ontologi": "vbo",
+   "label": "Holstien cattle",
+   "gold_id": "VBO:0000237",
+   "kandidat": [
+    {
+     "id": "VBO:0000237",
+     "label": "Holstein (black and white) (Cattle)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000237",
+       "Holstein (black and white) (Cattle)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000250",
+     "label": "Jersey (Cattle)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000250",
+       "Jersey (Cattle)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000104",
+     "label": "Angus (Cattle)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000104",
+       "Angus (Cattle)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000159",
+     "label": "Brahman (Cattle)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000159",
+       "Brahman (Cattle)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "ras4",
+   "ontologi": "vbo",
+   "label": "texal sheep",
+   "gold_id": "VBO:0001641",
+   "kandidat": [
+    {
+     "id": "VBO:0001641",
+     "label": "Texel (Sheep)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001641",
+       "Texel (Sheep)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001508",
+     "label": "Merino (Sheep)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001508",
+       "Merino (Sheep)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001431",
+     "label": "Hampshire Down (Sheep)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001431",
+       "Hampshire Down (Sheep)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001343",
+     "label": "Blue Texel (Sheep)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001343",
+       "Blue Texel (Sheep)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "ras5",
+   "ontologi": "vbo",
+   "label": "Sanen goat",
+   "gold_id": "VBO:0000827",
+   "kandidat": [
+    {
+     "id": "VBO:0000827",
+     "label": "Saanen (Goat)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000827",
+       "Saanen (Goat)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0018232",
+     "label": "Miniature Saanen (Goat)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0018232",
+       "Miniature Saanen (Goat)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0000250",
+     "label": "Jersey (Cattle)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0000250",
+       "Jersey (Cattle)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001508",
+     "label": "Merino (Sheep)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001508",
+       "Merino (Sheep)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "ras6",
+   "ontologi": "vbo",
+   "label": "Pietrian",
+   "gold_id": "VBO:0001189",
+   "kandidat": [
+    {
+     "id": "VBO:0001189",
+     "label": "Pietrain (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001189",
+       "Pietrain (Pig)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001163",
+     "label": "Large White (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001163",
+       "Large White (Pig)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001114",
+     "label": "Berkshire (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001114",
+       "Berkshire (Pig)"
+      ]
+     ]
+    },
+    {
+     "id": "VBO:0001133",
+     "label": "Finnish Landrace (Pig)",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "VBO:0001133",
+       "Finnish Landrace (Pig)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "jar1",
+   "ontologi": "uberon",
+   "label": "liver tissue",
+   "gold_id": "UBERON:0002107",
+   "kandidat": [
+    {
+     "id": "UBERON:0002107",
+     "label": "liver",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002107",
+       "liver"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0001117",
+     "label": "caudate lobe of liver",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001117",
+       "caudate lobe of liver"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0001281",
+     "label": "hepatic sinusoid",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001281",
+       "hepatic sinusoid"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0003894",
+     "label": "liver primordium",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0003894",
+       "liver primordium"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "jar2",
+   "ontologi": "uberon",
+   "label": "skeletal musle",
+   "gold_id": "UBERON:0001134",
+   "kandidat": [
+    {
+     "id": "UBERON:0001134",
+     "label": "skeletal muscle tissue",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001134",
+       "skeletal muscle tissue"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0001133",
+     "label": "cardiac muscle tissue",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001133",
+       "cardiac muscle tissue"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0004857",
+     "label": "skeletal muscle connective tissue",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0004857",
+       "skeletal muscle connective tissue"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0004239",
+     "label": "small intestine smooth muscle",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0004239",
+       "small intestine smooth muscle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "jar3",
+   "ontologi": "uberon",
+   "label": "hart",
+   "gold_id": "UBERON:0000948",
+   "kandidat": [
+    {
+     "id": "UBERON:0000948",
+     "label": "heart",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0000948",
+       "heart"
+      ],
+      [
+       "UBERON:0015230",
+       "dorsal vessel heart"
+      ],
+      [
+       "UBERON:0015228",
+       "circulatory organ"
+      ],
+      [
+       "UBERON:0007100",
+       "primary circulatory organ"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0001133",
+     "label": "cardiac muscle tissue",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001133",
+       "cardiac muscle tissue"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0004784",
+     "label": "heart ventricle wall",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0004784",
+       "heart ventricle wall"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0001081",
+     "label": "endocardium of ventricle",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001081",
+       "endocardium of ventricle"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "jar4",
+   "ontologi": "uberon",
+   "label": "kidnee",
+   "gold_id": "UBERON:0002113",
+   "kandidat": [
+    {
+     "id": "UBERON:0002113",
+     "label": "kidney",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002113",
+       "kidney"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0004819",
+     "label": "kidney epithelium",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0004819",
+       "kidney epithelium"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0004788",
+     "label": "kidney pelvis urothelium",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0004788",
+       "kidney pelvis urothelium"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0005215",
+     "label": "kidney interstitium",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0005215",
+       "kidney interstitium"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "jar5",
+   "ontologi": "uberon",
+   "label": "spleen tisue",
+   "gold_id": "UBERON:0002106",
+   "kandidat": [
+    {
+     "id": "UBERON:0002106",
+     "label": "spleen",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002106",
+       "spleen"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0004641",
+     "label": "spleen capsule",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0004641",
+       "spleen capsule"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0001249",
+     "label": "spleen lymphoid follicle",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0001249",
+       "spleen lymphoid follicle"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0002107",
+     "label": "liver",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002107",
+       "liver"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "item_id": "jar6",
+   "ontologi": "uberon",
+   "label": "pancrease",
+   "gold_id": "NONE",
+   "kandidat": [
+    {
+     "id": "UBERON:0002107",
+     "label": "liver",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002107",
+       "liver"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0002106",
+     "label": "spleen",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002106",
+       "spleen"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0002113",
+     "label": "kidney",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002113",
+       "kidney"
+      ]
+     ]
+    },
+    {
+     "id": "UBERON:0002108",
+     "label": "small intestine",
+     "ols_terverifikasi": true,
+     "ols_hasil_exact": [
+      [
+       "UBERON:0002108",
+       "small intestine"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

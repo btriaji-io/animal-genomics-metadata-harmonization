@@ -1,0 +1,268 @@
+# Provenans pilot (f), dibangkitkan oleh pilot_f_ena_pool.py
+tanggal_unduh: "2026-12-01"
+versi:
+  python: "3.13.14"
+  duckdb: "2.0.1"
+  requests: "2.34.2"
+kueri_ena:
+  "9913":
+    url: "https://www.ebi.ac.uk/ena/portal/api/search?result=sample&query=tax_tree(9913)&fields=sample_accession,secondary_sample_accession,scientific_name,tissue_type,sub_species,strain,cultivar,variety,checklist,datahub,collection_date&format=tsv&limit=0"
+    count_api: 178385
+  "9823":
+    url: "https://www.ebi.ac.uk/ena/portal/api/search?result=sample&query=tax_tree(9823)&fields=sample_accession,secondary_sample_accession,scientific_name,tissue_type,sub_species,strain,cultivar,variety,checklist,datahub,collection_date&format=tsv&limit=0"
+    count_api: 142906
+  "9031":
+    url: "https://www.ebi.ac.uk/ena/portal/api/search?result=sample&query=tax_tree(9031)&fields=sample_accession,secondary_sample_accession,scientific_name,tissue_type,sub_species,strain,cultivar,variety,checklist,datahub,collection_date&format=tsv&limit=0"
+    count_api: 132262
+  "9940":
+    url: "https://www.ebi.ac.uk/ena/portal/api/search?result=sample&query=tax_tree(9940)&fields=sample_accession,secondary_sample_accession,scientific_name,tissue_type,sub_species,strain,cultivar,variety,checklist,datahub,collection_date&format=tsv&limit=0"
+    count_api: 63665
+  "9925":
+    url: "https://www.ebi.ac.uk/ena/portal/api/search?result=sample&query=tax_tree(9925)&fields=sample_accession,secondary_sample_accession,scientific_name,tissue_type,sub_species,strain,cultivar,variety,checklist,datahub,collection_date&format=tsv&limit=0"
+    count_api: 36449
+  "9796":
+    url: "https://www.ebi.ac.uk/ena/portal/api/search?result=sample&query=tax_tree(9796)&fields=sample_accession,secondary_sample_accession,scientific_name,tissue_type,sub_species,strain,cultivar,variety,checklist,datahub,collection_date&format=tsv&limit=0"
+    count_api: 24425
+kueri_faang:
+  organism:
+    url: "https://api.faang.org/data/organism/_search/?size=100000&_source=organism"
+    metode: "GET _search tunggal, size=100000 (from= diabaikan oleh API; POST membatasi size=10)"
+    total_api: 4237
+    id_unik: 4237
+  specimen:
+    url: "https://api.faang.org/data/specimen/_search/?size=100000&_source=organism"
+    metode: "GET _search tunggal, size=100000 (from= diabaikan oleh API; POST membatasi size=10)"
+    total_api: 77573
+    id_unik: 77573
+kueri_biosamples:
+  endpoint: "https://www.ebi.ac.uk/biosamples/samples"
+  header: "Accept: application/hal+json"
+  pola_url: "?filter=attr:<kunci>&filter=attr:organism:<nama>&applyCurations=false&size=200&cursor=<token|*>"
+  kunci_atribut: ["breed", "Breed"]
+  throttle_detik: 0.3
+  aliran:
+    - id: "ayam|Breed|Gallus gallus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|Breed|Gallus gallus bankiva"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|Breed|Gallus gallus gallus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|Breed|Gallus gallus jabouillei"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|Breed|Gallus gallus murghi"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|Breed|Gallus gallus spadiceus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|breed|Gallus gallus"
+      halaman: 275
+      rekaman: 54756
+      selesai: true
+    - id: "ayam|breed|Gallus gallus bankiva"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|breed|Gallus gallus gallus"
+      halaman: 15
+      rekaman: 2788
+      selesai: true
+    - id: "ayam|breed|Gallus gallus jabouillei"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "ayam|breed|Gallus gallus murghi"
+      halaman: 2
+      rekaman: 1
+      selesai: true
+    - id: "ayam|breed|Gallus gallus spadiceus"
+      halaman: 2
+      rekaman: 5
+      selesai: true
+    - id: "babi|Breed|Sus scrofa"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|Breed|Sus scrofa affinis"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|Breed|Sus scrofa coreanus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|Breed|Sus scrofa cristatus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|Breed|Sus scrofa domesticus"
+      halaman: 2
+      rekaman: 48
+      selesai: true
+    - id: "babi|Breed|Sus scrofa scrofa"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|Breed|Sus scrofa ussuricus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|Breed|Sus scrofa vittatus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|breed|Sus scrofa"
+      halaman: 232
+      rekaman: 46039
+      selesai: true
+    - id: "babi|breed|Sus scrofa affinis"
+      halaman: 2
+      rekaman: 1
+      selesai: true
+    - id: "babi|breed|Sus scrofa coreanus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "babi|breed|Sus scrofa cristatus"
+      halaman: 2
+      rekaman: 1
+      selesai: true
+    - id: "babi|breed|Sus scrofa domesticus"
+      halaman: 18
+      rekaman: 3222
+      selesai: true
+    - id: "babi|breed|Sus scrofa scrofa"
+      halaman: 2
+      rekaman: 90
+      selesai: true
+    - id: "babi|breed|Sus scrofa ussuricus"
+      halaman: 2
+      rekaman: 4
+      selesai: true
+    - id: "babi|breed|Sus scrofa vittatus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "domba|Breed|Ovis aries"
+      halaman: 2
+      rekaman: 1
+      selesai: true
+    - id: "domba|Breed|Ovis aries musimon"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "domba|breed|Ovis aries"
+      halaman: 127
+      rekaman: 25088
+      selesai: true
+    - id: "domba|breed|Ovis aries musimon"
+      halaman: 2
+      rekaman: 74
+      selesai: true
+    - id: "kambing|Breed|Capra hircus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "kambing|breed|Capra hircus"
+      halaman: 69
+      rekaman: 13543
+      selesai: true
+    - id: "kuda|Breed|Equus caballus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "kuda|breed|Equus caballus"
+      halaman: 34
+      rekaman: 6467
+      selesai: true
+    - id: "sapi|Breed|Bos Taurus;Bos taurus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "sapi|Breed|Bos indicus;Bos taurus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "sapi|Breed|Bos taurus"
+      halaman: 2
+      rekaman: 50
+      selesai: true
+    - id: "sapi|breed|Bos Taurus;Bos taurus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "sapi|breed|Bos indicus;Bos taurus"
+      halaman: 1
+      rekaman: 0
+      selesai: true
+    - id: "sapi|breed|Bos taurus"
+      halaman: 205
+      rekaman: 40767
+      selesai: true
+berkas_raw:
+  - path: "raw/biosamples/breed_ayam.jsonl.gz"
+    sha256: "7b27ebcab5ea0ff15bf5812fa879852a71b7b611b81d2b835e7dad57dc4f094e"
+    ukuran_byte: 250596
+    baris_data: 57550
+  - path: "raw/biosamples/breed_babi.jsonl.gz"
+    sha256: "b9516c3f0ce263f9ed63a5fb0d0fcd59f6d50fedb6962c0192668867fd6edb83"
+    ukuran_byte: 220118
+    baris_data: 49405
+  - path: "raw/biosamples/breed_domba.jsonl.gz"
+    sha256: "80ddb560ca067ef62c3e1935e01af371ebc56a49d5ff1370472bb4a743522ffe"
+    ukuran_byte: 113025
+    baris_data: 25163
+  - path: "raw/biosamples/breed_kambing.jsonl.gz"
+    sha256: "70c7a4015126a1ecf8896bcfdaedd3095b0be10bb6b520ca13da79a992361367"
+    ukuran_byte: 63348
+    baris_data: 13543
+  - path: "raw/biosamples/breed_kuda.jsonl.gz"
+    sha256: "0edfe0b15f69169d74e0157a947a6edda15b82dd56c88639e16a1012405d7b8e"
+    ukuran_byte: 31405
+    baris_data: 6467
+  - path: "raw/biosamples/breed_sapi.jsonl.gz"
+    sha256: "8132d37d9b0ad69bdb8ccccf01df3c0660a947aa4471c1513c0cf474401e2b67"
+    ukuran_byte: 179171
+    baris_data: 40817
+  - path: "raw/ena/9031.tsv.gz"
+    sha256: "703122163c6916a974e96d6f8457c5c2973c66cdd5b1df98628091812c0e3188"
+    ukuran_byte: 1111682
+    baris_data: 132262
+  - path: "raw/ena/9796.tsv.gz"
+    sha256: "721887dd71c8f9816563d9c2f493e01a592679d834c55f15cf1fde0b6e706167"
+    ukuran_byte: 211503
+    baris_data: 24425
+  - path: "raw/ena/9823.tsv.gz"
+    sha256: "feec369926240c4ba9ecf683bdb37a86a9ccd45c01e54e42a5d5e607a3b7ec86"
+    ukuran_byte: 1212352
+    baris_data: 142906
+  - path: "raw/ena/9913.tsv.gz"
+    sha256: "9f7a77e8cddfcefefa66a06468be09eda77cc8ec06b12d89020a508e6a84eef6"
+    ukuran_byte: 1349872
+    baris_data: 178385
+  - path: "raw/ena/9925.tsv.gz"
+    sha256: "aaa90f48c7aa8c3e40c0b028586cea73a0180cb7c3c807dbd37693686618f6b0"
+    ukuran_byte: 353796
+    baris_data: 36449
+  - path: "raw/ena/9940.tsv.gz"
+    sha256: "3c2c3a6fcbc4ebe9f1e863bcea7b16e12d51308ec4b77cfb416892ea9c4f12e3"
+    ukuran_byte: 567648
+    baris_data: 63665
+  - path: "raw/faang/organism.ids.tsv.gz"
+    sha256: "489267fbdca9a2ca8159cd57dada5cb0fa67dc7672e988d3abd2c92d3517e44e"
+    ukuran_byte: 11860
+    baris_data: 4237
+  - path: "raw/faang/specimen.ids.tsv.gz"
+    sha256: "969c04fa489070006d6cce6e09d882da5b441237c0df67aee6c532b3f14fac75"
+    ukuran_byte: 192038
+    baris_data: 77573

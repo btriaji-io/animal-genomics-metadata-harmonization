@@ -1,0 +1,545 @@
+{
+  "random_seed": 42,
+  "versions": {
+    "python": "3.13.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "ladybug": "0.23.1",
+    "duckdb": "2.0.1",
+    "pyarrow": "26.0.1",
+    "psutil": "7.2.2"
+  },
+  "n_samples": 50,
+  "expected": {
+    "Q1_sampel_tanpa_HAS_BREED": 11,
+    "Q1b_sampel_tanpa_HAS_TISSUE": 12,
+    "Q2_yatim_Sample": 1,
+    "Q2_yatim_StandardBreed": 1,
+    "Q2_yatim_Tissue": 1,
+    "Q2_yatim_Species": 1,
+    "Q2_yatim_QTL": 1,
+    "Q2_yatim_Trait": 1,
+    "Q3_inkonsistensi_spesies": 1,
+    "Q4_linkage_sampel_distinct": 26
+  },
+  "results": {
+    "csv": {
+      "format": "csv",
+      "copy": {
+        "Sample": {
+          "ok": true,
+          "stmt": "COPY Sample FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/sample.csv' (header=true)",
+          "rows_loaded": 50,
+          "s": 0.1496
+        },
+        "Species": {
+          "ok": true,
+          "stmt": "COPY Species FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/species.csv' (header=true)",
+          "rows_loaded": 4,
+          "s": 0.0616
+        },
+        "StandardBreed": {
+          "ok": true,
+          "stmt": "COPY StandardBreed FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/standardbreed.csv' (header=true)",
+          "rows_loaded": 6,
+          "s": 0.082
+        },
+        "Tissue": {
+          "ok": true,
+          "stmt": "COPY Tissue FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/tissue.csv' (header=true)",
+          "rows_loaded": 3,
+          "s": 0.0717
+        },
+        "Trait": {
+          "ok": true,
+          "stmt": "COPY Trait FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/trait.csv' (header=true)",
+          "rows_loaded": 5,
+          "s": 0.0537
+        },
+        "QTL": {
+          "ok": true,
+          "stmt": "COPY QTL FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/qtl.csv' (header=true)",
+          "rows_loaded": 9,
+          "s": 0.0467
+        },
+        "HAS_BREED": {
+          "ok": true,
+          "stmt": "COPY HAS_BREED FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/has_breed.csv' (header=true)",
+          "rows_loaded": 39,
+          "s": 0.057
+        },
+        "HAS_TISSUE": {
+          "ok": true,
+          "stmt": "COPY HAS_TISSUE FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/has_tissue.csv' (header=true)",
+          "rows_loaded": 38,
+          "s": 0.0538
+        },
+        "OF_SPECIES": {
+          "ok": true,
+          "stmt": "COPY OF_SPECIES FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/of_species.csv' (header=true)",
+          "rows_loaded": 49,
+          "s": 0.0501
+        },
+        "BREED_OF": {
+          "ok": true,
+          "stmt": "COPY BREED_OF FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/breed_of.csv' (header=true)",
+          "rows_loaded": 5,
+          "s": 0.0556
+        },
+        "IN_SPECIES": {
+          "ok": true,
+          "stmt": "COPY IN_SPECIES FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/in_species.csv' (header=true)",
+          "rows_loaded": 8,
+          "s": 0.0662
+        },
+        "REPORTED_IN_BREED": {
+          "ok": true,
+          "stmt": "COPY REPORTED_IN_BREED FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/reported_in_breed.csv' (header=true)",
+          "rows_loaded": 5,
+          "s": 0.0664
+        },
+        "ASSOCIATED_WITH": {
+          "ok": true,
+          "stmt": "COPY ASSOCIATED_WITH FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/associated_with.csv' (header=true)",
+          "rows_loaded": 7,
+          "s": 0.0676
+        }
+      },
+      "queries": {
+        "Q1_sampel_tanpa_HAS_BREED": {
+          "expected": 11,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample) WHERE NOT (s)-[:HAS_BREED]->() RETURN count(s)",
+              "ok": true,
+              "result": 11,
+              "s": 0.03755
+            }
+          ],
+          "used": "asli",
+          "result": 11,
+          "match": true
+        },
+        "Q1b_sampel_tanpa_HAS_TISSUE": {
+          "expected": 12,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample) WHERE NOT (s)-[:HAS_TISSUE]->() RETURN count(s)",
+              "ok": true,
+              "result": 12,
+              "s": 0.00549
+            }
+          ],
+          "used": "asli",
+          "result": 12,
+          "match": true
+        },
+        "Q2_yatim_Sample": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Sample) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.01768
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_StandardBreed": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:StandardBreed) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.0053
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_Tissue": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Tissue) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00485
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_Species": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Species) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00572
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_QTL": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:QTL) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00636
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_Trait": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Trait) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00637
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q3_inkonsistensi_spesies": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample)-[:OF_SPECIES]->(sp), (s)-[:HAS_BREED]->(b)-[:BREED_OF]->(sp2) WHERE sp <> sp2 RETURN count(s)",
+              "ok": true,
+              "result": 1,
+              "s": 0.03055
+            }
+          ],
+          "used": "asli",
+          "result": 1,
+          "match": true
+        },
+        "Q4_linkage_sampel_distinct": {
+          "expected": 26,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample {source:'ENA_nonFAANG'})-[:HAS_BREED]->(:StandardBreed)<-[:REPORTED_IN_BREED]-(:QTL)-[:ASSOCIATED_WITH]->(t:Trait) RETURN count(DISTINCT s)",
+              "ok": true,
+              "result": 26,
+              "s": 0.03207
+            }
+          ],
+          "used": "asli",
+          "result": 26,
+          "match": true
+        }
+      },
+      "ddl_s": 0.1039,
+      "load_s": 0.8832
+    },
+    "parquet": {
+      "format": "parquet",
+      "copy": {
+        "Sample": {
+          "ok": true,
+          "stmt": "COPY Sample FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/sample.parquet'",
+          "rows_loaded": 50,
+          "s": 0.0662
+        },
+        "Species": {
+          "ok": true,
+          "stmt": "COPY Species FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/species.parquet'",
+          "rows_loaded": 4,
+          "s": 0.0513
+        },
+        "StandardBreed": {
+          "ok": true,
+          "stmt": "COPY StandardBreed FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/standardbreed.parquet'",
+          "rows_loaded": 6,
+          "s": 0.078
+        },
+        "Tissue": {
+          "ok": true,
+          "stmt": "COPY Tissue FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/tissue.parquet'",
+          "rows_loaded": 3,
+          "s": 0.0787
+        },
+        "Trait": {
+          "ok": true,
+          "stmt": "COPY Trait FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/trait.parquet'",
+          "rows_loaded": 5,
+          "s": 0.0802
+        },
+        "QTL": {
+          "ok": true,
+          "stmt": "COPY QTL FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/qtl.parquet'",
+          "rows_loaded": 9,
+          "s": 0.123
+        },
+        "HAS_BREED": {
+          "ok": true,
+          "stmt": "COPY HAS_BREED FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/has_breed.parquet'",
+          "rows_loaded": 39,
+          "s": 0.1523
+        },
+        "HAS_TISSUE": {
+          "ok": true,
+          "stmt": "COPY HAS_TISSUE FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/has_tissue.parquet'",
+          "rows_loaded": 38,
+          "s": 0.1349
+        },
+        "OF_SPECIES": {
+          "ok": true,
+          "stmt": "COPY OF_SPECIES FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/of_species.parquet'",
+          "rows_loaded": 49,
+          "s": 0.1407
+        },
+        "BREED_OF": {
+          "ok": true,
+          "stmt": "COPY BREED_OF FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/breed_of.parquet'",
+          "rows_loaded": 5,
+          "s": 0.1554
+        },
+        "IN_SPECIES": {
+          "ok": true,
+          "stmt": "COPY IN_SPECIES FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/in_species.parquet'",
+          "rows_loaded": 8,
+          "s": 0.1735
+        },
+        "REPORTED_IN_BREED": {
+          "ok": true,
+          "stmt": "COPY REPORTED_IN_BREED FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/reported_in_breed.parquet'",
+          "rows_loaded": 5,
+          "s": 0.1805
+        },
+        "ASSOCIATED_WITH": {
+          "ok": true,
+          "stmt": "COPY ASSOCIATED_WITH FROM 'C:/Users/user/Documents/Wabi/TemanRiset/experiment-data/processed/pilot_c_work/associated_with.parquet'",
+          "rows_loaded": 7,
+          "s": 0.2832
+        }
+      },
+      "queries": {
+        "Q1_sampel_tanpa_HAS_BREED": {
+          "expected": 11,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample) WHERE NOT (s)-[:HAS_BREED]->() RETURN count(s)",
+              "ok": true,
+              "result": 11,
+              "s": 0.00364
+            }
+          ],
+          "used": "asli",
+          "result": 11,
+          "match": true
+        },
+        "Q1b_sampel_tanpa_HAS_TISSUE": {
+          "expected": 12,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample) WHERE NOT (s)-[:HAS_TISSUE]->() RETURN count(s)",
+              "ok": true,
+              "result": 12,
+              "s": 0.00533
+            }
+          ],
+          "used": "asli",
+          "result": 12,
+          "match": true
+        },
+        "Q2_yatim_Sample": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Sample) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.01017
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_StandardBreed": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:StandardBreed) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00725
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_Tissue": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Tissue) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.0078
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_Species": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Species) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.01953
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_QTL": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:QTL) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00616
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q2_yatim_Trait": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "tak_berarah",
+              "query": "MATCH (n:Trait) WHERE NOT (n)-[]-() RETURN count(n)",
+              "ok": true,
+              "result": 1,
+              "s": 0.00599
+            }
+          ],
+          "used": "tak_berarah",
+          "result": 1,
+          "match": true
+        },
+        "Q3_inkonsistensi_spesies": {
+          "expected": 1,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample)-[:OF_SPECIES]->(sp), (s)-[:HAS_BREED]->(b)-[:BREED_OF]->(sp2) WHERE sp <> sp2 RETURN count(s)",
+              "ok": true,
+              "result": 1,
+              "s": 0.02133
+            }
+          ],
+          "used": "asli",
+          "result": 1,
+          "match": true
+        },
+        "Q4_linkage_sampel_distinct": {
+          "expected": 26,
+          "attempts": [
+            {
+              "variant": "asli",
+              "query": "MATCH (s:Sample {source:'ENA_nonFAANG'})-[:HAS_BREED]->(:StandardBreed)<-[:REPORTED_IN_BREED]-(:QTL)-[:ASSOCIATED_WITH]->(t:Trait) RETURN count(DISTINCT s)",
+              "ok": true,
+              "result": 26,
+              "s": 0.02863
+            }
+          ],
+          "used": "asli",
+          "result": 26,
+          "match": true
+        }
+      },
+      "ddl_s": 0.0558,
+      "load_s": 1.7003
+    }
+  },
+  "peak_rss_bytes_sampled": 173125632,
+  "peak_wset_bytes": 173993984,
+  "deterministic_digest_sha256": "25310da7f2064614e348880320f8a91217c5f28850576c47c6fbdd38014d22a2",
+  "all_copy_ok": true,
+  "all_queries_match": true,
+  "repo_status": {
+    "diambil": "2026-12-01",
+    "repo": "https://github.com/LadybugDB/ladybug",
+    "archived": false,
+    "default_branch": "main",
+    "created_at": "2025-10-07T18:33:08Z",
+    "pushed_at": "2026-11-30T22:52:39Z",
+    "commit_terakhir": "be0fd37 2026-11-30T17:42:58Z",
+    "rilis_terbaru": "v0.23.1 2026-11-29T22:58:15Z",
+    "rilis_sebelumnya": [
+      "v0.23.0 2026-11-25",
+      "v0.22.3 2026-11-07"
+    ],
+    "lisensi": "MIT",
+    "bintang": 1966,
+    "forks": 181,
+    "open_issues": 173,
+    "readme_kuzu": "README: 'The database was formerly known as Kuzu (https://github.com/kuzudb/kuzu).'; install Python: `pip install ladybug`",
+    "kuzu_repo": {
+      "url": "https://github.com/kuzudb/kuzu",
+      "archived": true,
+      "pushed_at": "2025-10-10T15:34:00Z"
+    },
+    "python_repo": "https://github.com/LadybugDB/ladybug-python (archived=false, pushed 2026-11-28)",
+    "pypi": {
+      "nama": "ladybug",
+      "versi": "0.23.1",
+      "upload": "2026-11-29",
+      "wheel_cp312_colab": "ladybug-0.23.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (ada; juga musllinux_1_2_x86_64)",
+      "wheel_cp313_lokal": "ladybug-0.23.1-cp313-cp313-win_amd64.whl (ada)"
+    }
+  },
+  "gate": {
+    "repo_aktif_tidak_archived": true,
+    "wheel_cp312_manylinux_x86_64_ada": true,
+    "copy_csv_dan_parquet_jalan": true,
+    "empat_kueri_hasil_benar": true,
+    "empat_kueri_varian_asli_semua": true,
+    "catatan": "Wheel win_amd64 cp313 gagal diimpor di Python python.org/MS Store tanpa libssl-3-x64.dll/libcrypto-3-x64.dll (lihat batasan); diatasi dengan DLL OpenSSL dari Anaconda lokal. Wheel Colab (Linux) tidak diuji."
+  }
+}

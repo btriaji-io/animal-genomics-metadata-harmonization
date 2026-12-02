@@ -1,0 +1,63 @@
+eksperimen: exp:main-silver
+dibangkitkan_oleh: src/main/run_main_silver.py
+pra_run:
+  waktu_utc: '2026-12-01T06:45:20Z'
+  silver_test_dibuka_setelah_baris_ini: true
+  silver_test_sha256: 6f17c799c46f4df09bd8a67d1c088aa63d852c8ce930fafe997c57db9af60679
+  sha256_semua_berkas_beku:
+    processed/silver/silver_TEST_SEALED_do_not_open_before_config_frozen.csv: 6f17c799c46f4df09bd8a67d1c088aa63d852c8ce930fafe997c57db9af60679
+    processed/silver/silver_dev.csv: 8dfc082d5e75f74fd897a16e5a88558feed361a1bd04b3a1db661cef2f05a7da
+    config/cascade_frozen.yaml: 59fd2aec291d8c535cf61433fdad95b4f2beb50056941be769a4fe0a971f9bc5
+    config/baselines_frozen.yaml: 0ff7050c8f3b50d71da9b5febb0ee63e2284c736430e6b1b2a8552f227d23e27
+    config/requirements_baselines.lock: c7e9b239cd1d772e1da36e92e618b24637896baf76749e173cf3480681ad89fc
+    raw/ontology/vbo-2026-11-17.obo: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+    raw/ontology/uberon-2026-11-05-basic.obo: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+    processed/pilot_g2_calls.jsonl: 1abcf90d972bc9af2756ea0bdfac6f27e9878fa9ef8c887a8680bbec3fdbc06c
+    src/main/run_main_silver.py: e90b753ab8246cd4ab9200c884a88927ed0312e2125a4cce1a2afa7feb3431ec
+    src/main/run_main_b45_test.py: 27667d2c985c3fc15f2843eadb30c57c8534a007c063e24178e0d81e34459a94
+    src/main/dryrun_baselines_dev.py: 6bcca1055735a09cc24391b6056c57ccbd5912e5807451400f8020644f181560
+    config/versions_baselines.yaml: f5eafb55bd9e9618c222c50328b4bf7e3ae7c44abedf3cc15186a03bc3b043df
+    config/versions_pilot_a.yaml: ef9d793ff4f4fce46d69ba25c2b98428a43eee5ac8100f4a2ee05b79c0233005
+    config/versions_pilot_ad.yaml: 6970573b3e527f9db94b3e211b4f004ef32243dbf9bd9813cb2b0fc06f24b526
+    config/versions_pilot_b.yaml: 374a30ed3daa729c4a53036359bf9ee0189b6dc1fcaa3466a659671a79fe15f7
+    config/versions_pilot_c.yaml: b55aec1ce60ecc64f2188326a9d53396c0eba66bf639dcc8927ab2ac0d564616
+    config/versions_pilot_e.yaml: ec927934f76c0dcdad9ed2c1572a0ceca2082591987c5f2bf76f055004a2c811
+    config/versions_pilot_f.yaml: d6ba3491c54423ce565a1bf2c0f5a9e4614354f094249d08fc86b3f8e32e0341
+    config/versions_pilot_g1.yaml: d1ecc804057ef195ddfa2f5b07e10c926eca6d33fdc1da175d319ff7d3b91a5a
+    config/versions_pilot_g2.yaml: d47881aa1476f28599d0b2a6b55cfbab36cd75621561c41b3f2a2c797821de1b
+    src/cascade/__init__.py: 6b063916c3ecf5c4aa1309669413fcb4b9d655324e8548d9372479d373c0d074
+    src/cascade/exact.py: 1ae4b810a8976635eed809282dfd779df7083644c7d3158d0277034ad2dbcbee
+    src/cascade/fuzzy.py: e7566043e19f3ab5c0a96c83c4f65d1a0fb58fe129093e3b4eeb301923395e83
+    src/cascade/llm.py: 3bf5e072fa13ab5f5c0c758828644023d9d00dffa81daa80e78edd01e6e26954
+    src/cascade/normalize.py: fdab0bf718b2af748356e6931453985fe08a4b5b8b6a1506e247948b05bdc7e2
+    src/cascade/ontology_loader.py: 175fc21f37fa95fa66ca18b7b1be2f9b9448f3b711028870b90d508689f87f94
+    src/cascade/abbreviations_v1.json: c0611b90def3399d4672bdd52d04face912161694b334355f5d7bc03a2eb63f9
+    src/baselines/__init__.py: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    src/baselines/text2term_b4.py: bde5450a280b286104fa17061e9f32e5f9ada23d15e660dba72b649783f2b2ca
+    src/baselines/zooma_b5.py: b503ba20a8e8f1d3521d2675f6b6d42522c3527806cffaebefd4cbd98ac52bef
+pasca_run:
+  waktu_utc: '2026-12-01T07:06:07Z'
+  python: 3.13.14
+  numpy: 2.5.5
+  rapidfuzz: 3.14.6
+  requests: 2.34.2
+  pyyaml: 6.0.3
+  venv_baselines:
+    text2term: 4.1.2
+    owlready2: '0.51'
+    sparse-dot-topn: 1.2.1
+    rapidfuzz: 3.14.6
+    scikit-learn: 1.9.1
+    numpy: 2.5.5
+    pandas: 3.1.2
+    scipy: 1.18.1
+    nltk: 3.10.4
+    gensim: 4.4.0
+    bioregistry: 0.15.16
+  seed_bootstrap: 2026
+  seed_kandidat_llm: 42
+  calls_sha256: a89d091502781e080923cf5104830acdfe8cca4e467537bddf9b42aacfcc10fc
+  predictions_sha256: a30bdcbe05d59643ef77a530d1f7ad7c86ba82ab6c60aebdd322758d899dbdf5
+  main_silver_json_sha256: fcd2ce3fe50fcf02d881e8baca262f5226597eb38083e326d33591151743e35a
+  catatan: segel test dibuka setelah pra_run dicatat; tidak ada penyetelan setelah
+    itu
