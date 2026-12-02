@@ -1,4 +1,4 @@
-MIT License (code: data-eksperimen/src)
+MIT License (code: experiment-data/src)
 
 Copyright (c) 2026 Bagas Triaji, Yagus Cahyadi, Sri Redjeki, Edy Prayitno
 
@@ -21,7 +21,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ---
-Derived data (data-eksperimen/processed, data-eksperimen/raw/openrouter): CC BY 4.0
+Derived data (experiment-data/processed, experiment-data/raw/openrouter): CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
 Third-party source data (FAANG/BioSamples, ENA, AnimalQTLdb, UBERON, VBO)
 remain under their original licenses.

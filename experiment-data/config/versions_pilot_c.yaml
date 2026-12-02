@@ -1,0 +1,18 @@
+# Provenans pilot (c) LadybugDB, 2026-12-01
+experiment_id: exp:pilot-c-ladybugdb
+script: experiment-data/src/pilot/pilot_c_ladybug.py
+random_seed: 42   # tidak dipakai; data sintetis deterministik
+python: "3.13.14 (Windows 11, win_amd64, MS Store build)"
+venv: experiment-data/.venv-ladybug
+lock: experiment-data/config/requirements_pilot_c.lock
+pip_package: ladybug==0.23.1   # nama dari README LadybugDB/ladybug; PyPI upload 2026-11-29
+duckdb: 2.0.1
+repo: https://github.com/LadybugDB/ladybug   # MIT, archived=false, rilis v0.23.1
+workaround_dll:
+  dir: experiment-data/.venv-ladybug/dll_openssl
+  alasan: "_lbug.cp313-win_amd64.pyd mengimpor libssl-3-x64.dll dan libcrypto-3-x64.dll yang tidak disertakan wheel; Python python.org menamai libssl-3.dll"
+  sumber: "anaconda3/Library/bin (OpenSSL 3.0.x, lokal)"
+  sha256:
+    libssl-3-x64.dll: 6e5b7523862f5b85c4ec877e42d9e21fcd3ab0e57fd9504ac5c3557862f94f8a
+    libcrypto-3-x64.dll: 630b0735e0a3ec5824084698a78d2043326bc133a5d579aa0f41cf0b5a92ddb6
+outputs: [experiment-data/processed/pilot_c.json, experiment-data/processed/pilot_c.md]

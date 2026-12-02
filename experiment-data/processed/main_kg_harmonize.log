@@ -1,0 +1,63 @@
+pool 243137 sampel (non-FAANG 499714); QTL 265967; 3.7s
+unit unik: pool 14149, qtl-breed 276, gabungan 14292 (irisan 133)
+  tahap 1-2: chunk 1/42 5s
+  tahap 1-2: chunk 6/42 507s
+  tahap 1-2: chunk 11/42 507s
+  tahap 1-2: chunk 16/42 507s
+  tahap 1-2: chunk 21/42 962s
+  tahap 1-2: chunk 26/42 962s
+  tahap 1-2: chunk 31/42 962s
+  tahap 1-2: chunk 36/42 962s
+  tahap 1-2: chunk 41/42 1133s
+tahap 1-2 1134.1s; exact 1915; fuzzy 29; ke LLM 12318; tanpa kandidat 30
+panggilan LLM: tersisa 12318 dari 12318 (cache 0)
+  500/12318 119s
+  1000/12318 236s
+  1500/12318 352s
+  2000/12318 479s
+  2500/12318 646s
+  3000/12318 830s
+  3500/12318 985s
+  4000/12318 1105s
+  4500/12318 1236s
+  5000/12318 1388s
+  5500/12318 1529s
+  6000/12318 1669s
+  6500/12318 1799s
+  7000/12318 1925s
+  7500/12318 2048s
+  8000/12318 2160s
+  8500/12318 2263s
+  9000/12318 2369s
+  9500/12318 2474s
+  10000/12318 2577s
+  10500/12318 2670s
+  11000/12318 2765s
+  11500/12318 2861s
+  12000/12318 2960s
+{
+ "n_unik_pool": 14149,
+ "n_unik_qtl_breed": 276,
+ "n_unik_gabungan": 14292,
+ "n_exact": 1915,
+ "n_fuzzy_diterima": 29,
+ "n_panggilan_llm_dibutuhkan": 12318,
+ "biaya": {
+  "calls": 12318,
+  "retries": 90,
+  "prompt_tokens": 2376532,
+  "completion_tokens": 148125,
+  "cost_usd": 0.234642,
+  "latency_p50_s": 1.76,
+  "latency_p95_s": 2.8031499999999996,
+  "providers": {
+   "DeepInfra": 12318
+  },
+  "models": {
+   "qwen/qwen3-32b": 12318
+  },
+  "finish": {
+   "stop": 12318
+  }
+ }
+}

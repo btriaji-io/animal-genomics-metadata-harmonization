@@ -1,0 +1,33 @@
+pilot: g2
+dibangkitkan_oleh: src/pilot/pilot_g2_tune_dev.py
+rapidfuzz: 3.14.6
+grid:
+  T_fuzzy:
+  - 80
+  - 82
+  - 84
+  - 86
+  - 88
+  - 90
+  - 92
+  - 94
+  - 96
+  - 98
+  M_margin:
+  - 0
+  - 5
+  - 10
+  k:
+  - 5
+  - 10
+  - 20
+  prompt:
+  - P1
+  - P2
+prompt_sha256:
+  P1: aa63981badfd3457797a9fc6f4e2445f1402979cb07ae02732c5e26f21f8cfe2
+  P2: 2b0eb8f97efbef86616a23e5ab9f4369c8ee8625952159d2d4690a0a6ddb2dcb
+calls_sha256: 1abcf90d972bc9af2756ea0bdfac6f27e9878fa9ef8c887a8680bbec3fdbc06c
+ontologi_item:
+  vbo_terms: 2537
+  uberon_terms: 14987

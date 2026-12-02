@@ -1,0 +1,679 @@
+{
+ "dev_frac": 0.3,
+ "gold": {
+  "istilah_ambigu_terpilih": 1,
+  "istilah_kandidat_ols4_kurang_dari_3": 122,
+  "istilah_norm_kosong_terpilih": 1,
+  "istilah_terpilih_per_strata_12": {
+   "breed|ayam": 24,
+   "breed|babi": 24,
+   "breed|domba": 24,
+   "breed|kambing": 24,
+   "breed|kuda": 24,
+   "breed|sapi": 24,
+   "tissue|ayam": 24,
+   "tissue|babi": 24,
+   "tissue|domba": 24,
+   "tissue|kambing": 24,
+   "tissue|kuda": 24,
+   "tissue|sapi": 24
+  },
+  "min_pool_strata_tanpa_gabung": 20,
+  "n_audit": {
+   "breed": 50,
+   "tissue": 50
+  },
+  "penggabungan_strata": [],
+  "pool_gagal_exact_per_strata_12": {
+   "breed|ayam": 1920,
+   "breed|babi": 1149,
+   "breed|domba": 497,
+   "breed|kambing": 976,
+   "breed|kuda": 125,
+   "breed|sapi": 1586,
+   "tissue|ayam": 1421,
+   "tissue|babi": 2135,
+   "tissue|domba": 698,
+   "tissue|kambing": 393,
+   "tissue|kuda": 199,
+   "tissue|sapi": 1253
+  },
+  "rekaman_istilah_terpilih_per_strata_12": {
+   "breed|ayam": 1705,
+   "breed|babi": 198,
+   "breed|domba": 421,
+   "breed|kambing": 259,
+   "breed|kuda": 139,
+   "breed|sapi": 405,
+   "tissue|ayam": 155,
+   "tissue|babi": 75,
+   "tissue|domba": 95,
+   "tissue|kambing": 152,
+   "tissue|kuda": 200,
+   "tissue|sapi": 120
+  },
+  "rekaman_pool_gagal_exact_per_strata_12": {
+   "breed|ayam": 34132,
+   "breed|babi": 19373,
+   "breed|domba": 11736,
+   "breed|kambing": 7918,
+   "breed|kuda": 1336,
+   "breed|sapi": 19717,
+   "tissue|ayam": 16360,
+   "tissue|babi": 14659,
+   "tissue|domba": 11771,
+   "tissue|kambing": 4222,
+   "tissue|kuda": 1790,
+   "tissue|sapi": 15804
+  },
+  "seed": 7,
+  "target_per_strata": 24,
+  "total_istilah": 288,
+  "ukuran_per_strata_gold": {
+   "breed|ayam": 24,
+   "breed|babi": 24,
+   "breed|domba": 24,
+   "breed|kambing": 24,
+   "breed|kuda": 24,
+   "breed|sapi": 24,
+   "tissue|ayam": 24,
+   "tissue|babi": 24,
+   "tissue|domba": 24,
+   "tissue|kambing": 24,
+   "tissue|kuda": 24,
+   "tissue|sapi": 24
+  }
+ },
+ "ontologi": {
+  "uberon_akar": "UBERON:0001062",
+  "uberon_kandidat": 14987,
+  "uberon_term_total_UBERON": 16143,
+  "vbo_akar_kelas_ras": {
+   "ayam": "VBO:0400010",
+   "babi": "VBO:0001199",
+   "domba": "VBO:0400030",
+   "kambing": "VBO:0400025",
+   "kuda": "VBO:0000931",
+   "sapi": "VBO:0400020"
+  },
+  "vbo_kandidat_per_spesies": {
+   "ayam": 246,
+   "babi": 174,
+   "domba": 579,
+   "kambing": 207,
+   "kuda": 405,
+   "sapi": 926
+  }
+ },
+ "pilot": "g1",
+ "pool": {
+  "catatan": "statistik pool (bukan evaluasi): Exact = cocok unik ke label/sinonim EXACT setelah normalisasi",
+  "pool_rekaman_breed_atau_tissue": 243137,
+  "rekaman_breed_multinilai_dipecah": 151,
+  "statistik_exact_per_strata": {
+   "breed|ayam": {
+    "rekaman": 46508,
+    "rekaman_ambigu": 729,
+    "rekaman_exact_murni": 519,
+    "rekaman_exact_norm": 12376,
+    "rekaman_gagal_exact": 34132,
+    "rekaman_sensitivitas_semua_sinonim": 12376,
+    "unik": 1992,
+    "unik_ambigu": 2,
+    "unik_exact_murni": 1,
+    "unik_exact_norm": 72,
+    "unik_exact_via": {
+     "label": 55,
+     "syn_exact": 17
+    },
+    "unik_gagal_exact": 1920,
+    "unik_norm_kosong": 4,
+    "unik_sensitivitas_semua_sinonim": 72
+   },
+   "breed|babi": {
+    "rekaman": 33309,
+    "rekaman_ambigu": 33,
+    "rekaman_exact_murni": 0,
+    "rekaman_exact_norm": 13936,
+    "rekaman_gagal_exact": 19373,
+    "rekaman_sensitivitas_semua_sinonim": 13936,
+    "unik": 1237,
+    "unik_ambigu": 2,
+    "unik_exact_murni": 0,
+    "unik_exact_norm": 88,
+    "unik_exact_via": {
+     "label": 84,
+     "syn_exact": 4
+    },
+    "unik_gagal_exact": 1149,
+    "unik_norm_kosong": 7,
+    "unik_sensitivitas_semua_sinonim": 88
+   },
+   "breed|domba": {
+    "rekaman": 19526,
+    "rekaman_ambigu": 69,
+    "rekaman_exact_murni": 0,
+    "rekaman_exact_norm": 7790,
+    "rekaman_gagal_exact": 11736,
+    "rekaman_sensitivitas_semua_sinonim": 7790,
+    "unik": 611,
+    "unik_ambigu": 6,
+    "unik_exact_murni": 0,
+    "unik_exact_norm": 114,
+    "unik_exact_via": {
+     "label": 112,
+     "syn_exact": 2
+    },
+    "unik_gagal_exact": 497,
+    "unik_norm_kosong": 2,
+    "unik_sensitivitas_semua_sinonim": 114
+   },
+   "breed|kambing": {
+    "rekaman": 9934,
+    "rekaman_ambigu": 0,
+    "rekaman_exact_murni": 0,
+    "rekaman_exact_norm": 2016,
+    "rekaman_gagal_exact": 7918,
+    "rekaman_sensitivitas_semua_sinonim": 2016,
+    "unik": 1016,
+    "unik_ambigu": 0,
+    "unik_exact_murni": 0,
+    "unik_exact_norm": 40,
+    "unik_exact_via": {
+     "label": 35,
+     "syn_exact": 5
+    },
+    "unik_gagal_exact": 976,
+    "unik_norm_kosong": 2,
+    "unik_sensitivitas_semua_sinonim": 40
+   },
+   "breed|kuda": {
+    "rekaman": 4237,
+    "rekaman_ambigu": 2,
+    "rekaman_exact_murni": 0,
+    "rekaman_exact_norm": 2901,
+    "rekaman_gagal_exact": 1336,
+    "rekaman_sensitivitas_semua_sinonim": 2901,
+    "unik": 219,
+    "unik_ambigu": 1,
+    "unik_exact_murni": 0,
+    "unik_exact_norm": 94,
+    "unik_exact_via": {
+     "label": 76,
+     "syn_exact": 18
+    },
+    "unik_gagal_exact": 125,
+    "unik_norm_kosong": 2,
+    "unik_sensitivitas_semua_sinonim": 94
+   },
+   "breed|sapi": {
+    "rekaman": 25970,
+    "rekaman_ambigu": 6235,
+    "rekaman_exact_murni": 0,
+    "rekaman_exact_norm": 6253,
+    "rekaman_gagal_exact": 19717,
+    "rekaman_sensitivitas_semua_sinonim": 6253,
+    "unik": 1691,
+    "unik_ambigu": 7,
+    "unik_exact_murni": 0,
+    "unik_exact_norm": 105,
+    "unik_exact_via": {
+     "label": 86,
+     "syn_exact": 19
+    },
+    "unik_gagal_exact": 1586,
+    "unik_norm_kosong": 6,
+    "unik_sensitivitas_semua_sinonim": 105
+   },
+   "tissue|ayam": {
+    "rekaman": 68364,
+    "rekaman_ambigu": 1,
+    "rekaman_exact_murni": 50565,
+    "rekaman_exact_norm": 52004,
+    "rekaman_gagal_exact": 16360,
+    "rekaman_sensitivitas_semua_sinonim": 51982,
+    "unik": 1639,
+    "unik_ambigu": 1,
+    "unik_exact_murni": 182,
+    "unik_exact_norm": 218,
+    "unik_exact_via": {
+     "label": 166,
+     "syn_exact": 52
+    },
+    "unik_gagal_exact": 1421,
+    "unik_norm_kosong": 2,
+    "unik_sensitivitas_semua_sinonim": 204
+   },
+   "tissue|babi": {
+    "rekaman": 71552,
+    "rekaman_ambigu": 360,
+    "rekaman_exact_murni": 53916,
+    "rekaman_exact_norm": 56893,
+    "rekaman_gagal_exact": 14659,
+    "rekaman_sensitivitas_semua_sinonim": 36115,
+    "unik": 2454,
+    "unik_ambigu": 1,
+    "unik_exact_murni": 261,
+    "unik_exact_norm": 319,
+    "unik_exact_via": {
+     "label": 223,
+     "syn_exact": 96
+    },
+    "unik_gagal_exact": 2135,
+    "unik_norm_kosong": 2,
+    "unik_sensitivitas_semua_sinonim": 318
+   },
+   "tissue|domba": {
+    "rekaman": 37184,
+    "rekaman_ambigu": 28,
+    "rekaman_exact_murni": 23222,
+    "rekaman_exact_norm": 25413,
+    "rekaman_gagal_exact": 11771,
+    "rekaman_sensitivitas_semua_sinonim": 22196,
+    "unik": 880,
+    "unik_ambigu": 1,
+    "unik_exact_murni": 159,
+    "unik_exact_norm": 182,
+    "unik_exact_via": {
+     "label": 121,
+     "syn_exact": 61
+    },
+    "unik_gagal_exact": 698,
+    "unik_norm_kosong": 1,
+    "unik_sensitivitas_semua_sinonim": 170
+   },
+   "tissue|kambing": {
+    "rekaman": 15626,
+    "rekaman_ambigu": 30,
+    "rekaman_exact_murni": 10246,
+    "rekaman_exact_norm": 11404,
+    "rekaman_gagal_exact": 4222,
+    "rekaman_sensitivitas_semua_sinonim": 10278,
+    "unik": 554,
+    "unik_ambigu": 1,
+    "unik_exact_murni": 138,
+    "unik_exact_norm": 161,
+    "unik_exact_via": {
+     "label": 107,
+     "syn_exact": 54
+    },
+    "unik_gagal_exact": 393,
+    "unik_norm_kosong": 1,
+    "unik_sensitivitas_semua_sinonim": 156
+   },
+   "tissue|kuda": {
+    "rekaman": 5948,
+    "rekaman_ambigu": 0,
+    "rekaman_exact_murni": 3639,
+    "rekaman_exact_norm": 4158,
+    "rekaman_gagal_exact": 1790,
+    "rekaman_sensitivitas_semua_sinonim": 3450,
+    "unik": 346,
+    "unik_ambigu": 0,
+    "unik_exact_murni": 129,
+    "unik_exact_norm": 147,
+    "unik_exact_via": {
+     "label": 96,
+     "syn_exact": 51
+    },
+    "unik_gagal_exact": 199,
+    "unik_norm_kosong": 0,
+    "unik_sensitivitas_semua_sinonim": 138
+   },
+   "tissue|sapi": {
+    "rekaman": 38583,
+    "rekaman_ambigu": 30,
+    "rekaman_exact_murni": 20926,
+    "rekaman_exact_norm": 22779,
+    "rekaman_gagal_exact": 15804,
+    "rekaman_sensitivitas_semua_sinonim": 24448,
+    "unik": 1510,
+    "unik_ambigu": 1,
+    "unik_exact_murni": 229,
+    "unik_exact_norm": 257,
+    "unik_exact_via": {
+     "label": 183,
+     "syn_exact": 74
+    },
+    "unik_gagal_exact": 1253,
+    "unik_norm_kosong": 1,
+    "unik_sensitivitas_semua_sinonim": 246
+   }
+  },
+  "total_exact": {
+   "breed": {
+    "rekaman": 139484,
+    "rekaman_ambigu": 7068,
+    "rekaman_exact_murni": 519,
+    "rekaman_exact_norm": 45272,
+    "rekaman_gagal_exact": 94212,
+    "rekaman_sensitivitas_semua_sinonim": 45272,
+    "unik": 6766,
+    "unik_ambigu": 18,
+    "unik_exact_murni": 1,
+    "unik_exact_norm": 513,
+    "unik_gagal_exact": 6253,
+    "unik_norm_kosong": 23,
+    "unik_sensitivitas_semua_sinonim": 513
+   },
+   "semua": {
+    "rekaman": 376741,
+    "rekaman_ambigu": 7517,
+    "rekaman_exact_murni": 163033,
+    "rekaman_exact_norm": 217923,
+    "rekaman_gagal_exact": 158818,
+    "rekaman_sensitivitas_semua_sinonim": 193741,
+    "unik": 14149,
+    "unik_ambigu": 23,
+    "unik_exact_murni": 1099,
+    "unik_exact_norm": 1797,
+    "unik_gagal_exact": 12352,
+    "unik_norm_kosong": 30,
+    "unik_sensitivitas_semua_sinonim": 1745
+   },
+   "tissue": {
+    "rekaman": 237257,
+    "rekaman_ambigu": 449,
+    "rekaman_exact_murni": 162514,
+    "rekaman_exact_norm": 172651,
+    "rekaman_gagal_exact": 64606,
+    "rekaman_sensitivitas_semua_sinonim": 148469,
+    "unik": 7383,
+    "unik_ambigu": 5,
+    "unik_exact_murni": 1098,
+    "unik_exact_norm": 1284,
+    "unik_gagal_exact": 6099,
+    "unik_norm_kosong": 7,
+    "unik_sensitivitas_semua_sinonim": 1232
+   }
+  }
+ },
+ "seed": {
+  "audit_exact": 7,
+  "gold": 7,
+  "split_silver": 42
+ },
+ "silver": {
+  "dev_pasangan": 254,
+  "dev_raw_unik": 137,
+  "jaringan_catatan_lain": {
+   "prefiks_lain:http://purl.obolibrary.org/obo/CL_#": 2060,
+   "prefiks_lain:http://purl.obolibrary.org/obo/FMA_#": 46,
+   "prefiks_lain:http://purl.obolibrary.org/obo/GO_#": 12,
+   "prefiks_lain:http://purl.obolibrary.org/obo/NCIT_C#": 6,
+   "prefiks_lain:http://purl.obolibrary.org/obo/OMIT_#": 2,
+   "prefiks_lain:http://purl.obolibrary.org/obo/PO_#": 6,
+   "prefiks_lain:http://www.ebi.ac.uk/efo/EFO_#": 41,
+   "spesies_lain_atau_kosong": 3037,
+   "total_specimen_api": 77573
+  },
+  "jaringan_per_spesies": {
+   "ayam": {
+    "organismPart_teks_kosong": 0,
+    "organismPart_terisi": 9663,
+    "pasangan_UBERON_id_tidak_di_kandidat": 0,
+    "pasangan_unik_BTO": 27,
+    "pasangan_unik_UBERON": 81,
+    "pasangan_unik_sebelum_buang_BTO": 108,
+    "pasangan_unik_sesudah_buang_BTO": 81,
+    "persen_BTO_pasangan_unik": 25.0,
+    "persen_BTO_rekaman_berontologi": 6.21,
+    "raw_unik_UBERON": 81,
+    "rekaman_BTO_saja": 402,
+    "rekaman_UBERON": 6076,
+    "rekaman_UBERON_dan_BTO": 0,
+    "rekaman_prefiks_lain": 86,
+    "rekaman_tanpa_ontologyTerms": 3099,
+    "specimen_total": 15394,
+    "tanpa_organismPart": 5731
+   },
+   "babi": {
+    "organismPart_teks_kosong": 16,
+    "organismPart_terisi": 16052,
+    "pasangan_UBERON_id_tidak_di_kandidat": 0,
+    "pasangan_unik_BTO": 39,
+    "pasangan_unik_UBERON": 145,
+    "pasangan_unik_sebelum_buang_BTO": 184,
+    "pasangan_unik_sesudah_buang_BTO": 145,
+    "persen_BTO_pasangan_unik": 21.2,
+    "persen_BTO_rekaman_berontologi": 11.66,
+    "raw_unik_UBERON": 143,
+    "rekaman_BTO_saja": 1194,
+    "rekaman_UBERON": 9046,
+    "rekaman_UBERON_dan_BTO": 0,
+    "rekaman_prefiks_lain": 206,
+    "rekaman_tanpa_ontologyTerms": 5606,
+    "specimen_total": 19758,
+    "tanpa_organismPart": 3690
+   },
+   "domba": {
+    "organismPart_teks_kosong": 0,
+    "organismPart_terisi": 6848,
+    "pasangan_UBERON_id_tidak_di_kandidat": 0,
+    "pasangan_unik_BTO": 2,
+    "pasangan_unik_UBERON": 215,
+    "pasangan_unik_sebelum_buang_BTO": 217,
+    "pasangan_unik_sesudah_buang_BTO": 215,
+    "persen_BTO_pasangan_unik": 0.92,
+    "persen_BTO_rekaman_berontologi": 0.32,
+    "raw_unik_UBERON": 214,
+    "rekaman_BTO_saja": 15,
+    "rekaman_UBERON": 4649,
+    "rekaman_UBERON_dan_BTO": 0,
+    "rekaman_prefiks_lain": 336,
+    "rekaman_tanpa_ontologyTerms": 1848,
+    "specimen_total": 8350,
+    "tanpa_organismPart": 1502
+   },
+   "kambing": {
+    "organismPart_teks_kosong": 0,
+    "organismPart_terisi": 3716,
+    "pasangan_UBERON_id_tidak_di_kandidat": 0,
+    "pasangan_unik_BTO": 33,
+    "pasangan_unik_UBERON": 48,
+    "pasangan_unik_sebelum_buang_BTO": 81,
+    "pasangan_unik_sesudah_buang_BTO": 48,
+    "persen_BTO_pasangan_unik": 40.74,
+    "persen_BTO_rekaman_berontologi": 44.15,
+    "raw_unik_UBERON": 48,
+    "rekaman_BTO_saja": 1037,
+    "rekaman_UBERON": 1312,
+    "rekaman_UBERON_dan_BTO": 0,
+    "rekaman_prefiks_lain": 47,
+    "rekaman_tanpa_ontologyTerms": 1320,
+    "specimen_total": 4903,
+    "tanpa_organismPart": 1187
+   },
+   "kuda": {
+    "organismPart_teks_kosong": 0,
+    "organismPart_terisi": 2099,
+    "pasangan_UBERON_id_tidak_di_kandidat": 0,
+    "pasangan_unik_BTO": 4,
+    "pasangan_unik_UBERON": 131,
+    "pasangan_unik_sebelum_buang_BTO": 135,
+    "pasangan_unik_sesudah_buang_BTO": 131,
+    "persen_BTO_pasangan_unik": 2.96,
+    "persen_BTO_rekaman_berontologi": 1.97,
+    "raw_unik_UBERON": 130,
+    "rekaman_BTO_saja": 26,
+    "rekaman_UBERON": 1296,
+    "rekaman_UBERON_dan_BTO": 0,
+    "rekaman_prefiks_lain": 54,
+    "rekaman_tanpa_ontologyTerms": 723,
+    "specimen_total": 3971,
+    "tanpa_organismPart": 1872
+   },
+   "sapi": {
+    "organismPart_teks_kosong": 0,
+    "organismPart_terisi": 14372,
+    "pasangan_UBERON_id_tidak_di_kandidat": 0,
+    "pasangan_unik_BTO": 39,
+    "pasangan_unik_UBERON": 211,
+    "pasangan_unik_sebelum_buang_BTO": 250,
+    "pasangan_unik_sesudah_buang_BTO": 211,
+    "persen_BTO_pasangan_unik": 15.6,
+    "persen_BTO_rekaman_berontologi": 18.24,
+    "raw_unik_UBERON": 188,
+    "rekaman_BTO_saja": 1391,
+    "rekaman_UBERON": 6234,
+    "rekaman_UBERON_dan_BTO": 0,
+    "rekaman_prefiks_lain": 1444,
+    "rekaman_tanpa_ontologyTerms": 5303,
+    "specimen_total": 22160,
+    "tanpa_organismPart": 7788
+   }
+  },
+  "overlap_raw_dev_test": 0,
+  "pasangan_total": 871,
+  "per_atribut_spesies_sebenarnya": {
+   "breed|ayam": {
+    "dev_pasangan": 2,
+    "test_pasangan": 4
+   },
+   "breed|babi": {
+    "dev_pasangan": 5,
+    "test_pasangan": 10
+   },
+   "breed|domba": {
+    "dev_pasangan": 3,
+    "test_pasangan": 7
+   },
+   "breed|kambing": {
+    "dev_pasangan": 1,
+    "test_pasangan": 1
+   },
+   "breed|kuda": {
+    "dev_pasangan": 0,
+    "test_pasangan": 1
+   },
+   "breed|sapi": {
+    "dev_pasangan": 2,
+    "test_pasangan": 4
+   },
+   "tissue|ayam": {
+    "dev_pasangan": 23,
+    "test_pasangan": 58
+   },
+   "tissue|babi": {
+    "dev_pasangan": 44,
+    "test_pasangan": 101
+   },
+   "tissue|domba": {
+    "dev_pasangan": 64,
+    "test_pasangan": 151
+   },
+   "tissue|kambing": {
+    "dev_pasangan": 12,
+    "test_pasangan": 36
+   },
+   "tissue|kuda": {
+    "dev_pasangan": 34,
+    "test_pasangan": 97
+   },
+   "tissue|sapi": {
+    "dev_pasangan": 64,
+    "test_pasangan": 147
+   }
+  },
+  "per_strata": {
+   "breed|ayam": {
+    "dev_pasangan": 2,
+    "dev_raw_unik": 2,
+    "test_pasangan": 4,
+    "test_raw_unik": 4,
+    "total_pasangan": 6
+   },
+   "breed|babi": {
+    "dev_pasangan": 5,
+    "dev_raw_unik": 5,
+    "test_pasangan": 10,
+    "test_raw_unik": 10,
+    "total_pasangan": 15
+   },
+   "breed|domba": {
+    "dev_pasangan": 3,
+    "dev_raw_unik": 3,
+    "test_pasangan": 7,
+    "test_raw_unik": 7,
+    "total_pasangan": 10
+   },
+   "breed|kambing": {
+    "dev_pasangan": 1,
+    "dev_raw_unik": 1,
+    "test_pasangan": 1,
+    "test_raw_unik": 1,
+    "total_pasangan": 2
+   },
+   "breed|kuda": {
+    "dev_pasangan": 0,
+    "dev_raw_unik": 0,
+    "test_pasangan": 1,
+    "test_raw_unik": 1,
+    "total_pasangan": 1
+   },
+   "breed|sapi": {
+    "dev_pasangan": 2,
+    "dev_raw_unik": 2,
+    "test_pasangan": 4,
+    "test_raw_unik": 4,
+    "total_pasangan": 6
+   },
+   "tissue|ayam": {
+    "dev_pasangan": 7,
+    "dev_raw_unik": 6,
+    "test_pasangan": 21,
+    "test_raw_unik": 13,
+    "total_pasangan": 28
+   },
+   "tissue|babi": {
+    "dev_pasangan": 31,
+    "dev_raw_unik": 17,
+    "test_pasangan": 69,
+    "test_raw_unik": 41,
+    "total_pasangan": 100
+   },
+   "tissue|domba": {
+    "dev_pasangan": 38,
+    "dev_raw_unik": 30,
+    "test_pasangan": 79,
+    "test_raw_unik": 70,
+    "total_pasangan": 117
+   },
+   "tissue|kambing": {
+    "dev_pasangan": 1,
+    "dev_raw_unik": 1,
+    "test_pasangan": 2,
+    "test_raw_unik": 1,
+    "total_pasangan": 3
+   },
+   "tissue|kuda": {
+    "dev_pasangan": 16,
+    "dev_raw_unik": 14,
+    "test_pasangan": 31,
+    "test_raw_unik": 31,
+    "total_pasangan": 47
+   },
+   "tissue|sapi": {
+    "dev_pasangan": 148,
+    "dev_raw_unik": 56,
+    "test_pasangan": 388,
+    "test_raw_unik": 129,
+    "total_pasangan": 536
+   }
+  },
+  "ras_pasangan_dibuang_tanpa_xref": 0,
+  "ras_pasangan_id_tidak_di_kandidat": 2,
+  "ras_pasangan_raw_lbo_unik": 40,
+  "raw_text_dengan_lebih_dari_satu_id": 27,
+  "raw_text_lintas_atribut_atau_spesies": 172,
+  "raw_unik_total": 449,
+  "sha256_dev": "8dfc082d5e75f74fd897a16e5a88558feed361a1bd04b3a1db661cef2f05a7da",
+  "sha256_test_disegel": "6f17c799c46f4df09bd8a67d1c088aa63d852c8ce930fafe997c57db9af60679",
+  "strata_kosong": [],
+  "strata_tanpa_dev": [
+   "breed|kuda"
+  ],
+  "test_pasangan": 617,
+  "test_raw_unik": 312
+ }
+}

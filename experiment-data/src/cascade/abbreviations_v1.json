@@ -1,0 +1,6 @@
+{
+  "versi": 1,
+  "status": "DIBEKUKAN (pilot g1, 2026-12-01)",
+  "catatan": "Tabel aturan singkatan sengaja KOSONG. Singkatan (mis. 'lw', 'm. longissimus') tidak diperluas pada tahap Exact; ditangani Fuzzy/LLM. Perubahan tabel ini setelah Gold dibangun mengubah populasi Gold dan dilarang tanpa keputusan peneliti.",
+  "entri": {}
+}

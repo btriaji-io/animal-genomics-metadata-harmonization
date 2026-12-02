@@ -1,0 +1,618 @@
+pair_id,attribute,species,raw_text,gold_id,source_id,in_candidate_set,stratum,split,silver_status
+S00001,breed,ayam,chicken breed,VBO:0400010,LBO:0000002,False,breed|ayam,test,PENDUKUNG
+S00002,breed,ayam,chicken crossbreed,VBO:0017419,LBO:0001037,True,breed|ayam,test,PENDUKUNG
+S00004,breed,ayam,rhode island red,VBO:0000599,LBO:0000327,True,breed|ayam,test,PENDUKUNG
+S00005,breed,ayam,white leghorn,VBO:0000646,LBO:0001061,True,breed|ayam,test,PENDUKUNG
+S00007,breed,babi,duroc,VBO:0001127,LBO:0000358,True,breed|babi,test,PENDUKUNG
+S00008,breed,babi,german landrace,VBO:0001138,LBO:0000363,True,breed|babi,test,PENDUKUNG
+S00009,breed,babi,landrace,VBO:0001161,LBO:0000692,True,breed|babi,test,PENDUKUNG
+S00010,breed,babi,"landrace,large white",VBO:0017458,LBO:0001040,True,breed|babi,test,PENDUKUNG
+S00013,breed,babi,meishan,VBO:0001175,LBO:0000381,True,breed|babi,test,PENDUKUNG
+S00014,breed,babi,meishan sire x white composite dam,VBO:0017458,LBO:0001040,True,breed|babi,test,PENDUKUNG
+S00015,breed,babi,pietrain,VBO:0001189,LBO:0000395,True,breed|babi,test,PENDUKUNG
+S00017,breed,babi,pig crossbreed,VBO:0017458,LBO:0001040,True,breed|babi,test,PENDUKUNG
+S00018,breed,babi,white composite,VBO:0017463,LBO:0001077,True,breed|babi,test,PENDUKUNG
+S00021,breed,babi,yorkshire sire x landrace dam,VBO:0017458,LBO:0001040,True,breed|babi,test,PENDUKUNG
+S00022,breed,domba,rambouillet,VBO:0001570,LBO:0000591,True,breed|domba,test,PENDUKUNG
+S00023,breed,domba,scottish blackface,VBO:0001598,LBO:0000612,True,breed|domba,test,PENDUKUNG
+S00024,breed,domba,sheep crossbreed,VBO:0017474,LBO:0001041,True,breed|domba,test,PENDUKUNG
+S00025,breed,domba,spanish assaf,VBO:0017366,LBO:0001062,True,breed|domba,test,PENDUKUNG
+S00026,breed,domba,spanish churra,VBO:0017367,LBO:0000704,True,breed|domba,test,PENDUKUNG
+S00028,breed,domba,targhee x polypay,VBO:0017474,LBO:0001041,True,breed|domba,test,PENDUKUNG
+S00031,breed,domba,texel sire x scottish blackface dam,VBO:0017474,LBO:0001041,True,breed|domba,test,PENDUKUNG
+S00032,breed,kambing,alpine,VBO:0000717,LBO:0000955,True,breed|kambing,test,PENDUKUNG
+S00034,breed,kuda,thoroughbred,VBO:0001083,LBO:0000910,True,breed|kuda,test,PENDUKUNG
+S00035,breed,sapi,angus,VBO:0000104,LBO:0000017,True,breed|sapi,test,PENDUKUNG
+S00037,breed,sapi,hereford,VBO:0000232,LBO:0000127,True,breed|sapi,test,PENDUKUNG
+S00039,breed,sapi,holstein,VBO:0000239,LBO:0000132,True,breed|sapi,test,PENDUKUNG
+S00040,breed,sapi,norwegian red,VBO:0000323,LBO:0000198,True,breed|sapi,test,PENDUKUNG
+S00043,tissue,ayam,adrenal gland,UBERON:0002369,,True,tissue|sapi,test,UTAMA
+S00044,tissue,ayam,blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00047,tissue,ayam,brain,UBERON:0000955,,True,tissue|sapi,test,UTAMA
+S00048,tissue,ayam,breast,UBERON:0000310,,True,tissue|babi,test,UTAMA
+S00051,tissue,ayam,caecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00052,tissue,ayam,cartilage tissue,UBERON:0002418,,True,tissue|babi,test,UTAMA
+S00053,tissue,ayam,cecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00054,tissue,ayam,cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00057,tissue,ayam,chorioallantoic membrane,UBERON:0005335,,True,tissue|ayam,test,UTAMA
+S00058,tissue,ayam,cochlea,UBERON:0001844,,True,tissue|ayam,test,UTAMA
+S00059,tissue,ayam,colon,UBERON:0001155,,True,tissue|sapi,test,UTAMA
+S00062,tissue,ayam,duodenum,UBERON:0002114,,True,tissue|sapi,test,UTAMA
+S00065,tissue,ayam,esophagus,UBERON:0001043,,True,tissue|sapi,test,UTAMA
+S00066,tissue,ayam,eye,UBERON:0000970,,True,tissue|ayam,test,UTAMA
+S00069,tissue,ayam,gizzard,UBERON:0005052,,True,tissue|ayam,test,UTAMA
+S00072,tissue,ayam,heart,UBERON:0000948,,True,tissue|sapi,test,UTAMA
+S00073,tissue,ayam,heart left ventricle,UBERON:0002084,,True,tissue|sapi,test,UTAMA
+S00074,tissue,ayam,heart right ventricle,UBERON:0002080,,True,tissue|sapi,test,UTAMA
+S00075,tissue,ayam,hindbrain,UBERON:0002028,,True,tissue|babi,test,UTAMA
+S00076,tissue,ayam,hindlimb muscle,UBERON:0003663,,True,tissue|sapi,test,UTAMA
+S00077,tissue,ayam,hypothalamus,UBERON:0001898,,True,tissue|sapi,test,UTAMA
+S00078,tissue,ayam,ileum,UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00079,tissue,ayam,jejunum,UBERON:0002115,,True,tissue|sapi,test,UTAMA
+S00080,tissue,ayam,kidney,UBERON:0002113,,True,tissue|sapi,test,UTAMA
+S00081,tissue,ayam,large intestine,UBERON:0000059,,True,tissue|babi,test,UTAMA
+S00082,tissue,ayam,leg muscle,UBERON:0001383,,True,tissue|babi,test,UTAMA
+S00083,tissue,ayam,lens,UBERON:0000965,,True,tissue|ayam,test,UTAMA
+S00084,tissue,ayam,liver,UBERON:0002107,,True,tissue|sapi,test,UTAMA
+S00085,tissue,ayam,liver parenchyma,UBERON:0001280,,True,tissue|sapi,test,UTAMA
+S00086,tissue,ayam,lung,UBERON:0002048,,True,tissue|sapi,test,UTAMA
+S00087,tissue,ayam,lung parenchyma,UBERON:0008946,,True,tissue|sapi,test,UTAMA
+S00088,tissue,ayam,mesonephros,UBERON:0000080,,True,tissue|babi,test,UTAMA
+S00090,tissue,ayam,nodose ganglion,UBERON:0005363,,True,tissue|ayam,test,UTAMA
+S00091,tissue,ayam,ovarian follicle,UBERON:0001305,,True,tissue|sapi,test,UTAMA
+S00092,tissue,ayam,ovary,UBERON:0000992,,True,tissue|sapi,test,UTAMA
+S00093,tissue,ayam,pancreas,UBERON:0001264,,True,tissue|sapi,test,UTAMA
+S00094,tissue,ayam,pectoral muscle,UBERON:0001495,,True,tissue|ayam,test,UTAMA
+S00095,tissue,ayam,peripheral blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00096,tissue,ayam,pituitary,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00097,tissue,ayam,pituitary gland,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00098,tissue,ayam,plasma,UBERON:0001969,,True,tissue|sapi,test,UTAMA
+S00099,tissue,ayam,proventriculus,UBERON:0007357,,True,tissue|ayam,test,UTAMA
+S00100,tissue,ayam,pulmonary artery,UBERON:0002012,,True,tissue|ayam,test,UTAMA
+S00101,tissue,ayam,retina,UBERON:0000966,,True,tissue|sapi,test,UTAMA
+S00102,tissue,ayam,sciatic nerve,UBERON:0001322,,True,tissue|ayam,test,UTAMA
+S00104,tissue,ayam,skeletal muscle tissue,UBERON:0001134,,True,tissue|sapi,test,UTAMA
+S00105,tissue,ayam,skeletal muscle tissue of pectoralis major,UBERON:0004510,,True,tissue|ayam,test,UTAMA
+S00107,tissue,ayam,skin of back,UBERON:0001068,,True,tissue|babi,test,UTAMA
+S00109,tissue,ayam,spleen,UBERON:0002106,,True,tissue|sapi,test,UTAMA
+S00111,tissue,ayam,telencephalon,UBERON:0001893,,True,tissue|babi,test,UTAMA
+S00112,tissue,ayam,testes,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00113,tissue,ayam,testis,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00114,tissue,ayam,thymus,UBERON:0002370,,True,tissue|sapi,test,UTAMA
+S00115,tissue,ayam,thyroid gland,UBERON:0002046,,True,tissue|babi,test,UTAMA
+S00116,tissue,ayam,trachea,UBERON:0003126,,True,tissue|sapi,test,UTAMA
+S00119,tissue,ayam,white adipose,UBERON:0001347,,True,tissue|ayam,test,UTAMA
+S00120,tissue,ayam,whole blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00121,tissue,ayam,yolk sac,UBERON:0001040,,True,tissue|ayam,test,UTAMA
+S00124,tissue,babi,adrenal gland,UBERON:0002369,,True,tissue|sapi,test,UTAMA
+S00126,tissue,babi,amygdala,UBERON:0001876,,True,tissue|babi,test,UTAMA
+S00127,tissue,babi,aorta,UBERON:0000947,,True,tissue|sapi,test,UTAMA
+S00128,tissue,babi,artery,UBERON:0001637,,True,tissue|babi,test,UTAMA
+S00129,tissue,babi,blastocyst,UBERON:0000358,,True,tissue|sapi,test,UTAMA
+S00130,tissue,babi,blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00133,tissue,babi,brain,UBERON:0000955,,True,tissue|sapi,test,UTAMA
+S00134,tissue,babi,brain frontal cortex,UBERON:0001870,,True,tissue|babi,test,UTAMA
+S00135,tissue,babi,brainstem,UBERON:0002298,,True,tissue|sapi,test,UTAMA
+S00136,tissue,babi,breast,UBERON:0000310,,True,tissue|babi,test,UTAMA
+S00137,tissue,babi,caecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00139,tissue,babi,cardiac muscle,UBERON:0002349,,True,tissue|babi,test,UTAMA
+S00141,tissue,babi,cartilage tissue,UBERON:0002418,,True,tissue|babi,test,UTAMA
+S00142,tissue,babi,cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00144,tissue,babi,choroid plexus,UBERON:0001886,,True,tissue|babi,test,UTAMA
+S00145,tissue,babi,colon,UBERON:0001155,,True,tissue|sapi,test,UTAMA
+S00146,tissue,babi,colonic epithelium,UBERON:0000397,,True,tissue|babi,test,UTAMA
+S00153,tissue,babi,cortex of kidney,UBERON:0001225,,True,tissue|sapi,test,UTAMA
+S00154,tissue,babi,diffuse placenta,UBERON:0036151,,True,tissue|babi,test,UTAMA
+S00155,tissue,babi,distal small intestine,UBERON:0002108,,True,tissue|babi,test,UTAMA
+S00156,tissue,babi,dorsal plus ventral thalamus,UBERON:0001897,,True,tissue|sapi,test,UTAMA
+S00157,tissue,babi,duodenum,UBERON:0002114,,True,tissue|sapi,test,UTAMA
+S00158,tissue,babi,ear,UBERON:0001690,,True,tissue|sapi,test,UTAMA
+S00160,tissue,babi,endometrium,UBERON:0001295,,True,tissue|sapi,test,UTAMA
+S00161,tissue,babi,endometruim,UBERON:0001295,,True,tissue|babi,test,UTAMA
+S00162,tissue,babi,epididymis,UBERON:0001301,,True,tissue|babi,test,UTAMA
+S00163,tissue,babi,esophagus,UBERON:0001043,,True,tissue|sapi,test,UTAMA
+S00165,tissue,babi,frontal cortex,UBERON:0001870,,True,tissue|sapi,test,UTAMA
+S00166,tissue,babi,frontal lobe,UBERON:0016525,,True,tissue|babi,test,UTAMA
+S00172,tissue,babi,gut,UBERON:0001007,,True,tissue|babi,test,UTAMA
+S00173,tissue,babi,heart,UBERON:0000948,,True,tissue|sapi,test,UTAMA
+S00174,tissue,babi,heart left ventricle,UBERON:0002084,,True,tissue|sapi,test,UTAMA
+S00175,tissue,babi,hindbrain,UBERON:0002028,,True,tissue|babi,test,UTAMA
+S00176,tissue,babi,hindlimb muscle,UBERON:0003663,,True,tissue|sapi,test,UTAMA
+S00177,tissue,babi,hippocampal formation,UBERON:0002421,,True,tissue|babi,test,UTAMA
+S00179,tissue,babi,hypothalamus,UBERON:0001898,,True,tissue|sapi,test,UTAMA
+S00180,tissue,babi,ileum,UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00182,tissue,babi,inner cell mass,UBERON:0000087,,True,tissue|babi,test,UTAMA
+S00183,tissue,babi,inner ear,UBERON:0001846,,True,tissue|babi,test,UTAMA
+S00184,tissue,babi,intestine,UBERON:0000160,,True,tissue|sapi,test,UTAMA
+S00186,tissue,babi,jejunum,UBERON:0002115,,True,tissue|sapi,test,UTAMA
+S00187,tissue,babi,kidney,UBERON:0002113,,True,tissue|sapi,test,UTAMA
+S00188,tissue,babi,large intestine,UBERON:0000059,,True,tissue|babi,test,UTAMA
+S00189,tissue,babi,leg,UBERON:0000978,,True,tissue|babi,test,UTAMA
+S00190,tissue,babi,leg muscle,UBERON:0001383,,True,tissue|babi,test,UTAMA
+S00191,tissue,babi,liver,UBERON:0002107,,True,tissue|sapi,test,UTAMA
+S00192,tissue,babi,liver parenchyma,UBERON:0001280,,True,tissue|sapi,test,UTAMA
+S00193,tissue,babi,lobe of liver,UBERON:0001113,,True,tissue|sapi,test,UTAMA
+S00194,tissue,babi,longissimus dorsi,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00195,tissue,babi,longissimus muscle,UBERON:0000392,,True,tissue|sapi,test,UTAMA
+S00196,tissue,babi,longissimus thoracic muscle,UBERON:0001401,,True,tissue|babi,test,UTAMA
+S00197,tissue,babi,longissimus thoracis muscle,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00199,tissue,babi,lung,UBERON:0002048,,True,tissue|sapi,test,UTAMA
+S00200,tissue,babi,lung parenchyma,UBERON:0008946,,True,tissue|sapi,test,UTAMA
+S00201,tissue,babi,lymph node,UBERON:0000029,,True,tissue|sapi,test,UTAMA
+S00202,tissue,babi,mammary gland,UBERON:0001911,,True,tissue|sapi,test,UTAMA
+S00205,tissue,babi,medulla oblongata,UBERON:0001896,,True,tissue|sapi,test,UTAMA
+S00207,tissue,babi,mesonephros,UBERON:0000080,,True,tissue|babi,test,UTAMA
+S00209,tissue,babi,muscle organ,UBERON:0001630,,True,tissue|babi,test,UTAMA
+S00212,tissue,babi,occipital cortex,UBERON:0016540,,True,tissue|babi,test,UTAMA
+S00213,tissue,babi,olfactory epithelium,UBERON:0001997,,True,tissue|babi,test,UTAMA
+S00214,tissue,babi,olfactory lobe,UBERON:0005366,,True,tissue|babi,test,UTAMA
+S00215,tissue,babi,omentum,UBERON:0003688,,True,tissue|babi,test,UTAMA
+S00216,tissue,babi,ovarian cortex,UBERON:0013191,,True,tissue|sapi,test,UTAMA
+S00218,tissue,babi,ovary,UBERON:0000992,,True,tissue|sapi,test,UTAMA
+S00220,tissue,babi,pancreas,UBERON:0001264,,True,tissue|sapi,test,UTAMA
+S00221,tissue,babi,parietal cortex,UBERON:0016530,,True,tissue|sapi,test,UTAMA
+S00223,tissue,babi,peripheral blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00224,tissue,babi,peyer patches,UBERON:0001211,,True,tissue|babi,test,UTAMA
+S00226,tissue,babi,pituitary,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00227,tissue,babi,pituitary gland,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00229,tissue,babi,plasma,UBERON:0001969,,True,tissue|sapi,test,UTAMA
+S00230,tissue,babi,pons,UBERON:0000988,,True,tissue|sapi,test,UTAMA
+S00231,tissue,babi,prefrontal cortex,UBERON:0000451,,True,tissue|babi,test,UTAMA
+S00232,tissue,babi,prostate,UBERON:0002367,,True,tissue|sapi,test,UTAMA
+S00234,tissue,babi,salivary gland,UBERON:0001044,,True,tissue|sapi,test,UTAMA
+S00235,tissue,babi,semimembranosus muscle,UBERON:0001381,,True,tissue|sapi,test,UTAMA
+S00238,tissue,babi,skeletal muscle tissue,UBERON:0001134,,True,tissue|sapi,test,UTAMA
+S00239,tissue,babi,skeletal muscle tissue of biceps brachii',UBERON:0004502,,True,tissue|babi,test,UTAMA
+S00241,tissue,babi,skin of back,UBERON:0001068,,True,tissue|babi,test,UTAMA
+S00242,tissue,babi,skin of body,UBERON:0002097,,True,tissue|sapi,test,UTAMA
+S00244,tissue,babi,spleen,UBERON:0002106,,True,tissue|sapi,test,UTAMA
+S00245,tissue,babi,stomach,UBERON:0000945,,True,tissue|babi,test,UTAMA
+S00246,tissue,babi,stomach primordium,UBERON:0012172,,True,tissue|babi,test,UTAMA
+S00247,tissue,babi,subcutaneous adipose,UBERON:0002190,,True,tissue|sapi,test,UTAMA
+S00248,tissue,babi,subcutaneous adipose tissue,UBERON:0002190,,True,tissue|sapi,test,UTAMA
+S00250,tissue,babi,tail,UBERON:0002415,,True,tissue|babi,test,UTAMA
+S00251,tissue,babi,telencephalon,UBERON:0001893,,True,tissue|babi,test,UTAMA
+S00252,tissue,babi,testes,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00253,tissue,babi,testis,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00254,tissue,babi,thymus,UBERON:0002370,,True,tissue|sapi,test,UTAMA
+S00255,tissue,babi,thyroid,UBERON:0002046,,True,tissue|sapi,test,UTAMA
+S00256,tissue,babi,thyroid gland,UBERON:0001609,,True,tissue|babi,test,UTAMA
+S00257,tissue,babi,thyroid gland,UBERON:0002046,,True,tissue|babi,test,UTAMA
+S00258,tissue,babi,tissue,UBERON:0000479,,True,tissue|babi,test,UTAMA
+S00259,tissue,babi,tongue muscle,UBERON:0000378,,True,tissue|babi,test,UTAMA
+S00260,tissue,babi,tonsil,UBERON:0002372,,True,tissue|babi,test,UTAMA
+S00261,tissue,babi,trachea,UBERON:0003126,,True,tissue|sapi,test,UTAMA
+S00262,tissue,babi,urinary bladder,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00265,tissue,babi,whole blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00266,tissue,babi,whole-blood,UBERON:0000178,,True,tissue|babi,test,UTAMA
+S00267,tissue,domba,abdominal aorta,UBERON:0001516,,True,tissue|domba,test,UTAMA
+S00269,tissue,domba,abomasum,UBERON:0007358,,True,tissue|sapi,test,UTAMA
+S00273,tissue,domba,adrenal gland,UBERON:0002369,,True,tissue|sapi,test,UTAMA
+S00274,tissue,domba,adrenal medulla,UBERON:0001236,,True,tissue|sapi,test,UTAMA
+S00277,tissue,domba,amniotic fluid,UBERON:0000173,,True,tissue|domba,test,UTAMA
+S00278,tissue,domba,anterior part of tongue,UBERON:0010032,,True,tissue|domba,test,UTAMA
+S00279,tissue,domba,anterior vena cava,UBERON:0001585,,True,tissue|domba,test,UTAMA
+S00280,tissue,domba,aorta,UBERON:0000947,,True,tissue|sapi,test,UTAMA
+S00281,tissue,domba,aortic valve,UBERON:0002137,,True,tissue|domba,test,UTAMA
+S00282,tissue,domba,arch of aorta,UBERON:0001508,,True,tissue|domba,test,UTAMA
+S00283,tissue,domba,ascending aorta,UBERON:0001496,,True,tissue|domba,test,UTAMA
+S00285,tissue,domba,biceps femoris,UBERON:0001374,,True,tissue|sapi,test,UTAMA
+S00286,tissue,domba,blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00287,tissue,domba,body of corpus callosum,UBERON:0015510,,True,tissue|domba,test,UTAMA
+S00292,tissue,domba,brain,UBERON:0000955,,True,tissue|sapi,test,UTAMA
+S00293,tissue,domba,brainstem,UBERON:0002298,,True,tissue|sapi,test,UTAMA
+S00294,tissue,domba,bronchus,UBERON:0002185,,True,tissue|domba,test,UTAMA
+S00295,tissue,domba,bulbo-urethral gland,UBERON:0002366,,True,tissue|sapi,test,UTAMA
+S00296,tissue,domba,caecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00299,tissue,domba,cardiac muscle tissue of right auricle,UBERON:0009779,,True,tissue|domba,test,UTAMA
+S00300,tissue,domba,cardiac septum,UBERON:0002099,,True,tissue|domba,test,UTAMA
+S00302,tissue,domba,caudal vena cava,UBERON:0001072,,True,tissue|domba,test,UTAMA
+S00303,tissue,domba,cecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00304,tissue,domba,cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00305,tissue,domba,cervical part of esophagus,UBERON:0035450,,True,tissue|domba,test,UTAMA
+S00306,tissue,domba,cervical spinal cord,UBERON:0002726,,True,tissue|domba,test,UTAMA
+S00307,tissue,domba,chorioallantoic membrane,UBERON:0005335,,True,tissue|ayam,test,UTAMA
+S00308,tissue,domba,colon,UBERON:0001155,,True,tissue|sapi,test,UTAMA
+S00312,tissue,domba,cortex of kidney,UBERON:0001225,,True,tissue|sapi,test,UTAMA
+S00315,tissue,domba,dorsal plus ventral thalamus,UBERON:0001897,,True,tissue|sapi,test,UTAMA
+S00316,tissue,domba,dorsal root ganglion,UBERON:0000044,,True,tissue|domba,test,UTAMA
+S00317,tissue,domba,duodenum,UBERON:0002114,,True,tissue|sapi,test,UTAMA
+S00318,tissue,domba,dura mater,UBERON:0002363,,True,tissue|domba,test,UTAMA
+S00319,tissue,domba,ear,UBERON:0001690,,True,tissue|sapi,test,UTAMA
+S00322,tissue,domba,endometrium,UBERON:0001295,,True,tissue|sapi,test,UTAMA
+S00323,tissue,domba,epididymis,UBERON:0001301,,True,tissue|babi,test,UTAMA
+S00325,tissue,domba,esophagus,UBERON:0001043,,True,tissue|sapi,test,UTAMA
+S00326,tissue,domba,eye,UBERON:0000970,,True,tissue|ayam,test,UTAMA
+S00327,tissue,domba,fallopian tube,UBERON:0003889,,True,tissue|domba,test,UTAMA
+S00329,tissue,domba,forelimb bud,UBERON:0005417,,True,tissue|domba,test,UTAMA
+S00330,tissue,domba,frontal cortex,UBERON:0001870,,True,tissue|sapi,test,UTAMA
+S00332,tissue,domba,genu of corpus callosum,UBERON:0015599,,True,tissue|domba,test,UTAMA
+S00333,tissue,domba,gingiva,UBERON:0001828,,True,tissue|domba,test,UTAMA
+S00335,tissue,domba,haemal node,UBERON:0013119,,True,tissue|domba,test,UTAMA
+S00336,tissue,domba,hair follicle,UBERON:0002073,,True,tissue|domba,test,UTAMA
+S00337,tissue,domba,hard palate,UBERON:0003216,,True,tissue|domba,test,UTAMA
+S00338,tissue,domba,head,UBERON:0000033,,True,tissue|domba,test,UTAMA
+S00339,tissue,domba,heart,UBERON:0000948,,True,tissue|sapi,test,UTAMA
+S00340,tissue,domba,heart left atrium,UBERON:0002079,,True,tissue|domba,test,UTAMA
+S00341,tissue,domba,heart left ventricle,UBERON:0002084,,True,tissue|sapi,test,UTAMA
+S00342,tissue,domba,heart right atrium,UBERON:0002078,,True,tissue|domba,test,UTAMA
+S00343,tissue,domba,heart right ventricle,UBERON:0002080,,True,tissue|sapi,test,UTAMA
+S00345,tissue,domba,hippocampal formation,UBERON:0002421,,True,tissue|babi,test,UTAMA
+S00347,tissue,domba,hypothalamus,UBERON:0001898,,True,tissue|sapi,test,UTAMA
+S00348,tissue,domba,ileum,UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00349,tissue,domba,infraspinatus muscle,UBERON:0001477,,True,tissue|domba,test,UTAMA
+S00350,tissue,domba,intercostal muscle,UBERON:0001111,,True,tissue|sapi,test,UTAMA
+S00351,tissue,domba,jejunum,UBERON:0002115,,True,tissue|sapi,test,UTAMA
+S00352,tissue,domba,kidney,UBERON:0002113,,True,tissue|sapi,test,UTAMA
+S00353,tissue,domba,large intestine,UBERON:0000059,,True,tissue|babi,test,UTAMA
+S00354,tissue,domba,left cardiac atrium,UBERON:0002079,,True,tissue|domba,test,UTAMA
+S00355,tissue,domba,left eye,UBERON:0004548,,True,tissue|domba,test,UTAMA
+S00357,tissue,domba,liver,UBERON:0002107,,True,tissue|sapi,test,UTAMA
+S00358,tissue,domba,longissimus dorsi,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00359,tissue,domba,longissimus thoracis muscle,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00361,tissue,domba,lung,UBERON:0002048,,True,tissue|sapi,test,UTAMA
+S00362,tissue,domba,lymph node,UBERON:0000029,,True,tissue|sapi,test,UTAMA
+S00365,tissue,domba,mammary gland,UBERON:0001911,,True,tissue|sapi,test,UTAMA
+S00368,tissue,domba,medulla oblongata,UBERON:0001896,,True,tissue|sapi,test,UTAMA
+S00374,tissue,domba,mitral valve,UBERON:0002135,,True,tissue|domba,test,UTAMA
+S00376,tissue,domba,myocardium,UBERON:0002349,,True,tissue|domba,test,UTAMA
+S00378,tissue,domba,neuron projection bundle connecting eye with brain,UBERON:0004904,,True,tissue|domba,test,UTAMA
+S00379,tissue,domba,occipital cortex,UBERON:0016540,,True,tissue|babi,test,UTAMA
+S00380,tissue,domba,olfactory bulb,UBERON:0002264,,True,tissue|sapi,test,UTAMA
+S00381,tissue,domba,omasum,UBERON:0007362,,True,tissue|sapi,test,UTAMA
+S00382,tissue,domba,omental fat pad,UBERON:0010414,,True,tissue|sapi,test,UTAMA
+S00383,tissue,domba,omentum,UBERON:0003688,,True,tissue|babi,test,UTAMA
+S00384,tissue,domba,optic chiasma,UBERON:0000959,,True,tissue|domba,test,UTAMA
+S00385,tissue,domba,ovary,UBERON:0000992,,True,tissue|sapi,test,UTAMA
+S00387,tissue,domba,palatine tonsil,UBERON:0002373,,True,tissue|sapi,test,UTAMA
+S00388,tissue,domba,pancreas,UBERON:0001264,,True,tissue|sapi,test,UTAMA
+S00389,tissue,domba,pancreatic islets,UBERON:0000006,,True,tissue|domba,test,UTAMA
+S00390,tissue,domba,parathyroid gland,UBERON:0001132,,True,tissue|domba,test,UTAMA
+S00391,tissue,domba,parietal cortex,UBERON:0016530,,True,tissue|sapi,test,UTAMA
+S00393,tissue,domba,peripheral blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00397,tissue,domba,pharyngeal arch artery,UBERON:0004363,,True,tissue|domba,test,UTAMA
+S00398,tissue,domba,pineal body,UBERON:0001905,,True,tissue|domba,test,UTAMA
+S00400,tissue,domba,pituitary,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00401,tissue,domba,pituitary gland,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00402,tissue,domba,placental caruncle,UBERON:0017259,,True,tissue|sapi,test,UTAMA
+S00404,tissue,domba,placentome of cotyledonary placenta,UBERON:0017258,,True,tissue|domba,test,UTAMA
+S00405,tissue,domba,pons,UBERON:0000988,,True,tissue|sapi,test,UTAMA
+S00406,tissue,domba,popliteal lymph node,UBERON:0001543,,True,tissue|domba,test,UTAMA
+S00407,tissue,domba,posterior vena cava,UBERON:0001072,,True,tissue|domba,test,UTAMA
+S00409,tissue,domba,prostate gland,UBERON:0002367,,True,tissue|sapi,test,UTAMA
+S00410,tissue,domba,psoas major muscle,UBERON:0001298,,True,tissue|sapi,test,UTAMA
+S00411,tissue,domba,pulmonary artery,UBERON:0002012,,True,tissue|ayam,test,UTAMA
+S00412,tissue,domba,pulmonary valve,UBERON:0002146,,True,tissue|domba,test,UTAMA
+S00413,tissue,domba,pulmonary vein,UBERON:0002016,,True,tissue|domba,test,UTAMA
+S00414,tissue,domba,pylorus,UBERON:0001166,,True,tissue|domba,test,UTAMA
+S00416,tissue,domba,renal medulla,UBERON:0000362,,True,tissue|sapi,test,UTAMA
+S00417,tissue,domba,retina,UBERON:0000966,,True,tissue|sapi,test,UTAMA
+S00418,tissue,domba,right cardiac atrium,UBERON:0002078,,True,tissue|domba,test,UTAMA
+S00419,tissue,domba,right eye,UBERON:0004549,,True,tissue|domba,test,UTAMA
+S00422,tissue,domba,ruminant reticulum,UBERON:0007361,,True,tissue|sapi,test,UTAMA
+S00424,tissue,domba,salivary gland,UBERON:0001044,,True,tissue|sapi,test,UTAMA
+S00425,tissue,domba,sciatic nerve,UBERON:0001322,,True,tissue|ayam,test,UTAMA
+S00427,tissue,domba,seminal vesicle,UBERON:0000998,,True,tissue|domba,test,UTAMA
+S00428,tissue,domba,sinoatrial node,UBERON:0002351,,True,tissue|domba,test,UTAMA
+S00432,tissue,domba,skin of abdomen,UBERON:0001416,,True,tissue|domba,test,UTAMA
+S00433,tissue,domba,skin of back,UBERON:0001068,,True,tissue|babi,test,UTAMA
+S00434,tissue,domba,skin of front of neck,UBERON:0010854,,True,tissue|domba,test,UTAMA
+S00435,tissue,domba,skin of lip,UBERON:0001458,,True,tissue|domba,test,UTAMA
+S00437,tissue,domba,small intestine 1,UBERON:0002108,,True,tissue|domba,test,UTAMA
+S00439,tissue,domba,small intestine 4,UBERON:0002108,,True,tissue|domba,test,UTAMA
+S00440,tissue,domba,small intestine 5,UBERON:0002108,,True,tissue|domba,test,UTAMA
+S00442,tissue,domba,small intestine 8,UBERON:0002108,,True,tissue|domba,test,UTAMA
+S00443,tissue,domba,snout,UBERON:0006333,,True,tissue|domba,test,UTAMA
+S00444,tissue,domba,soft palate,UBERON:0001733,,True,tissue|domba,test,UTAMA
+S00445,tissue,domba,spiral colon,UBERON:0010239,,True,tissue|domba,test,UTAMA
+S00446,tissue,domba,spleen,UBERON:0002106,,True,tissue|sapi,test,UTAMA
+S00447,tissue,domba,splenium of the corpus callosum,UBERON:0015708,,True,tissue|domba,test,UTAMA
+S00448,tissue,domba,subcutaneous adipose tissue,UBERON:0002190,,True,tissue|sapi,test,UTAMA
+S00450,tissue,domba,submandibular gland,UBERON:0001736,,True,tissue|domba,test,UTAMA
+S00451,tissue,domba,submandibular lymph node,UBERON:0002520,,True,tissue|domba,test,UTAMA
+S00452,tissue,domba,supraspinatus,UBERON:0002383,,True,tissue|domba,test,UTAMA
+S00453,tissue,domba,temporal cortex,UBERON:0016538,,True,tissue|sapi,test,UTAMA
+S00454,tissue,domba,tendon,UBERON:0000043,,True,tissue|domba,test,UTAMA
+S00455,tissue,domba,testes,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00456,tissue,domba,testis,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00457,tissue,domba,thalamus,UBERON:0001897,,True,tissue|sapi,test,UTAMA
+S00458,tissue,domba,thoracic aorta,UBERON:0001515,,True,tissue|domba,test,UTAMA
+S00460,tissue,domba,thoracic spinal cord,UBERON:0003038,,True,tissue|domba,test,UTAMA
+S00461,tissue,domba,thymus,UBERON:0002370,,True,tissue|sapi,test,UTAMA
+S00462,tissue,domba,thyroid gland,UBERON:0002046,,True,tissue|babi,test,UTAMA
+S00463,tissue,domba,tongue,UBERON:0001723,,True,tissue|sapi,test,UTAMA
+S00464,tissue,domba,tonsil,UBERON:0002372,,True,tissue|babi,test,UTAMA
+S00465,tissue,domba,trabecula carnea of right ventricle,UBERON:0006570,,True,tissue|domba,test,UTAMA
+S00466,tissue,domba,trachea,UBERON:0003126,,True,tissue|sapi,test,UTAMA
+S00467,tissue,domba,tricuspid valve,UBERON:0002134,,True,tissue|domba,test,UTAMA
+S00468,tissue,domba,trigeminal ganglion,UBERON:0001675,,True,tissue|domba,test,UTAMA
+S00469,tissue,domba,trunk,UBERON:0002100,,True,tissue|domba,test,UTAMA
+S00470,tissue,domba,umbilical cord,UBERON:0002331,,True,tissue|sapi,test,UTAMA
+S00471,tissue,domba,ureter,UBERON:0000056,,True,tissue|sapi,test,UTAMA
+S00473,tissue,domba,urinary bladder,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00474,tissue,domba,uterine cervix,UBERON:0000002,,True,tissue|sapi,test,UTAMA
+S00475,tissue,domba,uterine horn,UBERON:0002247,,True,tissue|sapi,test,UTAMA
+S00477,tissue,domba,vagina,UBERON:0000996,,True,tissue|domba,test,UTAMA
+S00479,tissue,domba,white adipose,UBERON:0001347,,True,tissue|ayam,test,UTAMA
+S00480,tissue,domba,whole blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00481,tissue,domba,xiphoid process,UBERON:0002207,,True,tissue|domba,test,UTAMA
+S00482,tissue,kambing,abomasum,UBERON:0007358,,True,tissue|sapi,test,UTAMA
+S00483,tissue,kambing,adrenal gland,UBERON:0002369,,True,tissue|sapi,test,UTAMA
+S00485,tissue,kambing,bladder,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00486,tissue,kambing,blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00489,tissue,kambing,brain,UBERON:0000955,,True,tissue|sapi,test,UTAMA
+S00490,tissue,kambing,caecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00491,tissue,kambing,cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00492,tissue,kambing,colon,UBERON:0001155,,True,tissue|sapi,test,UTAMA
+S00493,tissue,kambing,cortex of kidney,UBERON:0001225,,True,tissue|sapi,test,UTAMA
+S00495,tissue,kambing,ear,UBERON:0001690,,True,tissue|sapi,test,UTAMA
+S00496,tissue,kambing,endometrium,UBERON:0001295,,True,tissue|sapi,test,UTAMA
+S00497,tissue,kambing,fallopian tube,UBERON:0003889,,True,tissue|domba,test,UTAMA
+S00498,tissue,kambing,frontal cortex,UBERON:0001870,,True,tissue|sapi,test,UTAMA
+S00499,tissue,kambing,hair follicle,UBERON:0002073,,True,tissue|domba,test,UTAMA
+S00500,tissue,kambing,heart,UBERON:0000948,,True,tissue|sapi,test,UTAMA
+S00503,tissue,kambing,hypothalamus,UBERON:0001898,,True,tissue|sapi,test,UTAMA
+S00504,tissue,kambing,ileum,UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00505,tissue,kambing,jejunum,UBERON:0002115,,True,tissue|sapi,test,UTAMA
+S00506,tissue,kambing,kidney,UBERON:0002113,,True,tissue|sapi,test,UTAMA
+S00507,tissue,kambing,liver,UBERON:0002107,,True,tissue|sapi,test,UTAMA
+S00508,tissue,kambing,liver parenchyma,UBERON:0001280,,True,tissue|sapi,test,UTAMA
+S00509,tissue,kambing,longissimus thoracis muscle,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00510,tissue,kambing,lung,UBERON:0002048,,True,tissue|sapi,test,UTAMA
+S00511,tissue,kambing,lung parenchyma,UBERON:0008946,,True,tissue|sapi,test,UTAMA
+S00512,tissue,kambing,mammary gland,UBERON:0001911,,True,tissue|sapi,test,UTAMA
+S00515,tissue,kambing,ovarian cortex,UBERON:0013191,,True,tissue|sapi,test,UTAMA
+S00516,tissue,kambing,ovary,UBERON:0000992,,True,tissue|sapi,test,UTAMA
+S00517,tissue,kambing,peripheral blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00518,tissue,kambing,pituitary,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00522,tissue,kambing,skin of neck,UBERON:0001417,,True,tissue|kambing,test,UTAMA
+S00523,tissue,kambing,spleen,UBERON:0002106,,True,tissue|sapi,test,UTAMA
+S00524,tissue,kambing,testis,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00525,tissue,kambing,thymus,UBERON:0002370,,True,tissue|sapi,test,UTAMA
+S00526,tissue,kambing,thyroid,UBERON:0002046,,True,tissue|sapi,test,UTAMA
+S00527,tissue,kambing,tissue,UBERON:0000479,,True,tissue|babi,test,UTAMA
+S00528,tissue,kambing,uterine horn,UBERON:0002247,,True,tissue|sapi,test,UTAMA
+S00532,tissue,kuda,adrenal medulla,UBERON:0001236,,True,tissue|sapi,test,UTAMA
+S00533,tissue,kuda,amygdala,UBERON:0001876,,True,tissue|babi,test,UTAMA
+S00534,tissue,kuda,aortic valve,UBERON:0002137,,True,tissue|domba,test,UTAMA
+S00535,tissue,kuda,articular cartilage,UBERON:0010996,,True,tissue|kuda,test,UTAMA
+S00536,tissue,kuda,articular cartilage of joint,UBERON:0010996,,True,tissue|kuda,test,UTAMA
+S00537,tissue,kuda,blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00538,tissue,kuda,blood plasma,UBERON:0001969,,True,tissue|sapi,test,UTAMA
+S00539,tissue,kuda,blood serum,UBERON:0001977,,True,tissue|kuda,test,UTAMA
+S00542,tissue,kuda,brain,UBERON:0000955,,True,tissue|sapi,test,UTAMA
+S00543,tissue,kuda,brainstem,UBERON:0002298,,True,tissue|sapi,test,UTAMA
+S00544,tissue,kuda,bronchial epithelium,UBERON:0002031,,True,tissue|kuda,test,UTAMA
+S00545,tissue,kuda,c1 segment of cervical spinal cord,UBERON:0006469,,True,tissue|kuda,test,UTAMA
+S00547,tissue,kuda,caecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00548,tissue,kuda,caput epididymis,UBERON:0004358,,True,tissue|kuda,test,UTAMA
+S00549,tissue,kuda,cardiac muscle of left atrium,UBERON:0003380,,True,tissue|kuda,test,UTAMA
+S00550,tissue,kuda,cardiac muscle of right atrium,UBERON:0003379,,True,tissue|kuda,test,UTAMA
+S00551,tissue,kuda,carotid artery,UBERON:0005396,,True,tissue|kuda,test,UTAMA
+S00554,tissue,kuda,cartilage tissue,UBERON:0002418,,True,tissue|babi,test,UTAMA
+S00555,tissue,kuda,cauda epididymis,UBERON:0004360,,True,tissue|kuda,test,UTAMA
+S00556,tissue,kuda,cecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00558,tissue,kuda,cerebellar vermis,UBERON:0004720,,True,tissue|kuda,test,UTAMA
+S00559,tissue,kuda,cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00561,tissue,kuda,chorioallantoic membrane,UBERON:0005335,,True,tissue|ayam,test,UTAMA
+S00562,tissue,kuda,colon,UBERON:0001155,,True,tissue|sapi,test,UTAMA
+S00566,tissue,kuda,cortex of kidney,UBERON:0001225,,True,tissue|sapi,test,UTAMA
+S00568,tissue,kuda,diaphysis of metacarpal bone,UBERON:0013752,,True,tissue|kuda,test,UTAMA
+S00569,tissue,kuda,dorsal plus ventral thalamus,UBERON:0001897,,True,tissue|sapi,test,UTAMA
+S00570,tissue,kuda,dorsal root ganglion,UBERON:0000044,,True,tissue|domba,test,UTAMA
+S00571,tissue,kuda,duodenum,UBERON:0002114,,True,tissue|sapi,test,UTAMA
+S00572,tissue,kuda,dura mater,UBERON:0002363,,True,tissue|domba,test,UTAMA
+S00573,tissue,kuda,eighth thoracic spinal cord segment,UBERON:0006456,,True,tissue|kuda,test,UTAMA
+S00575,tissue,kuda,endometrium,UBERON:0001295,,True,tissue|sapi,test,UTAMA
+S00577,tissue,kuda,esophagus,UBERON:0001043,,True,tissue|sapi,test,UTAMA
+S00578,tissue,kuda,first lumbar spinal cord segment,UBERON:0006448,,True,tissue|kuda,test,UTAMA
+S00579,tissue,kuda,frontal cortex,UBERON:0001870,,True,tissue|sapi,test,UTAMA
+S00581,tissue,kuda,heart,UBERON:0000948,,True,tissue|sapi,test,UTAMA
+S00582,tissue,kuda,heart left ventricle,UBERON:0002084,,True,tissue|sapi,test,UTAMA
+S00583,tissue,kuda,heart right ventricle,UBERON:0002080,,True,tissue|sapi,test,UTAMA
+S00584,tissue,kuda,hippocampal formation,UBERON:0002421,,True,tissue|babi,test,UTAMA
+S00585,tissue,kuda,hoof,UBERON:0008963,,True,tissue|kuda,test,UTAMA
+S00586,tissue,kuda,hoof lamina,UBERON:0008999,,True,tissue|kuda,test,UTAMA
+S00587,tissue,kuda,hypothalamus,UBERON:0001898,,True,tissue|sapi,test,UTAMA
+S00588,tissue,kuda,ileum,UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00589,tissue,kuda,inner cell mass,UBERON:0000087,,True,tissue|babi,test,UTAMA
+S00590,tissue,kuda,jejunum,UBERON:0002115,,True,tissue|sapi,test,UTAMA
+S00591,tissue,kuda,kidney,UBERON:0002113,,True,tissue|sapi,test,UTAMA
+S00592,tissue,kuda,lamina,UBERON:0000957,,True,tissue|kuda,test,UTAMA
+S00594,tissue,kuda,left lung,UBERON:0002168,,True,tissue|sapi,test,UTAMA
+S00595,tissue,kuda,left ovary,UBERON:0002119,,True,tissue|kuda,test,UTAMA
+S00597,tissue,kuda,left uterine tube,UBERON:0001303,,True,tissue|kuda,test,UTAMA
+S00598,tissue,kuda,liver,UBERON:0002107,,True,tissue|sapi,test,UTAMA
+S00599,tissue,kuda,liver left lateral lobe,UBERON:0006727,,True,tissue|kuda,test,UTAMA
+S00600,tissue,kuda,longissimus muscle,UBERON:0000392,,True,tissue|sapi,test,UTAMA
+S00601,tissue,kuda,longissimus thoracis muscle,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00602,tissue,kuda,lower back skin,UBERON:0009014,,True,tissue|kuda,test,UTAMA
+S00604,tissue,kuda,lung,UBERON:0002048,,True,tissue|sapi,test,UTAMA
+S00605,tissue,kuda,lymph node,UBERON:0000029,,True,tissue|sapi,test,UTAMA
+S00606,tissue,kuda,mammary gland,UBERON:0001911,,True,tissue|sapi,test,UTAMA
+S00608,tissue,kuda,mitral valve,UBERON:0002135,,True,tissue|domba,test,UTAMA
+S00611,tissue,kuda,nail matrix,UBERON:0002283,,True,tissue|kuda,test,UTAMA
+S00612,tissue,kuda,occipital cortex,UBERON:0016540,,True,tissue|babi,test,UTAMA
+S00613,tissue,kuda,pancreas,UBERON:0001264,,True,tissue|sapi,test,UTAMA
+S00614,tissue,kuda,parietal cortex,UBERON:0016530,,True,tissue|sapi,test,UTAMA
+S00615,tissue,kuda,pituitary,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00616,tissue,kuda,pituitary gland,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00618,tissue,kuda,plasma,UBERON:0001969,,True,tissue|sapi,test,UTAMA
+S00619,tissue,kuda,pons,UBERON:0000988,,True,tissue|sapi,test,UTAMA
+S00620,tissue,kuda,pulmonary valve,UBERON:0002146,,True,tissue|domba,test,UTAMA
+S00622,tissue,kuda,renal medulla,UBERON:0000362,,True,tissue|sapi,test,UTAMA
+S00623,tissue,kuda,retina,UBERON:0000966,,True,tissue|sapi,test,UTAMA
+S00627,tissue,kuda,sciatic nerve,UBERON:0001322,,True,tissue|ayam,test,UTAMA
+S00628,tissue,kuda,sesamoid bone,UBERON:0001479,,True,tissue|kuda,test,UTAMA
+S00631,tissue,kuda,skin of back,UBERON:0001068,,True,tissue|babi,test,UTAMA
+S00632,tissue,kuda,skin of neck,UBERON:0001417,,True,tissue|kambing,test,UTAMA
+S00634,tissue,kuda,spleen,UBERON:0002106,,True,tissue|sapi,test,UTAMA
+S00635,tissue,kuda,stomach,UBERON:0000945,,True,tissue|babi,test,UTAMA
+S00636,tissue,kuda,subcutaneous abdominal adipose tissue,UBERON:0014455,,True,tissue|kuda,test,UTAMA
+S00637,tissue,kuda,subcutaneous adipose tissue,UBERON:0002190,,True,tissue|sapi,test,UTAMA
+S00639,tissue,kuda,synovial fluid,UBERON:0001090,,True,tissue|kuda,test,UTAMA
+S00640,tissue,kuda,synovium,UBERON:0007616,,True,tissue|kuda,test,UTAMA
+S00641,tissue,kuda,temporal cortex,UBERON:0016538,,True,tissue|sapi,test,UTAMA
+S00642,tissue,kuda,testes,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00643,tissue,kuda,testis,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00644,tissue,kuda,thyroid gland,UBERON:0002046,,True,tissue|babi,test,UTAMA
+S00645,tissue,kuda,tongue,UBERON:0001723,,True,tissue|sapi,test,UTAMA
+S00646,tissue,kuda,trachea,UBERON:0003126,,True,tissue|sapi,test,UTAMA
+S00647,tissue,kuda,tricuspid valve,UBERON:0002134,,True,tissue|domba,test,UTAMA
+S00648,tissue,kuda,upper leg skin,UBERON:0004262,,True,tissue|kuda,test,UTAMA
+S00649,tissue,kuda,urinary bladder,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00651,tissue,kuda,uterine cervix,UBERON:0000002,,True,tissue|sapi,test,UTAMA
+S00653,tissue,kuda,vagina,UBERON:0000996,,True,tissue|domba,test,UTAMA
+S00654,tissue,kuda,venous blood,UBERON:0013756,,True,tissue|kuda,test,UTAMA
+S00655,tissue,kuda,ventral lateral sacrocaudal muscle,UBERON:0011472,,True,tissue|kuda,test,UTAMA
+S00656,tissue,kuda,whole blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00657,tissue,kuda,whole brain,UBERON:0000955,,True,tissue|kuda,test,UTAMA
+S00659,tissue,kuda,yolk sac,UBERON:0001040,,True,tissue|ayam,test,UTAMA
+S00660,tissue,kuda,zone of skin,UBERON:0000014,,True,tissue|kuda,test,UTAMA
+S00661,tissue,sapi,abomasum,UBERON:0007358,,True,tissue|sapi,test,UTAMA
+S00662,tissue,sapi,abomasum,UBERON:0007365,,True,tissue|sapi,test,UTAMA
+S00663,tissue,sapi,abomasum (smooth muscle),UBERON:0007358,,True,tissue|sapi,test,UTAMA
+S00668,tissue,sapi,adrenal,UBERON:0002369,,True,tissue|sapi,test,UTAMA
+S00670,tissue,sapi,adrenal gland,UBERON:0002369,,True,tissue|sapi,test,UTAMA
+S00672,tissue,sapi,adrenal medulla,UBERON:0001236,,True,tissue|sapi,test,UTAMA
+S00673,tissue,sapi,adrenal tissue,UBERON:0018303,,True,tissue|sapi,test,UTAMA
+S00675,tissue,sapi,ampulla of uterine tube (ipsilateral to corpus luteum),UBERON:0012648,,True,tissue|sapi,test,UTAMA
+S00676,tissue,sapi,aorta,UBERON:0000947,,True,tissue|sapi,test,UTAMA
+S00678,tissue,sapi,biceps femoris,UBERON:0001374,,True,tissue|sapi,test,UTAMA
+S00679,tissue,sapi,bladder,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00680,tissue,sapi,blastocyst,UBERON:0000358,,True,tissue|sapi,test,UTAMA
+S00681,tissue,sapi,blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00682,tissue,sapi,blood plasma,UBERON:0001969,,True,tissue|sapi,test,UTAMA
+S00685,tissue,sapi,brain,UBERON:0000955,,True,tissue|sapi,test,UTAMA
+S00686,tissue,sapi,brain cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00687,tissue,sapi,brainstem,UBERON:0002298,,True,tissue|sapi,test,UTAMA
+S00688,tissue,sapi,bulbo-urethral gland,UBERON:0002366,,True,tissue|sapi,test,UTAMA
+S00689,tissue,sapi,caecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00690,tissue,sapi,caecum,UBERON:0014390,,True,tissue|sapi,test,UTAMA
+S00692,tissue,sapi,caput epididymus,UBERON:0004358,,True,tissue|sapi,test,UTAMA
+S00695,tissue,sapi,cauda epididymus,UBERON:0004360,,True,tissue|sapi,test,UTAMA
+S00696,tissue,sapi,cecum,UBERON:0001153,,True,tissue|sapi,test,UTAMA
+S00697,tissue,sapi,cecum mucosa,UBERON:0000314,,True,tissue|sapi,test,UTAMA
+S00698,tissue,sapi,cecum mucosa,UBERON:0001211,,True,tissue|sapi,test,UTAMA
+S00699,tissue,sapi,cerebellum,UBERON:0002037,,True,tissue|sapi,test,UTAMA
+S00702,tissue,sapi,cervical mucosa,UBERON:0012248,,True,tissue|sapi,test,UTAMA
+S00703,tissue,sapi,colon,UBERON:0000314,,True,tissue|sapi,test,UTAMA
+S00704,tissue,sapi,colon,UBERON:0001155,,True,tissue|sapi,test,UTAMA
+S00709,tissue,sapi,corpus epididymus,UBERON:0004359,,True,tissue|sapi,test,UTAMA
+S00712,tissue,sapi,cortex of kidney,UBERON:0001225,,True,tissue|sapi,test,UTAMA
+S00715,tissue,sapi,diencephalon,UBERON:0001894,,True,tissue|sapi,test,UTAMA
+S00716,tissue,sapi,dorsal plus ventral thalamus,UBERON:0001897,,True,tissue|sapi,test,UTAMA
+S00717,tissue,sapi,duodenal mucosa,UBERON:0000320,,True,tissue|sapi,test,UTAMA
+S00718,tissue,sapi,duodenal mucosa,UBERON:0007358,,True,tissue|sapi,test,UTAMA
+S00719,tissue,sapi,duodenum,UBERON:0002114,,True,tissue|sapi,test,UTAMA
+S00720,tissue,sapi,duodenum,UBERON:0010154,,True,tissue|sapi,test,UTAMA
+S00721,tissue,sapi,duodenum (smooth muscle),UBERON:0002114,,True,tissue|sapi,test,UTAMA
+S00722,tissue,sapi,duodenum (smooth muscle),UBERON:0012488,,True,tissue|sapi,test,UTAMA
+S00723,tissue,sapi,ear,UBERON:0001690,,True,tissue|sapi,test,UTAMA
+S00725,tissue,sapi,embryonic brain,UBERON:6001060,,True,tissue|sapi,test,UTAMA
+S00726,tissue,sapi,endometrium,UBERON:0001295,,True,tissue|sapi,test,UTAMA
+S00727,tissue,sapi,epithelium of mammary gland,UBERON:0003244,,True,tissue|sapi,test,UTAMA
+S00728,tissue,sapi,esophagus,UBERON:0001043,,True,tissue|sapi,test,UTAMA
+S00730,tissue,sapi,fornix of vagina,UBERON:0000051,,True,tissue|sapi,test,UTAMA
+S00731,tissue,sapi,frontal cortex,UBERON:0001870,,True,tissue|sapi,test,UTAMA
+S00734,tissue,sapi,heart,UBERON:0000948,,True,tissue|sapi,test,UTAMA
+S00735,tissue,sapi,heart left ventricle,UBERON:0002084,,True,tissue|sapi,test,UTAMA
+S00736,tissue,sapi,heart right ventricle,UBERON:0002080,,True,tissue|sapi,test,UTAMA
+S00737,tissue,sapi,hindlimb muscle,UBERON:0003663,,True,tissue|sapi,test,UTAMA
+S00739,tissue,sapi,hypothalamus,UBERON:0001898,,True,tissue|sapi,test,UTAMA
+S00740,tissue,sapi,ileal mucosa,UBERON:0000331,,True,tissue|sapi,test,UTAMA
+S00741,tissue,sapi,ileal mucosa,UBERON:0012377,,True,tissue|sapi,test,UTAMA
+S00742,tissue,sapi,ileum,UBERON:0000399,,True,tissue|sapi,test,UTAMA
+S00743,tissue,sapi,ileum,UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00744,tissue,sapi,ileum (smooth muscle),UBERON:0002116,,True,tissue|sapi,test,UTAMA
+S00745,tissue,sapi,ileum (smooth muscle),UBERON:0014390,,True,tissue|sapi,test,UTAMA
+S00746,tissue,sapi,inner lining mucosa of abomasum,UBERON:0007362,,True,tissue|sapi,test,UTAMA
+S00747,tissue,sapi,inner lining mucosa of abomasum,UBERON:0010154,,True,tissue|sapi,test,UTAMA
+S00748,tissue,sapi,intercostal muscle,UBERON:0001111,,True,tissue|sapi,test,UTAMA
+S00749,tissue,sapi,internal tongue muscle,UBERON:0001576,,True,tissue|sapi,test,UTAMA
+S00750,tissue,sapi,intervertebral disc,UBERON:0001066,,True,tissue|sapi,test,UTAMA
+S00751,tissue,sapi,intestine,UBERON:0000160,,True,tissue|sapi,test,UTAMA
+S00752,tissue,sapi,isthmus of fallopian tube,UBERON:0016632,,True,tissue|sapi,test,UTAMA
+S00757,tissue,sapi,jejunum,UBERON:0000320,,True,tissue|sapi,test,UTAMA
+S00758,tissue,sapi,jejunum,UBERON:0002115,,True,tissue|sapi,test,UTAMA
+S00761,tissue,sapi,kidney,UBERON:0002113,,True,tissue|sapi,test,UTAMA
+S00762,tissue,sapi,kidney cortex,UBERON:0001225,,True,tissue|sapi,test,UTAMA
+S00765,tissue,sapi,latissimus dorsi muscle,UBERON:0001112,,True,tissue|sapi,test,UTAMA
+S00766,tissue,sapi,left lung,UBERON:0002168,,True,tissue|sapi,test,UTAMA
+S00767,tissue,sapi,left lung lobe,UBERON:0008951,,True,tissue|sapi,test,UTAMA
+S00768,tissue,sapi,liver,UBERON:0002107,,True,tissue|sapi,test,UTAMA
+S00769,tissue,sapi,liver parenchyma,UBERON:0001280,,True,tissue|sapi,test,UTAMA
+S00770,tissue,sapi,lobe of liver,UBERON:0001113,,True,tissue|sapi,test,UTAMA
+S00771,tissue,sapi,longissimus dorsi,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00772,tissue,sapi,longissimus dorsi muscle,UBERON:0001112,,True,tissue|sapi,test,UTAMA
+S00773,tissue,sapi,longissimus muscle,UBERON:0000392,,True,tissue|sapi,test,UTAMA
+S00774,tissue,sapi,longissimus thoracis muscle,UBERON:0001401,,True,tissue|sapi,test,UTAMA
+S00775,tissue,sapi,lung,UBERON:0002048,,True,tissue|sapi,test,UTAMA
+S00776,tissue,sapi,lung parenchyma,UBERON:0008946,,True,tissue|sapi,test,UTAMA
+S00777,tissue,sapi,lymph node,UBERON:0000029,,True,tissue|sapi,test,UTAMA
+S00779,tissue,sapi,mammary gland,UBERON:0001911,,True,tissue|sapi,test,UTAMA
+S00781,tissue,sapi,medulla oblongata,UBERON:0001896,,True,tissue|sapi,test,UTAMA
+S00788,tissue,sapi,myometrium,UBERON:0001296,,True,tissue|sapi,test,UTAMA
+S00789,tissue,sapi,nasal pharynx,UBERON:0001042,,True,tissue|sapi,test,UTAMA
+S00790,tissue,sapi,non-lactating non-pregnant mammary gland epithelium,UBERON:0003244,,True,tissue|sapi,test,UTAMA
+S00791,tissue,sapi,olfactory bulb,UBERON:0002264,,True,tissue|sapi,test,UTAMA
+S00792,tissue,sapi,omasum,UBERON:0007361,,True,tissue|sapi,test,UTAMA
+S00793,tissue,sapi,omasum,UBERON:0007362,,True,tissue|sapi,test,UTAMA
+S00794,tissue,sapi,omental fat pad,UBERON:0010414,,True,tissue|sapi,test,UTAMA
+S00795,tissue,sapi,ovarian cortex,UBERON:0013191,,True,tissue|sapi,test,UTAMA
+S00796,tissue,sapi,ovarian follicle,UBERON:0001305,,True,tissue|sapi,test,UTAMA
+S00797,tissue,sapi,ovarian section (without corpus luteum),UBERON:0006960,,True,tissue|sapi,test,UTAMA
+S00798,tissue,sapi,ovary,UBERON:0000992,,True,tissue|sapi,test,UTAMA
+S00800,tissue,sapi,palatine tonsil,UBERON:0002373,,True,tissue|sapi,test,UTAMA
+S00801,tissue,sapi,pancreas,UBERON:0001264,,True,tissue|sapi,test,UTAMA
+S00802,tissue,sapi,parietal cortex,UBERON:0016530,,True,tissue|sapi,test,UTAMA
+S00803,tissue,sapi,peripheral blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA
+S00806,tissue,sapi,pigment epithelium of eye,UBERON:0007625,,True,tissue|sapi,test,UTAMA
+S00808,tissue,sapi,pituitary,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00809,tissue,sapi,pituitary gland,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00810,tissue,sapi,pituitary-gland,UBERON:0000007,,True,tissue|sapi,test,UTAMA
+S00812,tissue,sapi,placental caruncle,UBERON:0017259,,True,tissue|sapi,test,UTAMA
+S00814,tissue,sapi,plasma,UBERON:0001969,,True,tissue|sapi,test,UTAMA
+S00815,tissue,sapi,pons,UBERON:0000988,,True,tissue|sapi,test,UTAMA
+S00816,tissue,sapi,prostate,UBERON:0002367,,True,tissue|sapi,test,UTAMA
+S00817,tissue,sapi,prostate gland,UBERON:0002367,,True,tissue|sapi,test,UTAMA
+S00818,tissue,sapi,psoas major muscle,UBERON:0001298,,True,tissue|sapi,test,UTAMA
+S00820,tissue,sapi,renal medulla,UBERON:0000362,,True,tissue|sapi,test,UTAMA
+S00821,tissue,sapi,renal medulla,UBERON:0004200,,True,tissue|sapi,test,UTAMA
+S00822,tissue,sapi,retina,UBERON:0000966,,True,tissue|sapi,test,UTAMA
+S00823,tissue,sapi,right lung lobe,UBERON:0006518,,True,tissue|sapi,test,UTAMA
+S00827,tissue,sapi,ruminant reticulum,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00828,tissue,sapi,ruminant reticulum,UBERON:0007361,,True,tissue|sapi,test,UTAMA
+S00829,tissue,sapi,ruminant stomach,UBERON:0007366,,True,tissue|sapi,test,UTAMA
+S00830,tissue,sapi,salivary gland,UBERON:0001044,,True,tissue|sapi,test,UTAMA
+S00831,tissue,sapi,salivary gland,UBERON:0001829,,True,tissue|sapi,test,UTAMA
+S00832,tissue,sapi,semimembranosus muscle,UBERON:0001381,,True,tissue|sapi,test,UTAMA
+S00834,tissue,sapi,skeletal muscle tissue,UBERON:0001134,,True,tissue|sapi,test,UTAMA
+S00836,tissue,sapi,skin of body,UBERON:0002097,,True,tissue|sapi,test,UTAMA
+S00839,tissue,sapi,spleen,UBERON:0002106,,True,tissue|sapi,test,UTAMA
+S00840,tissue,sapi,subcutaneous adipose,UBERON:0002190,,True,tissue|sapi,test,UTAMA
+S00841,tissue,sapi,subcutaneous adipose tissue,UBERON:0002190,,True,tissue|sapi,test,UTAMA
+S00842,tissue,sapi,temporal cortex,UBERON:0016538,,True,tissue|sapi,test,UTAMA
+S00843,tissue,sapi,testes,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00844,tissue,sapi,testis,UBERON:0000473,,True,tissue|sapi,test,UTAMA
+S00845,tissue,sapi,thalamus,UBERON:0001897,,True,tissue|sapi,test,UTAMA
+S00846,tissue,sapi,thymus,UBERON:0002370,,True,tissue|sapi,test,UTAMA
+S00847,tissue,sapi,thyroid,UBERON:0002046,,True,tissue|sapi,test,UTAMA
+S00848,tissue,sapi,thyroid gland,UBERON:0002046,,True,tissue|babi,test,UTAMA
+S00849,tissue,sapi,tongue,UBERON:0001723,,True,tissue|sapi,test,UTAMA
+S00850,tissue,sapi,tongue superficial,UBERON:0007367,,True,tissue|sapi,test,UTAMA
+S00851,tissue,sapi,trachea,UBERON:0003126,,True,tissue|sapi,test,UTAMA
+S00852,tissue,sapi,umbilical cord,UBERON:0002331,,True,tissue|sapi,test,UTAMA
+S00853,tissue,sapi,ureter,UBERON:0000056,,True,tissue|sapi,test,UTAMA
+S00855,tissue,sapi,urinary bladder,UBERON:0001255,,True,tissue|sapi,test,UTAMA
+S00856,tissue,sapi,urinary bladder,UBERON:0018707,,True,tissue|sapi,test,UTAMA
+S00857,tissue,sapi,uterine cervix,UBERON:0000002,,True,tissue|sapi,test,UTAMA
+S00858,tissue,sapi,uterine endometrium - caruncular (contralateral to corpus luteum),UBERON:0035465,,True,tissue|sapi,test,UTAMA
+S00859,tissue,sapi,uterine endometrium - caruncular (ipsilateral to corpus luteum),UBERON:0035465,,True,tissue|sapi,test,UTAMA
+S00860,tissue,sapi,uterine endometrium - intercaruncular (contralateral to corpus luteum),UBERON:0035465,,True,tissue|sapi,test,UTAMA
+S00861,tissue,sapi,uterine endometrium - intercaruncular (ipsilateral to corpus luteum),UBERON:0035465,,True,tissue|sapi,test,UTAMA
+S00862,tissue,sapi,uterine horn,UBERON:0002247,,True,tissue|sapi,test,UTAMA
+S00863,tissue,sapi,uterine tube infundibulum (contralateral to corpus luteum),UBERON:0003984,,True,tissue|sapi,test,UTAMA
+S00864,tissue,sapi,uterine tube infundibulum (ipsilateral to corpus luteum),UBERON:0003984,,True,tissue|sapi,test,UTAMA
+S00868,tissue,sapi,vesicular gland,UBERON:0007194,,True,tissue|sapi,test,UTAMA
+S00871,tissue,sapi,whole blood,UBERON:0000178,,True,tissue|sapi,test,UTAMA

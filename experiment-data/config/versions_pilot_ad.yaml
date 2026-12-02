@@ -1,0 +1,18 @@
+pilot: ad_faangmine
+tanggal: 2026-12-01
+python: "3.13.14"
+paket: "hanya stdlib (csv, json, re, hashlib, urllib)"
+sumber: https://faangmine.rnet.missouri.edu/faangmine/service
+alasan: "animalgenome.org maintenance; keputusan peneliti 2026-12-01: abaikan situs, pakai salinan AnimalQTLdb di FAANGMine (lit:walsh-2026)"
+faangmine_rilis: "1.4"
+intermine_api_versi: "35"
+dataset_animalqtldb: "6 DataSet 'Animal QTLdb' (BT, CH, EC, GG, OA, SS); kolom version kosong di FAANGMine"
+file:
+  faangmine_meta.json: a2f6a26224a81ea3e70bd43213540456ebf4ba0fd56efa81576a0fc53be2221b
+  faangmine_qtl_BT.tsv: 395362e2f6e6520e39601921ab6468ce1bda4daa4204d471fd3122f619d30a02
+  faangmine_qtl_CH.tsv: 77ed58ff0e7021ce4169e3d363f3438ee32afd57db9463396933c8202057ac0d
+  faangmine_qtl_EC.tsv: a08f72b30c6a086980bb7099713f23d06533b509881d2fefeca6614067a882e8
+  faangmine_qtl_GG.tsv: 255f135b4cc6d8946c51da9846686060893c219101a90961fb0b22b12d614ad8
+  faangmine_qtl_OA.tsv: 8d8a49b9cf0ac81e4051a423c9f4b8b13fbd3e27ebab20e56498e614276d8b90
+  faangmine_qtl_SS.tsv: 6f79e1123d8c4fc5f89824051053a0d723ef17d14aabe4ece656fc567316f68d
+reprodusibilitas: "pilot_ad.json identik pada jalan --offline"

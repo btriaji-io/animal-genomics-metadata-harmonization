@@ -1,0 +1,355 @@
+{
+ "biaya_total_usd": 0.00143094,
+ "experiment_id": "exp:pilot-e-llm",
+ "hasil": {
+  "qwen/qwen3-14b": {
+   "akurasi_probe_info": {
+    "benar": 33,
+    "dari": 36,
+    "item_konsisten_3_ulangan": "12/12",
+    "salah": [
+     {
+      "gold": "UBERON:0002106",
+      "item": "jar5",
+      "pred": "NONE",
+      "rep": 1
+     },
+     {
+      "gold": "UBERON:0002106",
+      "item": "jar5",
+      "pred": "NONE",
+      "rep": 2
+     },
+     {
+      "gold": "UBERON:0002106",
+      "item": "jar5",
+      "pred": "NONE",
+      "rep": 3
+     }
+    ]
+   },
+   "biaya_total_usd": 0.00081966,
+   "kriteria": {
+    "endpoint_DeepInfra_fp8_ada": {
+     "lolos": true,
+     "nilai": "True"
+    },
+    "json_valid_semua": {
+     "lolos": true,
+     "nilai": "36/36"
+    },
+    "lisensi_izinkan_penelitian": {
+     "lolos": true,
+     "nilai": "apache-2.0"
+    },
+    "parsed_id_dalam_kandidat_atau_NONE": {
+     "lolos": true,
+     "nilai": "36/36"
+    },
+    "provider_respons_DeepInfra": {
+     "lolos": true,
+     "nilai": "36/36"
+    },
+    "reasoning_tokens_nol": {
+     "lolos": true,
+     "nilai": "36/36"
+    }
+   },
+   "latensi_s": {
+    "maks": 11.178,
+    "median": 1.218,
+    "p95": 9.241
+   },
+   "lolos_semua": true,
+   "model_respons": [
+    "qwen/qwen3-14b"
+   ],
+   "n_panggilan": 36,
+   "provider_respons": [
+    "DeepInfra"
+   ],
+   "quantization_respons": [
+    "None"
+   ],
+   "reasoning_param_dipakai": [
+    "reasoning.enabled=false"
+   ],
+   "retry_total": 0,
+   "slot": "MODEL_KECIL",
+   "token": {
+    "completion": 534,
+    "prompt": 5667
+   }
+  },
+  "qwen/qwen3-32b": {
+   "akurasi_probe_info": {
+    "benar": 36,
+    "dari": 36,
+    "item_konsisten_3_ulangan": "12/12",
+    "salah": []
+   },
+   "biaya_total_usd": 0.00061128,
+   "kriteria": {
+    "endpoint_DeepInfra_fp8_ada": {
+     "lolos": true,
+     "nilai": "True"
+    },
+    "json_valid_semua": {
+     "lolos": true,
+     "nilai": "36/36"
+    },
+    "lisensi_izinkan_penelitian": {
+     "lolos": true,
+     "nilai": "apache-2.0"
+    },
+    "parsed_id_dalam_kandidat_atau_NONE": {
+     "lolos": true,
+     "nilai": "36/36"
+    },
+    "provider_respons_DeepInfra": {
+     "lolos": true,
+     "nilai": "36/36"
+    },
+    "reasoning_tokens_nol": {
+     "lolos": true,
+     "nilai": "36/36"
+    }
+   },
+   "latensi_s": {
+    "maks": 2.812,
+    "median": 1.426,
+    "p95": 2.504
+   },
+   "lolos_semua": true,
+   "model_respons": [
+    "qwen/qwen3-32b"
+   ],
+   "n_panggilan": 36,
+   "provider_respons": [
+    "DeepInfra"
+   ],
+   "quantization_respons": [
+    "None"
+   ],
+   "reasoning_param_dipakai": [
+    "reasoning.enabled=false"
+   ],
+   "retry_total": 0,
+   "slot": "MODEL_UTAMA",
+   "token": {
+    "completion": 564,
+    "prompt": 5667
+   }
+  }
+ },
+ "katalog": {
+  "qwen/qwen3-14b": {
+   "canonical_slug": "qwen/qwen3-14b-04-28",
+   "context_length": 40960,
+   "endpoint_deepinfra_fp8": {
+    "ada": true,
+    "endpoint": [
+     {
+      "context_length": 40960,
+      "harga_usd_per_1M_token": {
+       "completion": 0.24,
+       "prompt": 0.12
+      },
+      "service_tier": null,
+      "supports_reasoning": true,
+      "supports_response_format": true,
+      "supports_structured_outputs": true,
+      "tag": "deepinfra/fp8",
+      "uptime_1d_pct": 94.66221851542952,
+      "uptime_30m_pct": 100
+     },
+     {
+      "context_length": 40960,
+      "harga_usd_per_1M_token": {
+       "completion": 0.192,
+       "prompt": 0.096
+      },
+      "service_tier": "flex",
+      "supports_reasoning": true,
+      "supports_response_format": true,
+      "supports_structured_outputs": true,
+      "tag": "deepinfra/fp8/flex",
+      "uptime_1d_pct": null,
+      "uptime_30m_pct": null
+     },
+     {
+      "context_length": 40960,
+      "harga_usd_per_1M_token": {
+       "completion": 0.36,
+       "prompt": 0.18
+      },
+      "service_tier": "priority",
+      "supports_reasoning": true,
+      "supports_response_format": true,
+      "supports_structured_outputs": true,
+      "tag": "deepinfra/fp8/priority",
+      "uptime_1d_pct": 97.95134443021767,
+      "uptime_30m_pct": 100
+     }
+    ],
+    "jumlah": 3
+   },
+   "harga_usd_per_1M_token": {
+    "completion": 0.24,
+    "prompt": 0.12
+   },
+   "hugging_face_id": "Qwen/Qwen3-14B",
+   "lisensi": {
+    "hf_cardData_license": "apache-2.0",
+    "hf_license_link": "https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE",
+    "hf_tags": [
+     "license:apache-2.0"
+    ]
+   },
+   "slot": "MODEL_KECIL",
+   "supported_parameters_relevan": {
+    "include_reasoning": true,
+    "reasoning": true,
+    "response_format": true,
+    "structured_outputs": true
+   }
+  },
+  "qwen/qwen3-32b": {
+   "canonical_slug": "qwen/qwen3-32b-04-28",
+   "context_length": 131072,
+   "endpoint_deepinfra_fp8": {
+    "ada": true,
+    "endpoint": [
+     {
+      "context_length": 40960,
+      "harga_usd_per_1M_token": {
+       "completion": 0.28,
+       "prompt": 0.08
+      },
+      "service_tier": null,
+      "supports_reasoning": true,
+      "supports_response_format": true,
+      "supports_structured_outputs": true,
+      "tag": "deepinfra/fp8",
+      "uptime_1d_pct": 99.22644163150493,
+      "uptime_30m_pct": 100
+     },
+     {
+      "context_length": 40960,
+      "harga_usd_per_1M_token": {
+       "completion": 0.224,
+       "prompt": 0.064
+      },
+      "service_tier": "flex",
+      "supports_reasoning": true,
+      "supports_response_format": true,
+      "supports_structured_outputs": true,
+      "tag": "deepinfra/fp8/flex",
+      "uptime_1d_pct": 90.9090909090909,
+      "uptime_30m_pct": null
+     },
+     {
+      "context_length": 40960,
+      "harga_usd_per_1M_token": {
+       "completion": 0.42,
+       "prompt": 0.12
+      },
+      "service_tier": "priority",
+      "supports_reasoning": true,
+      "supports_response_format": true,
+      "supports_structured_outputs": true,
+      "tag": "deepinfra/fp8/priority",
+      "uptime_1d_pct": 100,
+      "uptime_30m_pct": 100
+     }
+    ],
+    "jumlah": 3
+   },
+   "harga_usd_per_1M_token": {
+    "completion": 0.28,
+    "prompt": 0.08
+   },
+   "hugging_face_id": "Qwen/Qwen3-32B",
+   "lisensi": {
+    "hf_cardData_license": "apache-2.0",
+    "hf_license_link": "https://huggingface.co/Qwen/Qwen3-32B/blob/main/LICENSE",
+    "hf_tags": [
+     "license:apache-2.0"
+    ]
+   },
+   "slot": "MODEL_UTAMA",
+   "supported_parameters_relevan": {
+    "include_reasoning": true,
+    "reasoning": true,
+    "response_format": true,
+    "structured_outputs": true
+   }
+  }
+ },
+ "manifest_raw": {
+  "endpoints_qwen__qwen3-14b": {
+   "file": "endpoints_qwen__qwen3-14b",
+   "sha256_isi": "621ed4c30f35e28d22b3d3d75b74b927cae68147c529316f064372b03453e1bb",
+   "tanggal": "2026-12-01",
+   "ukuran_byte_isi": 4427,
+   "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-14b/endpoints"
+  },
+  "endpoints_qwen__qwen3-32b": {
+   "file": "endpoints_qwen__qwen3-32b",
+   "sha256_isi": "0b317ea178dcf0b7e8253e1fba367f1fdb41484ee8550c8fbbc4e5144e864fe4",
+   "tanggal": "2026-12-01",
+   "ukuran_byte_isi": 5428,
+   "url": "https://openrouter.ai/api/v1/models/qwen/qwen3-32b/endpoints"
+  },
+  "hf_Qwen__Qwen3-14B": {
+   "file": "hf_Qwen__Qwen3-14B",
+   "sha256_isi": "a8e1ae230c07459628397becf29a5ee74e21c76f67b6ea33d344d01b1cb721ae",
+   "tanggal": "2026-12-01",
+   "ukuran_byte_isi": 9501,
+   "url": "https://huggingface.co/api/models/Qwen/Qwen3-14B"
+  },
+  "hf_Qwen__Qwen3-32B": {
+   "file": "hf_Qwen__Qwen3-32B",
+   "sha256_isi": "110b5a3b53910d494b6e6dec08d97ca05bc1555c9861ffaba7ac77501583b084",
+   "tanggal": "2026-12-01",
+   "ukuran_byte_isi": 9964,
+   "url": "https://huggingface.co/api/models/Qwen/Qwen3-32B"
+  },
+  "models_list": {
+   "file": "models_list.gz",
+   "sha256_isi": "8602d480ae98a04904281eb90dd15c0d7aaaa8408f74f82ebf859a5da2832c4d",
+   "tanggal": "2026-12-01",
+   "ukuran_byte_isi": 917055,
+   "url": "https://openrouter.ai/api/v1/models"
+  }
+ },
+ "parameter": {
+  "butir": 12,
+  "max_tokens": 100,
+  "provider_pin": {
+   "allow_fallbacks": false,
+   "order": [
+    "DeepInfra"
+   ],
+   "quantizations": [
+    "fp8"
+   ]
+  },
+  "response_format": "json_schema strict (enum ID kandidat + NONE)",
+  "temperature": 0,
+  "ulangan": 3,
+  "usage_include": true
+ },
+ "random_seed": 42,
+ "slot": {
+  "MODEL_KECIL": "qwen/qwen3-14b",
+  "MODEL_UTAMA": "qwen/qwen3-32b",
+  "PROVIDER": "DeepInfra (fp8, pin tanpa fallback)",
+  "VERSI": {
+   "MODEL_KECIL": "qwen/qwen3-14b-04-28 | Qwen/Qwen3-14B | snapshot 2026-12-01",
+   "MODEL_UTAMA": "qwen/qwen3-32b-04-28 | Qwen/Qwen3-32B | snapshot 2026-12-01"
+  }
+ },
+ "status_pilot": "LOLOS",
+ "tanggal_snapshot": "2026-12-01"
+}

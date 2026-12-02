@@ -1,0 +1,32 @@
+eksperimen: exp:main-gold-unlabeled
+dibangkitkan_oleh: src/main/run_main_gold_unlabeled.py
+waktu_utc: '2026-12-01T07:22:43Z'
+python: 3.13.14
+numpy: 2.5.5
+rapidfuzz: 3.14.6
+requests: 2.34.2
+pyyaml: 6.0.3
+venv_baselines:
+  text2term: 4.1.2
+  owlready2: '0.51'
+  sparse-dot-topn: 1.2.1
+  rapidfuzz: 3.14.6
+  scikit-learn: 1.9.1
+  numpy: 2.5.5
+  pandas: 3.1.2
+  scipy: 1.18.1
+  nltk: 3.10.4
+  gensim: 4.4.0
+  bioregistry: 0.15.16
+seed_kandidat_llm: 42
+sha256:
+  manifest: ee7b117b1ca9185b049e537bbd4a98b738f6b535df9a9452318a64f934a9d566
+  cascade_frozen: 59fd2aec291d8c535cf61433fdad95b4f2beb50056941be769a4fe0a971f9bc5
+  baselines_frozen: 0ff7050c8f3b50d71da9b5febb0ee63e2284c736430e6b1b2a8552f227d23e27
+  vbo: c0fbdec745c7b1c405348e326931a2f6266543866125a5fbd5b6e5af79014d97
+  uberon: 1f119822dc2dfd7acf973fa1534e692d971064caecae6b7701d3221f1810a397
+  skrip: f1cd2a8794c9d31b02d7e747b34e07454bbff36193b282be804227fd3b1d19ff
+  calls: 5be39ea145f2aa5f951382ce16d61e646ba589859bddc91f26d1352bd2d10298
+  predictions: 75e29a289e7b63cd73c5575ae4a8a33e683fda580f6bc18ab28fe543dcf1b0a9
+  json: bc091286fae908ad2dc508bc216a854425314deec514beb65782fa45c156e556
+catatan: input manifest hanya 5 kolom non-anotasi; tanpa penyetelan

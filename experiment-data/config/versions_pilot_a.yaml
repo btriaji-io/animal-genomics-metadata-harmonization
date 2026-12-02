@@ -1,0 +1,23 @@
+pilot: a_animalqtldb
+tanggal: 2026-12-01
+python: "3.13.14"
+paket: "hanya stdlib (gzip, json, re, hashlib, pathlib)"
+status_unduhan: GAGAL_SITUS_MAINTENANCE
+file_diunduh: []
+bukti:
+  - file: experiment-data/raw/animalqtldb/maintenance_page_2026-12-01.html
+    sha256: 3c481c7eb58aa03fdfa8c3b706db8c3042c117fb4fc3463b40a1c47535e90f11
+    ukuran_byte: 16268
+    catatan: halaman "animalgenome.org is under maintenance" (HTTP 200, text/html) untuk semua URL
+url_dicoba_http200_html_maintenance:
+  - https://www.animalgenome.org/cgi-bin/QTLdb/index
+  - https://www.animalgenome.org/cgi-bin/QTLdb/BT/download
+  - https://www.animalgenome.org/cgi-bin/QTLdb/SS/download
+  - https://www.animalgenome.org/QTLdb/
+  - https://www.animalgenome.org/QTLdb/export/
+  - https://www.animalgenome.org/QTLdb/doc/downloads
+  - http://animalgenome.org/QTLdb/
+url_arsip_wayback:
+  - "web.archive.org/.../QTLdb/doc/download: 200, hanya panduan; tautan unduh per spesies dinamis"
+  - "web.archive.org/.../cgi-bin/QTLdb/BT/download?d=<token>: 404 (token unduhan tidak diarsipkan)"
+rilis: tidak diketahui
